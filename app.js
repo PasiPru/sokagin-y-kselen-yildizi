@@ -288,6 +288,69 @@ const ELITE_YOUTH_TEAMS_BY_COUNTRY = {
     U21: [["Olympique Lyonnais B U21", "Lyon"]]
   }
 };
+const LEAGUE_FORMAT_DATA = {
+  "Türkiye": [
+    { tier: 4, name: "Trendyol Süper Lig", teams: 18, rounds: 34, promoted: 0, relegated: 3 },
+    { tier: 3, name: "Trendyol 1. Lig", teams: 20, rounds: 38, promoted: 3, relegated: 4 },
+    { tier: 2, name: "Nesine 2. Lig / 3. Lig", teams: 54, rounds: 34, promoted: 6, relegated: 12 },
+    { tier: 1, name: "Nesine 3. Lig", teams: 54, rounds: 34, promoted: 6, relegated: 12 }
+  ],
+  "İngiltere": [
+    { tier: 4, name: "Premier League", teams: 20, rounds: 38, promoted: 0, relegated: 3 },
+    { tier: 3, name: "EFL Championship", teams: 24, rounds: 46, promoted: 3, relegated: 3 },
+    { tier: 2, name: "EFL League Two", teams: 24, rounds: 46, promoted: 4, relegated: 2 },
+    { tier: 1, name: "National League", teams: 24, rounds: 46, promoted: 2, relegated: 4 }
+  ],
+  "İspanya": [
+    { tier: 4, name: "LaLiga EA Sports", teams: 20, rounds: 38, promoted: 0, relegated: 3 },
+    { tier: 3, name: "Segunda División", teams: 22, rounds: 42, promoted: 3, relegated: 4 },
+    { tier: 2, name: "Primera Federación", teams: 40, rounds: 38, promoted: 4, relegated: 10 },
+    { tier: 1, name: "Segunda Federación", teams: 40, rounds: 38, promoted: 4, relegated: 10 }
+  ],
+  "İtalya": [
+    { tier: 4, name: "Serie A", teams: 20, rounds: 38, promoted: 0, relegated: 3 },
+    { tier: 3, name: "Serie B", teams: 20, rounds: 38, promoted: 3, relegated: 3 },
+    { tier: 2, name: "Serie C", teams: 60, rounds: 38, promoted: 4, relegated: 4 },
+    { tier: 1, name: "Serie D", teams: 54, rounds: 38, promoted: 4, relegated: 4 }
+  ],
+  "Almanya": [
+    { tier: 4, name: "Bundesliga", teams: 18, rounds: 34, promoted: 0, relegated: 3 },
+    { tier: 3, name: "2. Bundesliga", teams: 18, rounds: 34, promoted: 3, relegated: 3 },
+    { tier: 2, name: "3. Liga", teams: 20, rounds: 38, promoted: 3, relegated: 4 },
+    { tier: 1, name: "Regionalliga", teams: 18, rounds: 34, promoted: 2, relegated: 4 }
+  ],
+  "Fransa": [
+    { tier: 4, name: "Ligue 1", teams: 18, rounds: 34, promoted: 0, relegated: 3 },
+    { tier: 3, name: "Ligue 2", teams: 18, rounds: 34, promoted: 3, relegated: 3 },
+    { tier: 2, name: "Ligue 3", teams: 18, rounds: 34, promoted: 3, relegated: 3 },
+    { tier: 1, name: "National 1", teams: 18, rounds: 34, promoted: 3, relegated: 3 }
+  ]
+};
+const EXPANDED_ACADEMY_ROSTERS = {
+  "Türkiye": {
+    regional: [
+      "Beşiktaş","Fenerbahçe","Galatasaray","İstanbul Başakşehir","Kasımpaşa","Eyüpspor","Fatih Karagümrük","İstanbulspor","Pendikspor","Ümraniyespor","Esenler Erokspor","Sarıyer","Bursaspor","Kocaelispor","Sakaryaspor","Altınordu","Göztepe","Karşıyaka","Bucaspor 1928","Trabzonspor","Samsunspor","Gençlerbirliği","Ankaragücü","Konyaspor","Antalyaspor","Alanyaspor","Adana Demirspor","Gaziantep FK"
+    ].map(name => [name + " U16", ""])
+  },
+  "İngiltere": {
+    regional: ["Blackpool","Bradford City","Burton Albion","Carlisle United","Chesterfield","Crewe Alexandra","Doncaster Rovers","Lincoln City","Mansfield Town","Notts County","Port Vale","Rotherham United","Wrexham","AFC Wimbledon","Bristol Rovers","Cambridge United","Colchester United","Exeter City","Leyton Orient","Luton Town","Northampton Town","Oxford United","Peterborough United","Plymouth Argyle","Portsmouth","Swindon Town","Wycombe Wanderers"].map(name => [name + " U17", ""])
+  },
+  "İspanya": {
+    regional: ["Real Madrid Juvenil B","FC Barcelona Juvenil B","Atlético Madrid Juvenil B","Athletic Bilbao Juvenil B","Real Sociedad B","Valencia Juvenil B","Villarreal Juvenil B","Sevilla Juvenil B","Real Betis Juvenil B","Espanyol B","Celta Vigo B","Deportivo La Coruña B"].map(name => [name, ""])
+  },
+  "İtalya": {
+    U19: ["Bologna","Juventus","Torino","Parma","Sassuolo","AC Milan","Inter","Atalanta","Napoli","AS Roma","Lazio","Fiorentina","Empoli","Lecce","Palermo","Cagliari","Udinese","Genoa"].map(name => [name + " U19", ""]),
+    U21: ["Juventus Next Gen","Milan Futuro","Atalanta U23","Torino B","Roma B","Napoli B"].map(name => [name, ""])
+  },
+  "Almanya": {
+    U19: ["Bayern Münih","Borussia Dortmund","Bayer Leverkusen","RB Leipzig","VfB Stuttgart","Eintracht Frankfurt","Schalke 04","Hertha Berlin","Borussia Mönchengladbach","SC Freiburg","VfL Wolfsburg","Werder Bremen","1. FC Köln","Hamburger SV","Mainz 05","FC Augsburg","VfL Bochum","FC Nürnberg"].map(name => [name + " U19", ""]),
+    U21: ["Borussia Dortmund II","Bayern Münih II","VfB Stuttgart II","Schalke 04 II","Hertha Berlin II","Nürnberg II","Bochum II"].map(name => [name, ""])
+  },
+  "Fransa": {
+    U19: ["Paris Saint-Germain","Olympique Lyonnais","AS Monaco","Olympique Marseille","Stade Rennais","RC Lens","Lille OSC","FC Nantes","Toulouse FC","OGC Nice","AJ Auxerre","Montpellier HSC","RC Strasbourg","Stade de Reims","AS Saint-Étienne","FC Metz","Le Havre AC","Angers SCO","Stade Brestois","FC Lorient","EA Guingamp","Paris FC","FC Sochaux","Troyes AC"].map(name => [name + " U19", ""]),
+    U21: ["Olympique Lyonnais B","Paris FC B","AS Monaco B","Rennes B","Lens B","Nantes B"].map(name => [name, ""])
+  }
+};
 function academyTeamBaseName(teamName) {
   return String(teamName).replace(/\s+U(?:16|17|19|20|21|23)$/, "").trim();
 }
@@ -304,12 +367,16 @@ Object.entries(ELITE_YOUTH_TEAMS_BY_COUNTRY).forEach(([country, divisions]) => {
 });
 function academyTeamsForCountry(country, stage, division) {
   if (stage === "regional") {
-    return (REGIONAL_ACADEMY_TEAMS_BY_COUNTRY[country] || []).map(([name]) =>
+    const base = (REGIONAL_ACADEMY_TEAMS_BY_COUNTRY[country] || []).map(([name]) => name);
+    const extra = (EXPANDED_ACADEMY_ROSTERS[country]?.regional || []).map(([name]) => name);
+    return [...new Set([...base, ...extra])].map(name =>
       `${academyTeamBaseName(name)} ${division}`
     );
   }
   const teams = ELITE_YOUTH_TEAMS_BY_COUNTRY[country];
-  return teams && teams[division] ? teams[division].map(([name]) => name) : [];
+  const elite = teams && teams[division] ? teams[division].map(([name]) => name) : [];
+  const extra = (EXPANDED_ACADEMY_ROSTERS[country]?.[division] || []).map(([name]) => name);
+  return [...new Set([...elite, ...extra])];
 }
 function academyDivisionsForCountry(country) {
   const divisions = ELITE_YOUTH_TEAMS_BY_COUNTRY[country];
@@ -362,7 +429,7 @@ const CAREER_STAGES = [
   { id: "amateur", title: "Sokak & amatör küme", ages: "15–16", league: "Amatör Yerel Küme" },
   { id: "regional", title: "Bölgesel akademi & U16/U17", ages: "16–17", league: "U16/U17 Bölgesel Akademi Ligi" },
   { id: "u19", title: "Elit U19 & A takım eşiği", ages: "17–18", league: "U19 Gelişim Ligi / Profesyonel A takım" },
-  { id: "international", title: "Uluslararası sahne & Avrupa", ages: "19+", league: "Avrupa U21 Ligi" }
+  { id: "international", title: "Uluslararası sahne & Avrupa", ages: "19+", league: "Avrupa profesyonel ligi" }
 ];
 const YOUTH_TEAMS = [
   "Galatasaray", "Fenerbahçe", "Beşiktaş", "Başakşehir", "Kasımpaşa", "Gençlerbirliği",
@@ -771,6 +838,24 @@ function clamp(value, min = 0, max = 100) {
   if (min > max) [min, max] = [max, min];
   return Math.max(min, Math.min(max, value));
 }
+function normalizeMatchStatistics(match) {
+  if (!match) return;
+  match.scoreFor = clamp(Number.isFinite(match.scoreFor) ? Math.floor(match.scoreFor) : 0, 0, 6);
+  match.scoreAgainst = clamp(Number.isFinite(match.scoreAgainst) ? Math.floor(match.scoreAgainst) : 0, 0, 6);
+  match.goals = clamp(Number.isFinite(match.goals) ? Math.floor(match.goals) : 0, 0, 3);
+  match.assists = clamp(Number.isFinite(match.assists) ? Math.floor(match.assists) : 0, 0, 3);
+  match.assistMinutes = Array.isArray(match.assistMinutes) ? match.assistMinutes : [];
+  match.goalMinutes = Array.isArray(match.goalMinutes) ? match.goalMinutes : [];
+  match.assists = Math.min(match.assists, match.scoreFor);
+  match.goals = Math.min(match.goals, match.scoreFor);
+  match.assists = Math.max(0, match.assists);
+  match.goals = Math.max(0, match.goals);
+}
+function scaledSkillGain(baseGain) {
+  const skill = Number.isFinite(state.stats.skill) ? state.stats.skill : 0;
+  const diminishingFactor = skill < 55 ? 1 : skill < 75 ? 0.72 : skill < 90 ? 0.42 : 0.18;
+  return baseGain * diminishingFactor;
+}
 function randomInt(min, max) {
   const safeMin = Number.isFinite(min) ? Math.ceil(min) : 0;
   const safeMax = Number.isFinite(max) ? Math.floor(max) : safeMin;
@@ -956,6 +1041,8 @@ function restoreState(parsed) {
     state.match.scoreAgainst = Math.max(0, Number.isFinite(state.match.scoreAgainst) ? Math.floor(state.match.scoreAgainst) : 0);
     state.match.goals = Math.max(0, Number.isFinite(state.match.goals) ? Math.floor(state.match.goals) : 0);
     state.match.assists = Math.max(0, Number.isFinite(state.match.assists) ? Math.floor(state.match.assists) : 0);
+    state.match.assistMinutes = Array.isArray(state.match.assistMinutes) ? state.match.assistMinutes : [];
+    state.match.goalMinutes = Array.isArray(state.match.goalMinutes) ? state.match.goalMinutes : [];
     state.match.usedHighlightIds = Array.isArray(state.match.usedHighlightIds) ? state.match.usedHighlightIds : [];
     if (state.match.highlight && state.match.highlight.id && !state.match.usedHighlightIds.includes(state.match.highlight.id)) {
       state.match.usedHighlightIds.push(state.match.highlight.id);
@@ -1065,6 +1152,88 @@ function teamLabel(teamName) {
   const base = teamBaseName(teamName);
   return `${TEAM_NAME_LABELS[base] || base}${suffix ? suffix[1] : ""}`;
 }
+function teamCrest(teamName, opponent = false) {
+  const label = teamLabel(teamName);
+  const words = String(label).replace(/[^A-Za-z0-9ÇĞİÖŞÜçğıöşü ]/g, "").trim().split(/\s+/).filter(Boolean);
+  const abbreviation = words.length > 1
+    ? words.slice(0, 2).map(word => word[0]).join("").toLocaleUpperCase("tr")
+    : String(words[0] || "SY").slice(0, 2).toLocaleUpperCase("tr");
+  let hash = 2166136261;
+  for (const char of label) hash = (Math.imul(hash ^ char.charCodeAt(0), 16777619) >>> 0);
+  const palettes = [
+    ["#2f6689", "#78b7d6"], ["#8d5638", "#e1a36a"], ["#315b44", "#83bd74"],
+    ["#6b3f73", "#c89bd0"], ["#7b7433", "#d7cf72"], ["#354c7a", "#86a5d7"],
+    ["#9a493f", "#dda16f"], ["#2d6870", "#7bc4c1"]
+  ];
+  const palette = palettes[(hash + (opponent ? 3 : 0)) % palettes.length];
+  return `<span class="team-crest" style="--crest-main:${palette[0]};--crest-accent:${palette[1]}" role="img" aria-label="${escapeHtml(label)} logosu"><span class="team-crest-inner">${escapeHtml(abbreviation)}</span></span>`;
+}
+function leaguePrestigeProfile() {
+  if (state.careerStage === "amateur") return { level: 0.8, fameGain: 0.75, fameLoss: 0.55, fameCap: 58, star: 1.1 };
+  if (state.careerStage === "regional") return { level: 1.25, fameGain: 0.95, fameLoss: 0.7, fameCap: 68, star: 1.6 };
+  if (state.careerStage === "u19") return { level: state.academyDivision === "U21" ? 2.2 : 2, fameGain: 1.15, fameLoss: 0.85, fameCap: 82, star: 2.15 };
+  if (state.careerStage === "international" || state.leagueKind === "europe") return { level: 4.7, fameGain: 1.65, fameLoss: 1.35, fameCap: 100, star: 4.55 };
+  if (state.pro) {
+    const tiers = [
+      { level: 2.35, fameGain: 1.2, fameLoss: 0.9, fameCap: 82, star: 2.45 },
+      { level: 2.9, fameGain: 1.35, fameLoss: 1, fameCap: 88, star: 3 },
+      { level: 3.55, fameGain: 1.55, fameLoss: 1.15, fameCap: 94, star: 3.55 },
+      { level: 4.15, fameGain: 1.85, fameLoss: 1.35, fameCap: 100, star: 4.25 },
+      { level: 4.75, fameGain: 2.2, fameLoss: 1.55, fameCap: 100, star: 4.7 }
+    ];
+    return tiers[clamp(state.proTier, 0, 4)];
+  }
+  return { level: 1, fameGain: 1, fameLoss: 0.8, fameCap: 70, star: 1.4 };
+}
+function careerStarRating() {
+  const average = state.matches ? state.ratingTotal / state.matches : 0;
+  const ratingScore = clamp(((average - 4.5) / 5.5) * 5, 0, 5);
+  const skillScore = clamp(state.stats.skill / 20, 0, 5);
+  const fameScore = clamp(state.stats.fame / 20, 0, 5);
+  const matchScore = clamp(state.matches / 20 * 5, 0, 5);
+  const performance = state.matches
+    ? ratingScore * 0.55 + skillScore * 0.25 + fameScore * 0.1 + matchScore * 0.1
+    : skillScore * 0.7 + matchScore * 0.3;
+  const prestige = leaguePrestigeProfile();
+  const leagueLevel = prestige.level;
+  const leagueWeight = 0.24;
+  let score = performance * (1 - leagueWeight) + leagueLevel * leagueWeight;
+  if (prestige.level >= 4.15 && average >= 7.5) score = Math.max(score, 3.9);
+  if (prestige.level >= 4.15 && average >= 7.8) score = Math.max(score, 4.05);
+  if (prestige.level >= 4.15 && average >= 8.2) score = Math.max(score, 4.45);
+  if (prestige.level >= 4.15 && average >= 8.6 && prestige.level >= 4.7) score = Math.max(score, 4.75);
+  if (prestige.level >= 4.15 && average < 6.2) score = Math.max(score, 3.05);
+  return clamp(score, 1, 5);
+}
+function renderCareerProfileSummary() {
+  const average = state.matches ? (state.ratingTotal / state.matches).toFixed(1) : "—";
+  const starScore = careerStarRating();
+  const stars = Array.from({ length: 5 }, (_, index) => {
+    const fill = clamp((starScore - index) * 100, 0, 100);
+    return `<span class="profile-star" style="--star-fill:${fill}%"><i>★</i><b>★</b></span>`;
+  }).join("");
+  const name = state.player ? escapeHtml(state.player.name) : "Yeni kariyer";
+  const club = state.player ? escapeHtml(teamLabel(currentClub())) : "Henüz kulüp seçilmedi";
+  const position = state.player ? escapeHtml(state.position) : "Mevkini oluştur";
+  return `<div class="profile-summary">
+    <div class="profile-player"><strong>${name}</strong><small>${position} · ${club}</small></div>
+    <div class="profile-stars" aria-label="Oyuncu yıldız değeri ${starScore.toFixed(1)} / 5">${stars}<strong>${starScore.toFixed(1)} / 5</strong></div>
+    <div class="profile-stat-grid">
+      <span><small>Maç</small><strong>${state.matches}</strong></span>
+      <span><small>Gol</small><strong>${state.goals}</strong></span>
+      <span><small>Asist</small><strong>${state.assists}</strong></span>
+      <span><small>Sarı kart</small><strong>${state.yellowCards}</strong></span>
+      <span><small>Ortalama</small><strong>${average}</strong></span>
+      <span><small>Şöhret</small><strong>%${Math.round(state.stats.fame)}</strong></span>
+    </div>
+  </div>`;
+}
+function openProfileDialog() {
+  const profile = document.getElementById("profile-dialog");
+  if (!profile) return;
+  document.getElementById("career-profile-summary").innerHTML = renderCareerProfileSummary();
+  if (!profile.open) profile.showModal();
+}
 function teamLocation(teamName) {
   const base = teamBaseName(teamName);
   const clubDetails = CLUB_DETAILS_BY_NAME[base];
@@ -1089,7 +1258,53 @@ function teamLocationLabel(teamName) {
   const location = teamLocation(teamName);
   return `${location.country} · ${location.city} / ${location.district}`;
 }
+const EXPANDED_LEAGUE_ROSTERS = {
+  "Türkiye": {
+    4: ["Alanyaspor","Amed SK","Beşiktaş","Çaykur Rizespor","Çorum FK","Erzurumspor FK","Eyüpspor","Fenerbahçe","Galatasaray","Gaziantep FK","Gençlerbirliği","Göztepe","İstanbul Başakşehir","Kasımpaşa","Kocaelispor","Konyaspor","Samsunspor","Trabzonspor"],
+    3: ["Ankara Keçiörengücü","Antalyaspor","Bandırmaspor","Batman Petrolspor","Bodrum FK","Boluspor","Bursaspor","Esenler Erokspor","Fatih Karagümrük","Iğdır FK","İstanbulspor","Kayserispor","Manisa FK","Mardin 1969 Spor","Muğlaspor","Pendikspor","Sarıyer","Sivasspor","Ümraniyespor","Vanspor FK"],
+    2: ["Fatsa Belediyespor","Pazarspor","Küçükçekmece Sinopspor","Karabük İdman Yurdu","Amasyaspor FK","Düzcespor","Orduspor 1967","Silivrispor","İnkılap FSK","Zonguldakspor FK","Beykoz Anadoluspor","Bulvarspor","Gölcükspor","Tokat Belediyespor","Yalova FK","Galata SK","Büyükçekmece Gücü FK","Etimesgut Spor","Eskişehirspor","Gemlik Sümerbey","Balıkesirspor","Karşıyaka","Altay","Uşakspor","Ayvalıkgücü Belediyespor","Söke 1970","Bursa Yıldırımspor","Bucaspor 1928","Denizli İdmanyurdu","Alanya 1221","Kepez Spor","Gaziemir Gençlik","Eskişehir Anadolu","1922 Akşehirspor","Malatya Yeşilyurtspor","Adanaspor","Yozgat Belediyesi Bozokspor","Kahramanmaraş İstiklalspor","Karaköprü Belediyespor","Osmaniyespor FK","Kilis Belediyespor","Erciyes 38 FK","Kırşehir FSK","Nevşehir Belediyespor","Niğde Belediyesispor","Mazıdağı Fosfatspor","Mardin 1969 Spor","Viranşehir Belediyespor","Siirt İl Özel İdaresi","12 Bingölspor","Ağrı 1970 Spor"],
+    1: ["Fatsa Belediyespor","Pazarspor","Orduspor 1967","Silivrispor","Zonguldakspor FK","Gölcükspor","Adanaspor","Kahramanmaraş İstiklalspor","Erciyes 38 FK","Mardin 1969 Spor"],
+    0: ["Fatsa Belediyespor","Pazarspor","Orduspor 1967","Silivrispor","Zonguldakspor FK","Gölcükspor","Adanaspor","Kahramanmaraş İstiklalspor","Erciyes 38 FK","Mardin 1969 Spor"]
+  },
+  "İngiltere": {
+    4: ["AFC Bournemouth","Arsenal","Aston Villa","Brentford","Brighton & Hove Albion","Chelsea","Coventry City","Crystal Palace","Everton","Fulham","Hull City","Ipswich Town","Leeds United","Liverpool","Manchester City","Manchester United","Newcastle United","Nottingham Forest","Sunderland","Tottenham Hotspur"],
+    3: ["Birmingham City","Blackburn Rovers","Bolton Wanderers","Bristol City","Burnley","Cardiff City","Charlton Athletic","Derby County","Lincoln City","Middlesbrough","Millwall","Norwich City","Portsmouth","Preston North End","Queens Park Rangers","Sheffield United","Southampton","Stoke City","Swansea City","Watford","West Bromwich Albion","West Ham United","Wolverhampton Wanderers","Wrexham"],
+    2: ["Accrington Stanley","Barnet","Bristol Rovers","Cheltenham Town","Chesterfield","Colchester United","Crawley Town","Crewe Alexandra","Exeter City","Fleetwood Town","Gillingham","Grimsby Town","Newport County","Northampton Town","Oldham Athletic","Port Vale","Rochdale","Rotherham United","Salford City","Shrewsbury Town","Swindon Town","Tranmere Rovers","Walsall","York City"],
+    1: ["Accrington Stanley","Barnet","Chesterfield","Colchester United","Crewe Alexandra","Gillingham","Grimsby Town","Newport County","Northampton Town","Oldham Athletic","Port Vale","Rochdale","Salford City","Shrewsbury Town","Swindon Town","Tranmere Rovers","Walsall","York City"],
+    0: ["Accrington Stanley","Barnet","Chesterfield","Gillingham","Grimsby Town","Oldham Athletic","Port Vale","Rochdale","Salford City","Tranmere Rovers","Walsall","York City"]
+  },
+  "İspanya": {
+    4: ["Athletic Bilbao","Atlético Madrid","CA Osasuna","Celta Vigo","Deportivo Alavés","Deportivo La Coruña","Elche CF","Espanyol","FC Barcelona","Getafe CF","Levante UD","Málaga CF","Racing Santander","Rayo Vallecano","Real Betis","Real Madrid","Real Sociedad","Sevilla FC","Valencia CF","Villarreal CF"],
+    3: ["AD Ceuta FC","Albacete BP","Burgos CF","Cádiz CF","CD Castellón","CD Eldense","CD Leganés","CD Tenerife","CE Sabadell","Celta Fortuna","Córdoba CF","FC Andorra","Girona FC","Granada CF","RCD Mallorca","Real Oviedo","Real Sociedad B","Real Valladolid","SD Eibar","Sporting Gijón","UD Almería","UD Las Palmas"],
+    2: ["Arenas Club","Athletic Bilbao B","Barakaldo CF","Celta Fortuna","Cultural Leonesa","Gimnàstic de Tarragona","CD Lugo","CA Osasuna B","Real Sociedad B","Sevilla Atlético","Villarreal CF B","AD Alcorcón","Atlético Sanluqueño","Betis Deportivo","AD Ceuta FC","Fuenlabrada","Hércules CF","UD Ibiza","Real Murcia","Recreativo de Huelva"],
+    1: ["Arenas Club","Athletic Bilbao B","Celta Fortuna","Cultural Leonesa","Gimnàstic de Tarragona","CA Osasuna B","Real Sociedad B","Sevilla Atlético","Villarreal CF B","AD Alcorcón","Betis Deportivo","AD Ceuta FC","Hércules CF","Real Murcia","Recreativo de Huelva"],
+    0: ["Arenas Club","Athletic Bilbao B","Celta Fortuna","Cultural Leonesa","Gimnàstic de Tarragona","CA Osasuna B","Real Sociedad B","Sevilla Atlético","Villarreal CF B","AD Alcorcón","Betis Deportivo","AD Ceuta FC","Real Murcia"]
+  },
+  "İtalya": {
+    4: ["AC Milan","AS Roma","Atalanta","Bologna","Cagliari","Como","Fiorentina","Frosinone","Genoa","Inter Milan","Juventus","Lazio","Lecce","Monza","Napoli","Parma","Sassuolo","Torino","Udinese","Venezia"],
+    3: ["Arezzo","Ascoli","Avellino","Benevento","Carrarese","Catanzaro","Cesena","Cremonese","Empoli","Hellas Verona","Juve Stabia","Mantova","Modena","Padova","Palermo","Pisa","Sampdoria","Südtirol","Vicenza","Virtus Entella"],
+    2: ["Juventus Next Gen","Milan Futuro","Atalanta U23","Vicenza","Padova","Triestina","Feralpisalò","Lecco","Novara","Ternana","Pescara","Perugia","SPAL","Benevento","Avellino","Catania","Crotone","Foggia","Trapani","Messina"],
+    1: ["Juventus Next Gen","Milan Futuro","Atalanta U23","Vicenza","Padova","Triestina","Lecco","Novara","Ternana","Pescara","Perugia","SPAL","Benevento","Avellino","Catania","Crotone","Foggia","Trapani","Messina"],
+    0: ["Juventus Next Gen","Milan Futuro","Atalanta U23","Vicenza","Padova","Triestina","Lecco","Novara","Ternana","Pescara","Perugia","Benevento","Avellino","Catania","Crotone","Foggia","Trapani","Messina"]
+  },
+  "Almanya": {
+    4: ["1. FC Köln","Bayer Leverkusen","Bayern Münih","Borussia Dortmund","Borussia Mönchengladbach","Eintracht Frankfurt","FC Augsburg","Hamburger SV","Mainz 05","RB Leipzig","SC Freiburg","SC Paderborn 07","Schalke 04","SV Elversberg","TSG Hoffenheim","Union Berlin","VfB Stuttgart","Werder Bremen"],
+    3: ["1. FC Heidenheim","1. FC Kaiserslautern","1. FC Magdeburg","1. FC Nürnberg","Arminia Bielefeld","Dynamo Dresden","Eintracht Braunschweig","Energie Cottbus","FC St. Pauli","Greuther Fürth","Hannover 96","Hertha BSC","Holstein Kiel","Karlsruher SC","SV Darmstadt 98","VfL Bochum","VfL Osnabrück","VfL Wolfsburg"],
+    2: ["Alemannia Aachen","Arminia Bielefeld","Erzgebirge Aue","Borussia Dortmund II","Dynamo Dresden","Rot-Weiss Essen","Energie Cottbus","Hannover 96 II","FC Ingolstadt","Viktoria Köln","Waldhof Mannheim","1860 Münih","VfL Osnabrück","Hansa Rostock","1. FC Saarbrücken","SV Sandhausen","VfB Stuttgart II","SpVgg Unterhaching","SC Verl","SV Wehen Wiesbaden"],
+    1: ["Alemannia Aachen","Arminia Bielefeld","Erzgebirge Aue","Borussia Dortmund II","Dynamo Dresden","Energie Cottbus","FC Ingolstadt","Viktoria Köln","Waldhof Mannheim","1860 Münih","VfL Osnabrück","Hansa Rostock","1. FC Saarbrücken","SV Sandhausen","VfB Stuttgart II","SpVgg Unterhaching","SC Verl","SV Wehen Wiesbaden"],
+    0: ["Alemannia Aachen","Arminia Bielefeld","Dynamo Dresden","Energie Cottbus","FC Ingolstadt","Viktoria Köln","Waldhof Mannheim","1860 Münih","Hansa Rostock","1. FC Saarbrücken","SV Sandhausen","VfB Stuttgart II","SpVgg Unterhaching","SC Verl","SV Wehen Wiesbaden"]
+  },
+  "Fransa": {
+    4: ["AJ Auxerre","Angers SCO","AS Monaco","ESTAC Troyes","FC Lorient","FC Nantes","Le Havre AC","Le Mans FC","Lille OSC","OGC Nice","Olympique Marseille","Olympique Lyonnais","Paris FC","Paris Saint-Germain","RC Lens","RC Strasbourg","Stade Brestois","Stade Rennais","Toulouse FC"],
+    3: ["AS Nancy-Lorraine","AS Saint-Étienne","Clermont Foot","Dijon FCO","EA Guingamp","FC Annecy","FC Metz","FC Nantes","FC Sochaux","Grenoble Foot 38","Montpellier HSC","Pau FC","Red Star FC","Rodez AF","Stade de Reims","Stade Lavallois","US Boulogne","USL Dunkerque"],
+    2: ["AS Nancy-Lorraine","Valenciennes FC","FC Sochaux-Montbéliard","Dijon FCO","US Orléans","Le Mans FC","Quevilly-Rouen","US Concarneau","FC Versailles","Red Star FC","Nîmes Olympique","LB Châteauroux","FC Rouen","FC Villefranche","Bourg Péronnas","Aubagne FC","Paris 13 Atletico","US Boulogne"],
+    1: ["AS Nancy-Lorraine","Valenciennes FC","FC Sochaux-Montbéliard","Dijon FCO","US Orléans","Le Mans FC","Quevilly-Rouen","US Concarneau","FC Versailles","Red Star FC","Nîmes Olympique","LB Châteauroux","FC Rouen","FC Villefranche","Bourg Péronnas","Aubagne FC"],
+    0: ["AS Nancy-Lorraine","Valenciennes FC","FC Sochaux-Montbéliard","Dijon FCO","US Orléans","Le Mans FC","Quevilly-Rouen","US Concarneau","FC Versailles","Red Star FC","Nîmes Olympique","LB Châteauroux","FC Rouen","FC Villefranche"]
+  }
+};
 function professionalTeamPool(country = state.leagueCountry, tier = state.proTier) {
+  const expanded = EXPANDED_LEAGUE_ROSTERS[country];
+  if (expanded && expanded[tier]?.length) return [...expanded[tier]];
   const countryData = CLUB_LEAGUE_DATA[country];
   if (countryData) {
     const division = countryData.divisions.find(item => item.tier === tier);
@@ -1124,7 +1339,7 @@ function currentLeague() {
   if (state.leagueKind === "amateur") return "Amatör Yerel Küme";
   if (state.leagueKind === "regional") return `${state.academyDivision} Bölgesel Akademi Ligi`;
   if (state.leagueKind === "youth") return `${state.academyDivision} Gelişim Ligi`;
-  if (state.leagueKind === "europe") return "Avrupa U21 Ligi";
+  if (state.leagueKind === "europe") return "Avrupa profesyonel ligi";
   if ((state.leagueKind === "professional" || state.pro) && state.pro) {
     const countryDivision = CLUB_LEAGUE_DATA[state.leagueCountry]?.divisions.find(item => item.tier === state.proTier);
     return countryDivision ? countryDivision.name : ["Bölgesel Lig", "3. Lig", "2. Lig", "1. Lig", "Süper Lig"][Math.min(state.proTier, 4)];
@@ -1133,7 +1348,12 @@ function currentLeague() {
 }
 function currentClub() { return state.club || `${state.city} Mahalle FK`; }
 function totalLeagueRounds() { return state.fixtures.length || 38; }
-function currentRound() { return ((state.week - 1) % totalLeagueRounds()) + 1; }
+function currentRound() {
+  const rounds = totalLeagueRounds();
+  if (!rounds) return 1;
+  const elapsedRounds = Math.max(0, state.week - (state.leagueOffset || 0) - 1);
+  return (elapsedRounds % rounds) + 1;
+}
 function setupLeague(clubName, kind, division = "U19") {
   const regionalClubs = state.originRegion === "asia" ? ASIAN_REGIONAL_CLUBS :
     state.originRegion === "europe" ? EUROPEAN_REGIONAL_CLUBS : REGIONAL_ACADEMY_CLUBS;
@@ -1155,6 +1375,10 @@ function setupLeague(clubName, kind, division = "U19") {
   const configuredTeams = [clubName, ...new Set(teamPool.filter(team => team !== clubName))];
   const teams = kind === "professional" ? configuredTeams : configuredTeams.slice(0, 20);
   state.leagueKind = kind;
+  if (state.stats) {
+    const prestige = leaguePrestigeProfile();
+    state.stats.fame = clamp(state.stats.fame, 0, prestige.fameCap);
+  }
   state.fixtures = [];
   state.standings = teams.map(name => ({ name, ...teamLocation(name), played: 0, wins: 0, draws: 0, losses: 0, goalsFor: 0, goalsAgainst: 0, points: 0 }));
   const rotation = [...teams];
@@ -1177,6 +1401,7 @@ function setupLeague(clubName, kind, division = "U19") {
   })));
   state.fixtures.push(...secondHalf);
   state.rival = teams.find(team => team !== clubName) || "";
+  state.leagueOffset = Math.max(0, state.week - 1);
 }
 function fixtureForCurrentRound() {
   const round = state.fixtures[currentRound() - 1] || [];
@@ -1240,6 +1465,12 @@ function nextOpponent() {
   return teams[(state.week * 3 + state.matches) % teams.length];
 }
 function isDerby(opponent) { return state.rival === opponent || (!state.pro && /Güngören|Gaziosmanpaşa/.test(opponent)); }
+function derbyStressLevel(match = state.match) {
+  if (!match || !match.derby) return 0;
+  const fatiguePenalty = Math.max(0, state.stats.fatigue - 55) * 0.08;
+  const moralShield = Math.max(0, state.stats.morale - 70) * 0.06;
+  return clamp(Math.round(10 + fatiguePenalty - moralShield), 4, 18);
+}
 function calendarLabel() { return `Sezon ${state.season || 1} · ${state.leagueKind ? currentRound() : state.week}. hafta`; }
 function statBar(name, key, icon, tone, caption) {
   const value = Math.round(state.stats[key]);
@@ -1439,7 +1670,7 @@ function renderDashboard() {
     </div>
     <div class="dashboard-grid">
       <div class="panel"><div class="panel-heading"><h2>Sıradaki maç</h2><span>${state.injury ? "Sakatlık süreci" : "Hafta sonu"}</span></div>
-        <div class="next-match"><div class="club"><span class="club-badge">${escapeHtml(teamLabel(currentClub()).slice(0, 2).toUpperCase())}</span>${escapeHtml(teamLabel(currentClub()))}</div><div class="match-time"><span>${isDerby(opponent) ? "DERBİ" : "MAÇ"} · ${state.week}. HAFTA</span><strong>VS</strong></div><div class="club" style="flex-direction:row-reverse;text-align:right">${escapeHtml(teamLabel(opponent))}<span class="club-badge opponent">${escapeHtml(teamLabel(opponent).slice(0, 2).toUpperCase())}</span></div></div>
+        <div class="next-match"><div class="club">${teamCrest(currentClub())}<span>${escapeHtml(teamLabel(currentClub()))}</span></div><div class="match-time"><span>${isDerby(opponent) ? "DERBİ" : "MAÇ"} · ${state.week}. HAFTA</span><strong>VS</strong></div><div class="club" style="flex-direction:row-reverse;text-align:right"><span>${escapeHtml(teamLabel(opponent))}</span>${teamCrest(opponent, true)}</div></div>
         <div class="last-result"><span>Son karşılaşma</span><strong>${escapeHtml(state.lastResult)}</strong><button class="text-link" data-page="match">Maça git →</button></div></div>
       <div class="panel"><div class="panel-heading"><h2>Hikâyenden izler</h2><span>KELEBEK ETKİSİ</span></div><div class="feed-list">${eventHtml}</div></div>
       <div class="panel phone-card"><div class="panel-heading"><h2>Telefon & sosyal akış</h2><span>${state.transferOffer ? "TEKLİF" : "GÜNDEM"}</span></div><div class="feed-item"><span class="feed-icon">${phoneItem.icon}</span><div><strong>${escapeHtml(phoneItem.title)}</strong><small>${escapeHtml(phoneItem.text)}</small></div></div><button class="button button-secondary" data-page="${phonePage}">${state.transferOffer ? "Teklifi yönet →" : "Tribün Sesi'ni aç →"}</button></div>
@@ -1453,18 +1684,27 @@ function renderLeague() {
   const roundFixtures = state.fixtures[round - 1] || [];
   const table = state.standings.map((team, index) => {
     const location = team.city ? team : teamLocation(team.name);
-    return `<tr class="${team.name === currentClub() ? "my-team" : ""}"><td>${index + 1}</td><th>${escapeHtml(teamLabel(team.name))}</th><td>${escapeHtml(location.country)} · ${escapeHtml(location.city)} / ${escapeHtml(location.district)}</td><td>${escapeHtml(teamManager(team.name))}</td><td>${team.played}</td><td>${team.wins}</td><td>${team.draws}</td><td>${team.losses}</td><td>${team.goalsFor - team.goalsAgainst}</td><td><strong>${team.points}</strong></td></tr>`;
+    return `<tr class="${team.name === currentClub() ? "my-team" : ""}"><td>${index + 1}</td><th><span class="table-team">${teamCrest(team.name, team.name !== currentClub())}<span>${escapeHtml(teamLabel(team.name))}</span></span></th><td>${escapeHtml(location.country)} · ${escapeHtml(location.city)} / ${escapeHtml(location.district)}</td><td>${team.played}</td><td>${team.wins}</td><td>${team.draws}</td><td>${team.losses}</td><td>${team.goalsFor - team.goalsAgainst}</td><td><strong>${team.points}</strong></td></tr>`;
   }).join("");
   const offer = state.transferOffer ? `<div class="panel scout-offer"><div><div class="eyebrow">SCOUT TEKLİFİ · ${escapeHtml(teamLabel(state.transferOffer.club))}</div><h2>${escapeHtml(teamLabel(state.transferOffer.team))} kadrosuna davet</h2><p class="subtle">${escapeHtml(state.transferOffer.note.replace(state.transferOffer.club, teamLabel(state.transferOffer.club)))}</p></div><div class="action-row"><button class="button button-primary" data-transfer="accept">Teklifi kabul et</button><button class="button button-secondary" data-transfer="decline">Şimdilik reddet</button></div></div>` : `<div class="panel scout-panel"><div class="panel-heading"><h2>Avrupa scout ağı</h2><span>${state.professionalAcademy || state.pro ? "AKTİF TAKİP" : "KİLİTLİ"}</span></div><p class="subtle">${state.professionalAcademy || state.pro ? `Şöhret ${Math.round(state.stats.fame)} · Ortalama reyting ${state.matches ? (state.ratingTotal / state.matches).toFixed(1) : "—"}. 19 yaşından itibaren yüksek form ve görünürlük Avrupa kulüplerinin dikkatini çeker.` : "Elit U19 veya profesyonel A takım seviyesine ulaştığında Avrupa scoutları takip etmeye başlar."}</p></div>`;
   const careerManagement = renderCareerManagement();
+  const seasonSummary = state.seasonHistory && state.seasonHistory[0]
+    ? `<div class="panel season-result-panel"><div class="panel-heading"><h2>Sezon sonu sonucu</h2><span>${state.seasonHistory[0].season}. SEZON</span></div><p class="subtle">${escapeHtml(teamLabel(currentClub()))} <strong>${state.seasonHistory[0].rank ? `${state.seasonHistory[0].rank}. sırada tamamladı` : "lig sonucunu tamamladı"}</strong> · ${escapeHtml(state.seasonHistory[0].leagueResult || "Lig tamamlandı")}${state.seasonHistory[0].champion ? " · ŞAMPİYON" : ""}</p></div>`
+    : "";
+  const coachMessage = state.coachTrust >= 80
+    ? "Antrenman disiplinin ve maç formun çok iyi. Teknik direktörün seni kadroda istikrarlı tutuyor."
+    : state.coachTrust >= 55
+      ? "Son haftalardaki performansın kabul edilebilir. Bir üst 11 sırası için maç reytingini yükseltmelisin."
+      : "Teknik direktörün performansından endişeli. Disiplinli plan ve daha yüksek maç reytingi gerekir.";
   if (!state.fixtures.length || !state.standings.length) return `<section class="page">${heading("league")}${renderCareerPath()}<div class="panel scout-panel"><h2>Kariyer basamağın</h2><p class="subtle">Performansın ve yaşın ilerledikçe yerel ligden profesyonel A takıma yükselirsin.</p></div>${careerManagement}${offer}</section>`;
   return `<section class="page">${heading("league")}
     ${renderCareerPath()}
     ${renderOriginPanel()}
+    ${seasonSummary}
     ${["regional", "u19", "international"].includes(state.careerStage) || state.firstTeam ? `<div class="panel trust-panel"><div class="panel-heading"><h2>Hoca güveni</h2><strong>${Math.round(state.coachTrust)}%</strong></div><div class="stat-track"><i style="width:${state.coachTrust}%"></i></div><p class="subtle">${state.firstTeam ? "A takım kadrosundasın." : "Üst düzey performans ve disiplin, sonraki basamağın anahtarı."}</p></div>` : ""}
     ${careerManagement}
-    <div class="two-column league-layout"><div class="panel table-panel"><div class="panel-heading"><h2>${escapeHtml(currentLeague())} · Puan durumu</h2><span>${state.season}. SEZON</span></div><div class="table-scroll"><table class="standings-table"><thead><tr><th>#</th><th>Takım</th><th>Ülke / il / ilçe</th><th>Teknik direktör</th><th>O</th><th>G</th><th>B</th><th>M</th><th>AV</th><th>P</th></tr></thead><tbody>${table}</tbody></table></div></div>
-    <aside><div class="panel"><div class="panel-heading"><h2>${round}. hafta fikstürü</h2><span>${state.standings.length} TAKIM · ${state.fixtures.length} HAFTA</span></div><div class="fixture-list">${roundFixtures.map(fixture => `<div class="fixture-row ${fixture.home === currentClub() || fixture.away === currentClub() ? "my-fixture" : ""}"><span class="fixture-team"><strong>${escapeHtml(teamLabel(fixture.home))}</strong><small>${escapeHtml(teamLocationLabel(fixture.home))}</small></span><strong>${fixture.homeScore === null ? "– : –" : `${fixture.homeScore} : ${fixture.awayScore}`}</strong><span class="fixture-team"><strong>${escapeHtml(teamLabel(fixture.away))}</strong><small>${escapeHtml(teamLocationLabel(fixture.away))}</small></span></div>`).join("")}</div></div>${offer}</aside></div>
+    <div class="two-column league-layout"><div class="panel table-panel"><div class="panel-heading"><h2>${escapeHtml(currentLeague())} · Puan durumu</h2><span>${state.season}. SEZON</span></div><div class="table-scroll"><table class="standings-table"><thead><tr><th>#</th><th>Takım</th><th>Ülke / il / ilçe</th><th>O</th><th>G</th><th>B</th><th>M</th><th>AV</th><th>P</th></tr></thead><tbody>${table}</tbody></table></div></div>
+    <aside><div class="panel coach-message"><div class="panel-heading"><h2>Teknik direktörden mesaj</h2><span>GÜVEN ${Math.round(state.coachTrust)}%</span></div><p class="subtle">${escapeHtml(coachMessage)}</p></div><div class="panel"><div class="panel-heading"><h2>${round}. hafta fikstürü</h2><span>${state.standings.length} TAKIM · ${state.fixtures.length} HAFTA</span></div><div class="fixture-list">${roundFixtures.map(fixture => `<div class="fixture-row ${fixture.home === currentClub() || fixture.away === currentClub() ? "my-fixture" : ""}"><span class="fixture-team">${teamCrest(fixture.home)}<strong>${escapeHtml(teamLabel(fixture.home))}</strong><small>${escapeHtml(teamLocationLabel(fixture.home))}</small></span><strong>${fixture.homeScore === null ? "– : –" : `${fixture.homeScore} : ${fixture.awayScore}`}</strong><span class="fixture-team">${teamCrest(fixture.away, true)}<strong>${escapeHtml(teamLabel(fixture.away))}</strong><small>${escapeHtml(teamLocationLabel(fixture.away))}</small></span></div>`).join("")}</div></div>${offer}</aside></div>
   </section>`;
 }
 function renderCareerManagement() {
@@ -1502,7 +1742,7 @@ function renderMatch() {
   const opponent = nextOpponent();
   const match = state.match;
   const opponentName = match ? match.opponent : opponent;
-  const both = `<div class="scoreline"><div class="score-club"><span class="club-badge">${escapeHtml(teamLabel(currentClub()).slice(0, 2).toUpperCase())}</span><strong>${escapeHtml(teamLabel(currentClub()))}</strong><small>${escapeHtml(currentLeague())}</small></div><div class="score-center"><strong>${match ? `${match.scoreFor} : ${match.scoreAgainst}` : "VS"}</strong><small>${match && match.phase === "live" ? `${match.minute}′` : match ? "MAÇ SONU" : "HAFTA SONU"}</small></div><div class="score-club"><span class="club-badge opponent">${escapeHtml(teamLabel(opponentName).slice(0, 2).toUpperCase())}</span><strong>${escapeHtml(teamLabel(opponentName))}</strong><small>${isDerby(opponent) ? "DERBİ" : escapeHtml(currentLeague())}</small></div></div>`;
+  const both = `<div class="scoreline"><div class="score-club">${teamCrest(currentClub())}<strong>${escapeHtml(teamLabel(currentClub()))}</strong><small>${escapeHtml(currentLeague())}</small></div><div class="score-center"><strong>${match ? `${match.scoreFor} : ${match.scoreAgainst}` : "VS"}</strong><small>${match && match.phase === "live" ? `${match.minute}′` : match ? "MAÇ SONU" : "HAFTA SONU"}</small></div><div class="score-club">${teamCrest(opponentName, true)}<strong>${escapeHtml(teamLabel(opponentName))}</strong><small>${isDerby(opponent) ? "DERBİ" : escapeHtml(currentLeague())}</small></div></div>`;
   const tactics = [["attack", "🔥 Aşırı hücum", "Son dakikalarda gol ara · gol şansı ↑ · yorgunluk ↑"], ["balanced", "⚖ Dengeli", "Hücum ve savunma arasında orta yol"], ["controlled", "🎯 Kontrollü oyun", "Topa sahip ol · tempoyu düşür · rakibi hataya zorla"], ["defend", "🧱 Defansif kapan", "Skoru koru · savunma güveni ↑"]];
   const isLive = Boolean(match && match.phase === "live");
   const mentalityPanel = `<div class="panel mentality-panel ${isLive ? "live-mentality-panel" : ""}"><div class="panel-heading"><h2>Canlı taktik paneli</h2><span>${isLive ? "MAÇ İÇİ EMİR" : "MAÇ ÖNCESİ PLAN"}</span></div><div class="mentality-options">${tactics.map(([id, name, desc]) => `<button class="mentality-option ${state.mentality === id ? "selected" : ""}" data-mentality="${id}" aria-pressed="${state.mentality === id}"><strong>${name}</strong><small>${desc}</small></button>`).join("")}</div></div>`;
@@ -1513,7 +1753,7 @@ function renderMatch() {
     const highlight = match.highlight;
     content = `<div class="panel match-event"><div class="eyebrow">${highlight.minute}. DAKİKA · KRİTİK AN ${match.moments ? `· ${match.momentIndex + 1} / ${match.moments.length}` : ""}</div><div class="match-context">SKOR ${match.scoreFor}-${match.scoreAgainst} · RAKİP ${escapeHtml(teamLabel(match.opponent))}</div><h3>${escapeHtml(highlight.title)}</h3><p>${escapeHtml(highlight.description)}</p><div class="choice-grid">${highlight.choices.map((choice, index) => `<button class="choice-button" data-match-choice="${index}"><strong>${escapeHtml(choice.title)}</strong><small>${escapeHtml(choice.description)}</small></button>`).join("")}</div></div>${mentalityPanel}`;
   } else if (match && match.phase === "final") {
-    content = `${pressPanel}<div class="panel match-score-summary"><div class="eyebrow">HAFTA ${state.week} · MAÇ RAPORU</div><div class="rating-big">${match.rating.toFixed(1)}</div><p class="subtle">Maç reytingin · ${match.goals} gol · ${match.assists} asist</p><p><strong>${escapeHtml(match.outcome)}</strong></p><p class="rating-note">Gol reytinge +0,6 · Asist +0,3 · Performans, mevki, yorgunluk ve sonucu da hesaba katıldı.</p></div>
+    content = `${pressPanel}<div class="panel match-score-summary"><div class="eyebrow">HAFTA ${state.week} · MAÇ RAPORU</div><div class="rating-ring" style="--rating-angle:${Math.max(0, Math.min(10, match.rating)) * 36}deg"><div class="rating-big">${match.rating.toFixed(1)}</div></div><p class="subtle">Maç reytingin · ${match.goals} gol · ${match.assists} asist</p><p><strong>${escapeHtml(match.outcome)}</strong></p><p class="rating-note">Gol reytinge +0,6 · Asist +0,3 · Performans, mevki, yorgunluk ve sonucu da hesaba katıldı.</p></div>
       <div class="panel" style="margin-top:12px"><div class="panel-heading"><h2>Maç raporu</h2><span>${match.minute}′</span></div><div class="match-log">${match.log.map(item => `<div class="log-item"><span>${escapeHtml(item.text)}</span><strong>${item.value}</strong></div>`).join("")}</div>
       <div class="action-row match-advance-actions">${state.pendingPressConference ? `<span class="subtle">Haftayı ilerletmeden önce muhabirlerin sorusunu yanıtla.</span>` : `<button class="button button-primary" id="advance-week">Yeni haftaya geç →</button>`}<button class="button button-secondary" data-page="dashboard">Özete dön</button></div></div>`;
   } else if (state.matchPlayed) {
@@ -1524,12 +1764,15 @@ function renderMatch() {
     const bootStatus = state.equipped.boot
       ? `<span class="readiness-item"><strong>👟 Krampon bonusu aktif</strong><small>${escapeHtml(getItem(state.equipped.boot).name)} · bonus +${getItem(state.equipped.boot).bonus}</small></span>`
       : `<span class="readiness-item warning"><strong>⚠️ Krampon bonusu yok</strong><small>Ekipman bonusu olmadan sahaya çıkıyorsun.</small></span>`;
-    content = `${mentalityPanel}<div class="panel readiness-panel"><div class="panel-heading"><h2>Maç günü hazırlık odası</h2><span>HAFTA ${state.week}</span></div><div class="readiness-grid"><span class="readiness-item"><strong>Maç öncesi yorgunluk</strong><small>%${Math.round(state.stats.fatigue)} · haftalık yük</small></span><span class="readiness-item"><strong>Anlık enerji (stamina)</strong><small>%${Math.round(state.stats.energy)} · hazır güç havuzu</small></span>${bootStatus}<span class="readiness-item ready"><strong>✅ Isınma tamamlandı</strong><small>Maça çıkmaya hazırsın.</small></span></div><p class="subtle">Mentaliteni belirle; istersen son kez haftalık planına dön, hazır olduğunda tek tuşla maça başla.</p><div class="action-row pre-match-actions"><button class="button button-secondary" data-page="week">📅 Önce haftanı planla</button>${state.captain ? `<button class="button button-secondary" id="team-talk" ${state.captainTalkWeek === state.week ? "disabled" : ""}>Kaptan konuşması</button>` : ""}<button class="button button-primary kickoff-button" id="kickoff">⚽ MAÇA BAŞLA</button></div></div>`;
+    const derbyReady = isDerby(opponent)
+      ? `<span class="readiness-item warning"><strong>🔥 Derbi baskısı</strong><small>Stres ve faul/kart riski artar; moral ve uyum riski azaltır.</small></span>`
+      : `<span class="readiness-item ready"><strong>Lig maçı hazırlığı</strong><small>Standart baskı ve kart riski.</small></span>`;
+    content = `${mentalityPanel}<div class="panel readiness-panel"><div class="panel-heading"><h2>Maç günü hazırlık odası</h2><span>HAFTA ${state.week}</span></div><div class="readiness-grid"><span class="readiness-item"><strong>Maç öncesi yorgunluk</strong><small>%${Math.round(state.stats.fatigue)} · haftalık yük</small></span><span class="readiness-item"><strong>Anlık enerji (stamina)</strong><small>%${Math.round(state.stats.energy)} · hazır güç havuzu</small></span>${bootStatus}${derbyReady}</div><p class="subtle">${isDerby(opponent) ? "Derbi havası seni daha gergin ve daha istekli yapar. Dinlenme, moral ve takım uyumu hata riskini dengeler." : "Mentaliteni belirle; istersen son kez haftalık planına dön, hazır olduğunda tek tuşla maça başla."}</p><div class="action-row pre-match-actions"><button class="button button-secondary" data-page="week">📅 Önce haftanı planla</button>${state.captain ? `<button class="button button-secondary" id="team-talk" ${state.captainTalkWeek === state.week ? "disabled" : ""}>Kaptan konuşması</button>` : ""}<button class="button button-primary kickoff-button" id="kickoff">⚽ MAÇA BAŞLA</button></div></div>`;
   }
   const weatherLabel = match && match.weather ? match.weather : "Hava maç başında belli olur";
   const surfaceLabel = match && match.surface ? match.surface : getOriginSurface();
   const mobilePitch = `<div class="mobile-pitch" role="img" aria-label="Dikey mini saha, hücum yönü yukarı"><span class="pitch-goal"></span><span class="pitch-box pitch-box-top"></span><span class="pitch-center-circle"></span><span class="pitch-line"></span><span class="pitch-box pitch-box-bottom"></span><span class="pitch-player pitch-player-one"></span><span class="pitch-player pitch-player-two"></span><span class="pitch-player pitch-player-three"></span><span class="pitch-opponent pitch-opponent-one"></span><span class="pitch-opponent pitch-opponent-two"></span><span class="pitch-ball"></span><small>HÜCUM ↑</small></div>`;
-  return `<section class="${isLive ? "page match-page-live" : "page"}">${heading("match")}${renderStoryEvent()}<div class="match-hero ${isLive ? "live-match-hero" : ""}">${both}${mobilePitch}<div class="match-meta"><span>${calendarLabel()}</span><span>${isDerby(opponent) ? "⚡ DERBİ" : "🏟 Maç günü"}</span><span>${escapeHtml(currentLeague())}</span><span>${escapeHtml(teamLocationLabel(currentClub()))}</span><span>${escapeHtml(surfaceLabel)}</span><span>${escapeHtml(weatherLabel)}</span>${state.storyTraits.shirtNumber ? `<span>FORMA ${state.storyTraits.shirtNumber}</span>` : ""}${state.storyTraits.freeKickStyle ? `<span>FRİKİK · ${escapeHtml(state.storyTraits.freeKickStyle)}</span>` : ""}</div></div><div class="match-content ${isLive ? "match-content-live" : ""}">${content}</div></section>${mobileTactics}`;
+  return `<section class="${isLive ? "page match-page-live" : "page"}">${heading("match")}${renderStoryEvent()}<div class="match-hero ${isLive ? "live-match-hero" : ""}">${both}${mobilePitch}<div class="match-meta"><span>${calendarLabel()}</span><span>${isDerby(opponent) ? "⚡ DERBİ" : "🏟 Maç günü"}</span>${isDerby(opponent) ? `<span class="derby-stress-tag">DERBİ STRESİ · ${Math.round(state.stats.stress)}%</span>` : ""}<span>${escapeHtml(currentLeague())}</span><span>${escapeHtml(teamLocationLabel(currentClub()))}</span><span>${escapeHtml(surfaceLabel)}</span><span>${escapeHtml(weatherLabel)}</span>${state.storyTraits.shirtNumber ? `<span>FORMA ${state.storyTraits.shirtNumber}</span>` : ""}${state.storyTraits.freeKickStyle ? `<span>FRİKİK · ${escapeHtml(state.storyTraits.freeKickStyle)}</span>` : ""}</div></div><div class="match-content ${isLive ? "match-content-live" : ""}">${content}</div></section>${mobileTactics}`;
 }
 function productTierName(tier) { return ["Başlangıç", "Amatör", "Kaliteli", "Pro", "Elit"][tier] || "Elit"; }
 function productKindLabel(kind) {
@@ -1537,6 +1780,40 @@ function productKindLabel(kind) {
 }
 function productKindIcon(kind) {
   return { boot: "👟", accessory: "✦", outfit: "🧥", grooming: "✂", consumable: "🥗" }[kind] || "✦";
+}
+function itemVisual(item) {
+  const kind = item && item.kind ? item.kind : "fallback";
+  const name = item && item.name ? item.name : "Mağaza ürünü";
+  const lowerName = name.toLocaleLowerCase("tr");
+  let variant = kind;
+  if (kind === "outfit" && /clean-fit|minimalist/.test(lowerName)) variant = "clean-fit";
+  if (kind === "boot") variant = /altın|gold/.test(lowerName) ? "gold-boot" : "boot";
+  if (kind === "outfit") variant = /lüks|luxury|takım elbise/.test(lowerName) ? "premium-outfit" : variant;
+  if (kind === "grooming") variant = /parfüm|esans/.test(lowerName) ? "perfume" : "grooming";
+  if (kind === "consumable") variant = /kreatin|protein|beslenme|tiramisu/.test(lowerName) ? "nutrition" : "consumable";
+  if (kind === "accessory") variant = "accessory";
+  const glyph = kind === "boot" ? "◆" : kind === "outfit" ? "▰" : kind === "grooming" ? "✦" : kind === "consumable" ? "＋" : kind === "accessory" ? "✧" : "✦";
+  const label = String(name).slice(0, 2).toLocaleUpperCase("tr");
+  return `<span class="item-logo item-logo-${variant}" role="img" aria-label="${escapeHtml(name)} logosu"><span class="item-logo-glyph">${glyph}</span><strong>${escapeHtml(label)}</strong><i></i></span>`;
+}
+function assetVisual(asset, type = "home") {
+  const name = asset && asset.name ? asset.name : "Yaşam alanı";
+  const lowerName = name.toLocaleLowerCase("tr");
+  let variant = type;
+  if (type === "home") {
+    if (/odası|mahalle/.test(lowerName)) variant = "neighborhood-room";
+    else if (/villa/.test(lowerName)) variant = "villa";
+    else if (/rezidans|manzaralı/.test(lowerName)) variant = "residence";
+    else variant = "home";
+  } else if (type === "car") {
+    if (/bisiklet/.test(lowerName)) variant = "bike";
+    else if (/motor/.test(lowerName) || /raider|naked|premium|commuter|qj|tvs|yamaha|honda|bajaj|kuba/.test(lowerName)) variant = "motorcycle";
+    else if (/spor otomobil|gt|sedan|hatchback|tofaş/.test(lowerName)) variant = "car";
+  } else if (type === "entertainment") {
+    variant = /konsol|televizyon|tv/.test(lowerName) ? "gaming" : "entertainment";
+  }
+  const glyph = type === "car" ? "◆" : type === "entertainment" ? "▷" : "⌂";
+  return `<span class="asset-logo asset-logo-${variant}" role="img" aria-label="${escapeHtml(name)} görseli"><span>${glyph}</span><i></i></span>`;
 }
 function renderShop() {
   let items = CATALOG.filter(item => shopFilter === "all" || item.kind === shopFilter);
@@ -1552,7 +1829,7 @@ function renderShop() {
       const action = item.kind === "consumable" && owned
         ? `<button class="button button-primary" data-use="${item.id}">Kullan</button>`
         : `<button class="button ${owned ? "button-secondary" : "button-primary"}" data-buy="${item.id}" ${owned ? "disabled" : ""}>${owned ? "Alındı" : "Satın al"}</button>`;
-      return `<article class="product-card"><div class="product-art"><span>${productKindIcon(item.kind)}</span></div><div class="product-info"><small>${escapeHtml(item.brand)} · ${productTierName(item.tier)} · ${productKindLabel(item.kind)}</small><h3>${escapeHtml(item.name)}</h3><p class="product-desc">${escapeHtml(item.description || "Tarzını ve ekipman koleksiyonunu tamamla.")}</p><small class="product-effect">${escapeHtml(item.effectText || `Ekipman bonusu +${item.bonus}`)}</small><div class="product-footer"><span class="product-price">${moneyText(item.cost)}</span>${action}</div></div></article>`;
+      return `<article class="product-card"><div class="product-art">${itemVisual(item)}</div><div class="product-info"><small>${escapeHtml(item.brand)} · ${productTierName(item.tier)} · ${productKindLabel(item.kind)}</small><h3>${escapeHtml(item.name)}</h3><p class="product-desc">${escapeHtml(item.description || "Tarzını ve ekipman koleksiyonunu tamamla.")}</p><small class="product-effect">${escapeHtml(item.effectText || `Ekipman bonusu +${item.bonus}`)}</small><div class="product-footer"><span class="product-price">${moneyText(item.cost)}</span>${action}</div></div></article>`;
     }).join("")}</div>
     <p class="rating-note" style="margin-top:14px">Toplam ${CATALOG.length} ürün: krampon, aksesuar, sokak stili, kişisel bakım ve tek kullanımlık beslenme ürünleri. Pro/elit ekipmanlar kariyer seviyesine göre açılır.</p></section>`;
 }
@@ -1574,11 +1851,16 @@ function renderWardrobe() {
   const ownedAccessories = state.inventory.map(getItem).filter(item => item && item.kind === "accessory");
   const ownedOutfits = state.inventory.map(getItem).filter(item => item && item.kind === "outfit");
   const ownedGrooming = state.inventory.map(getItem).filter(item => item && item.kind === "grooming");
-  const selectItem = (item, type) => `<div class="equipped-card"><div class="equip-art">${productKindIcon(type)}</div><div style="flex:1"><strong>${escapeHtml(item ? item.name : `Henüz ${productKindLabel(type).toLocaleLowerCase("tr")} seçilmedi`)}</strong><small>${item ? `${escapeHtml(item.brand)} · ${productTierName(item.tier)}` : "Market'ten satın alabilirsin"}</small>${item ? `<small class="bonus-line">${escapeHtml(item.effectText || `Ekipman bonusu +${item.bonus}`)}</small>` : ""}</div></div>`;
+  const selectItem = (item, type) => `<div class="equipped-card"><div class="equip-art">${item ? itemVisual(item) : itemVisual({ kind: type, name: productKindLabel(type) })}</div><div style="flex:1"><strong>${escapeHtml(item ? item.name : `Henüz ${productKindLabel(type).toLocaleLowerCase("tr")} seçilmedi`)}</strong><small>${item ? `${escapeHtml(item.brand)} · ${productTierName(item.tier)}` : "Market'ten satın alabilirsin"}</small>${item ? `<small class="bonus-line">${escapeHtml(item.effectText || `Ekipman bonusu +${item.bonus}`)}</small>` : ""}</div></div>`;
   const ownedList = (items, type) => items.length
-    ? items.map(item => `<div class="schedule-list"><strong>${escapeHtml(item.name)}</strong><button class="button ${state.equipped[type] === item.id ? "button-secondary" : "button-quiet"}" data-equip="${item.id}">${state.equipped[type] === item.id ? "Kuşanıldı" : "Kuşan"}</button></div>`).join("")
+    ? items.map(item => `<div class="schedule-list wardrobe-owned-item">${itemVisual(item)}<strong>${escapeHtml(item.name)}</strong><button class="button ${state.equipped[type] === item.id ? "button-secondary" : "button-quiet"}" data-equip="${item.id}">${state.equipped[type] === item.id ? "Kuşanıldı" : "Kuşan"}</button></div>`).join("")
     : `<div class="empty-state">Henüz ürünün yok. <button class="text-link" data-page="shop">Markete git →</button></div>`;
-  return `<section class="page">${heading("wardrobe")}<div class="wardrobe-grid">
+  const appearanceEditor = `<div class="panel appearance-editor"><div class="panel-heading"><h2>Görünüm düzeni</h2><span>KİŞİSEL TARZ</span></div><div class="appearance-fields">
+    <label>Maç günü <select data-appearance="match"><option ${state.appearance.match === "Kulüp forması" ? "selected" : ""}>Kulüp forması</option><option ${state.appearance.match === "Siyah maç kombini" ? "selected" : ""}>Siyah maç kombini</option><option ${state.appearance.match === "Beyaz deplasman" ? "selected" : ""}>Beyaz deplasman</option></select></label>
+    <label>Günlük stil <select data-appearance="street"><option ${state.appearance.street === "Mahalle stili" ? "selected" : ""}>Mahalle stili</option><option ${state.appearance.street === "Minimalist şehir" ? "selected" : ""}>Minimalist şehir</option><option ${state.appearance.street === "Premium street" ? "selected" : ""}>Premium street</option></select></label>
+    <label>Kişisel bakım <select data-appearance="grooming"><option ${state.appearance.grooming === "Klasik mahalle berberi" ? "selected" : ""}>Klasik mahalle berberi</option><option ${state.appearance.grooming === "Modern fade" ? "selected" : ""}>Modern fade</option><option ${state.appearance.grooming === "Özel sahne görünümü" ? "selected" : ""}>Özel sahne görünümü</option></select></label>
+  </div></div>`;
+  return `<section class="page">${heading("wardrobe")}${appearanceEditor}<div class="wardrobe-grid">
     <div class="panel"><div class="panel-heading"><h2>Maç günü</h2><span>OTOMATİK KUŞANILIR</span></div><div class="equipped-card"><div class="equip-art">⚽</div><div><strong>${escapeHtml(state.appearance.match)}</strong><small>${escapeHtml(teamLabel(currentClub()))} · maç forması ve tozluk</small></div></div>${selectItem(boot, "boot")}
     <div class="section-title"><h2>Sahip olduğun kramponlar</h2></div>${ownedList(ownedBoots, "boot")}</div>
     <div class="panel"><div class="panel-heading"><h2>Sokak stili</h2><span>GÜNLÜK HAYAT</span></div><div class="equipped-card"><div class="equip-art">♧</div><div><strong>${escapeHtml(state.appearance.street)}</strong><small>Mahalle, okul ve esnaf ziyaretlerinde</small></div></div>${selectItem(accessory, "accessory")}
@@ -1597,7 +1879,7 @@ function renderLife() {
     const actionLabel = type === "car" ? tradeIn ? `Yükselt · takas ${moneyText(tradeIn)}` : "Garaja al" : asset.cost ? "Satın al" : "Taşın";
     const button = owned ? `<button class="button button-secondary" disabled>Sahip</button>` : locked ? `<button class="button button-quiet" disabled>${requiredLeague} gerekli</button>` : `<button class="button button-primary" data-asset="${type}:${asset.id}" ${canAfford ? "" : "disabled"}>${actionLabel}</button>`;
     const displayedCost = asset.cost ? `${moneyText(Math.max(0, asset.cost - tradeIn))}${tradeIn ? " · takas sonrası" : ""}` : "Ücretsiz";
-    return `<article class="asset-card"><div class="asset-icon">${asset.icon}</div><h3>${escapeHtml(asset.name)}</h3><p>${escapeHtml(asset.desc)}</p><div class="asset-meta"><span>${escapeHtml(asset.bonus)}</span><strong>${displayedCost}</strong></div>${button}</article>`;
+    return `<article class="asset-card"><div class="asset-icon">${assetVisual(asset, type)}</div><h3>${escapeHtml(asset.name)}</h3><p>${escapeHtml(asset.desc)}</p><div class="asset-meta"><span>${escapeHtml(asset.bonus)}</span><strong>${displayedCost}</strong></div>${button}</article>`;
   };
   const motorcycle = vehicleDetails(state.car);
   const motorActions = motorcycle && motorcycle.type === "motorcycle"
@@ -1749,7 +2031,8 @@ function initStartDialog() {
   document.querySelectorAll('input[name="start"]').forEach(input => input.addEventListener("change", updateStartFields));
   updateStartFields();
   const dialog = document.getElementById("start-dialog");
-  if (!state.player && !dialog.open) dialog.showModal();
+  const welcome = document.getElementById("welcome-dialog");
+  if (!state.player && welcome && !welcome.open && !dialog.open) welcome.showModal();
   document.getElementById("start-form").addEventListener("submit", event => {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
@@ -1830,8 +2113,7 @@ function initStartDialog() {
     const leagueKind = state.start === "street" ? "amateur" : state.start === "academy" ? "regional" :
       state.professionalAcademy ? "youth" : "professional";
     setupLeague(state.club, leagueKind, state.academyDivision);
-      state.leagueKind = kind;
-  state.leagueOffset = (state.matchPlayed ? state.week + 1 : state.week) - 1;
+    state.leagueOffset = (state.matchPlayed ? state.week + 1 : state.week) - 1;
     const teams = getTeams().filter(team => team !== currentClub());
     state.rival = teams[0] || `${state.city} Gençlik`;
     prepareWeek();
@@ -1926,7 +2208,7 @@ function applyPlan(id) {
   state.trainingStreak = ["training", "skills"].includes(id) ? state.trainingStreak + 1 : 0;
   const socialFocus = ["social", "cafe", "friends"].includes(id);
   state.socialStreak = socialFocus ? state.socialStreak + 1 : 0;
-  state.stats.skill = clamp(state.stats.skill + plan.skill + (["academy", "pro-academy"].includes(state.start) && id === "training" ? 1 : 0));
+  state.stats.skill = clamp(state.stats.skill + scaledSkillGain(plan.skill + (["academy", "pro-academy"].includes(state.start) && id === "training" ? 1 : 0)));
   state.stats.fatigue = clamp(state.stats.fatigue + plan.fatigue);
   state.stats.morale = clamp(state.stats.morale + plan.morale);
   state.stats.stress = clamp(state.stats.stress + plan.stress);
@@ -2016,6 +2298,9 @@ function applyInjury() {
     state.stats.mental = clamp(state.stats.mental - 4);
     state.stats.stress = clamp(state.stats.stress + 4);
     state.returnFear = true;
+  }
+  if (state.match && state.match.phase === "live") {
+    state.match.log.unshift({ text: `${state.match.minute}′ Sakatlık`, value: state.injury.name });
   }
   toast(`Sakatlık: ${state.injury.name}. Kariyerin devam ediyor; iyileşme süreci başladı.`);
 }
@@ -2111,7 +2396,7 @@ function beginMatch() {
   const opponent = nextOpponent();
   if (state.suspensionMatches > 0) {
     state.suspensionMatches--;
-    state.match = { phase: "final", opponent, scoreFor: 0, scoreAgainst: 0, minute: 90, goals: 0, assists: 0, rating: 0, outcome: "Disiplin cezası · tribünden izledin", log: [{ text: "Kırmızı kart cezan nedeniyle maçta forma giymedin.", value: "0-0 · Maç dışı" }] };
+    state.match = { phase: "final", opponent, scoreFor: 0, scoreAgainst: 0, minute: 90, goals: 0, assists: 0, assistMinutes: [], goalMinutes: [], rating: 0, outcome: "Disiplin cezası · tribünden izledin", log: [{ text: "Kırmızı kart cezan nedeniyle maçta forma giymedin.", value: "0-0 · Maç dışı" }] };
     recordLeagueRound(state.match);
     state.matchPlayed = true;
     render();
@@ -2130,6 +2415,12 @@ function beginMatch() {
   const rainChance = state.originRegion === "europe" ? 0.14 : state.originRegion === "asia" ? 0.11 : 0.08;
   const weather = weatherRoll < snowChance ? "Kar ve buz" : weatherRoll < snowChance + rainChance ? "Yağmurlu ve çamurlu" : "Açık";
   state.stats.energy = clamp(state.stats.energy - 4);
+  const derbyStress = derby
+    ? clamp(12 + Math.max(0, state.stats.fatigue - 55) * 0.12 - Math.max(0, state.stats.morale - 70) * 0.08 - Math.max(0, state.stats.chem - 70) * 0.05, 6, 20)
+    : 0;
+  if (derby) {
+    state.stats.stress = clamp(state.stats.stress + derbyStress);
+  }
   const commute = vehicleDetails(state.car);
   if (commute) {
     state.stats.energy = clamp(state.stats.energy - (commute.matchEnergyDrain || 0));
@@ -2138,7 +2429,7 @@ function beginMatch() {
   state.match = {
     phase: "live", opponent, scoreFor: 0, scoreAgainst: 0,
     minute: 1, goals: 0, assists: 0, log: [], highlight: null, derby, mentality: state.mentality, weather, surface: getOriginSurface(),
-    moments: [], momentIndex: 0, lastEventMinute: 0, startingEnergy: state.stats.energy, usedHighlightIds: []
+    moments: [], momentIndex: 0, lastEventMinute: 0, startingEnergy: state.stats.energy, usedHighlightIds: [], assistMinutes: [], goalMinutes: [], derbyStress
   };
   const expectedMoments = expectedCriticalMomentCount(state.mentality);
   const staminaAdjustment = state.stats.energy <= 40 ? 0.15 : state.stats.energy >= 75 ? 0.1 : 0;
@@ -2373,11 +2664,11 @@ function buildHighlight(minute, energy, mentality) {
   const match = state.match;
   if (energy <= 40) {
     const scenario = drawMatchScenario(LOW_ENERGY_SCENARIOS, roleScenarios);
-    return { ...scenario, minute, title: `Yorgunluk · ${scenario.title}`, description: formatMatchScenario(scenario, minute) };
+    return { ...scenario, minute, title: `${match.derby ? "Derbi tansiyonu · " : ""}Yorgunluk · ${scenario.title}`, description: `${match.derby ? "Tribünler ve rakip baskısı gerildi. " : ""}${formatMatchScenario(scenario, minute)}` };
   }
   const scenario = drawMatchScenario(roleScenarios);
   const title = energy >= 75 ? `Enerji yüksek · ${scenario.title}` : scenario.title;
-  return { id: scenario.id, minute, title, description: formatMatchScenario(scenario, minute), choices: scenario.choices };
+  return { id: scenario.id, minute, title: match.derby ? `Derbi tansiyonu · ${title}` : title, description: `${match.derby ? "Derbi atmosferinde yüksek tempo ve itiraz riski artıyor. " : ""}${formatMatchScenario(scenario, minute)}`, choices: scenario.choices };
 }
 function formatMatchScenario(scenario, minute) {
   const match = state.match;
@@ -2482,6 +2773,12 @@ function resolveHighlight(index) {
   if (["finish", "power", "pass"].includes(choice.effect) && state.mentality === "attack") successChance += 0.08;
   if (state.mentality === "attack") successChance -= 0.06;
   if (match.derby && state.activePerk !== "pressure") successChance -= 0.08;
+  if (match.derby) {
+    const derbyStressPenalty = (state.stats.stress - 55) * 0.0022;
+    const moraleBoost = (state.stats.morale - 65) * 0.0015;
+    const chemistryBoost = (state.stats.chem - 65) * 0.001;
+    successChance += moraleBoost + chemistryBoost - Math.max(0, derbyStressPenalty);
+  }
   if (state.activePerk === "free-kick" && ["power", "finish"].includes(choice.effect)) successChance += 0.2;
   if (state.activePerk === "speed" && choice.effect === "finish") successChance += 0.15;
   if (state.activePerk === "poacher" && ["finish", "power"].includes(choice.effect)) successChance += 0.12;
@@ -2523,14 +2820,21 @@ function resolveHighlight(index) {
     } else if (shotOutcome < 0.22) {
       match.log.unshift({ text: `${match.highlight.minute}′ Kaleci parmak ucuyla çıkardı`, value: "Korner" });
     } else if (["power", "panenka", "finish", "dribble"].includes(effect)) {
-      match.scoreFor++;
-      match.goals++;
-      match.log.unshift({ text: `${match.highlight.minute}′ ${effect === "panenka" ? "Panenka!" : effect === "dribble" ? "Çalımla gol!" : "Gol!"}`, value: "+0,6 reyting" });
+      const minute = match.highlight.minute;
+      if (match.scoreFor < 6 && match.goals < 3 && !match.goalMinutes.includes(minute)) {
+        match.scoreFor++;
+        match.goals++;
+        match.goalMinutes.push(minute);
+        match.log.unshift({ text: `${minute}′ ${effect === "panenka" ? "Panenka!" : effect === "dribble" ? "Çalımla gol!" : "Gol!"}`, value: "+0,6 reyting" });
+      }
     } else if (effect === "pass") {
-      match.assists++;
-      match.goals++;
-      match.scoreFor++;
-      match.log.unshift({ text: `${match.highlight.minute}′ Asist ve gol`, value: "+0,3 asist" });
+      const minute = match.highlight.minute;
+      if (match.scoreFor < 6 && match.assists < 3 && !match.assistMinutes.includes(minute)) {
+        match.assists++;
+        match.scoreFor++;
+        match.assistMinutes.push(minute);
+        match.log.unshift({ text: `${minute}′ Asist`, value: "+0,3 asist · takım golü" });
+      }
     } else if (effect === "hold") {
       match.log.unshift({ text: `${match.highlight.minute}′ Oyun soğutuldu`, value: "Topa sahip olma" });
     } else {
@@ -2545,8 +2849,9 @@ function resolveHighlight(index) {
     else if (effect === "pass") match.log.unshift({ text: `${match.highlight.minute}′ Pas araya girdi`, value: "Hücum sona erdi" });
     else if (effect === "hold") match.log.unshift({ text: `${match.highlight.minute}′ Top kaybı`, value: "Rakip baskısı" });
     else { match.scoreAgainst++; match.log.unshift({ text: `${match.highlight.minute}′ Rakip golü buldu`, value: "Savunma baskısı" }); }
-    state.stats.stress = clamp(state.stats.stress + 3);
+    state.stats.stress = clamp(state.stats.stress + (match.derby ? 5 : 3));
   }
+  normalizeMatchStatistics(match);
   if (state.returnFear) state.stats.mental = clamp(state.stats.mental + 1);
   const resolvedMinute = match.highlight.minute;
   match.highlight = null;
@@ -2560,9 +2865,25 @@ function resolveHighlight(index) {
   }
   completeMatchTimeline();
 }
+function applyLeagueFame(match, won) {
+  const prestige = leaguePrestigeProfile();
+  let fameChange = won ? 2.2 : match.scoreFor === match.scoreAgainst ? 0.8 : -1.2;
+  if (match.rating >= 8) fameChange += 2.4;
+  else if (match.rating >= 7) fameChange += 0.8;
+  else if (match.rating < 6) fameChange -= 1.6;
+  fameChange += match.goals * 0.75 + match.assists * 0.45;
+  if (fameChange >= 0) fameChange *= prestige.fameGain;
+  else fameChange *= prestige.fameLoss;
+  if (match.derby) fameChange *= 1.18;
+  state.stats.fame = clamp(state.stats.fame + fameChange, 0, prestige.fameCap);
+  const followerGain = Math.round((5 + match.goals * 8 + match.assists * 5) * (0.55 + prestige.level * 0.18));
+  state.mediaFollowers = Math.max(0, state.mediaFollowers + followerGain);
+  return fameChange;
+}
 function finishMatch() {
   const match = state.match;
   if (!match || match.phase !== "live") return;
+  normalizeMatchStatistics(match);
   match.scoreFor = Math.max(0, Number.isFinite(match.scoreFor) ? Math.floor(match.scoreFor) : 0);
   match.scoreAgainst = Math.max(0, Number.isFinite(match.scoreAgainst) ? Math.floor(match.scoreAgainst) : 0);
   match.minute = Math.max(match.minute, 90);
@@ -2598,11 +2919,14 @@ function finishMatch() {
   state.stats.fatigue = clamp(state.stats.fatigue + fatigueGain + tacticalFatigue + (equippedBoot ? equippedBoot.matchFatigue || 0 : 0));
   state.stats.energy = clamp(state.stats.energy - (match.derby ? 18 : 13));
   state.stats.morale = clamp(state.stats.morale + (won ? 7 : match.scoreFor === match.scoreAgainst ? 2 : -5) + derbyBonus);
-  state.stats.stress = clamp(state.stats.stress + (won ? -3 : 4));
-  state.stats.skill = clamp(state.stats.skill + (match.rating >= 7.5 ? 1 : 0) + (won ? 0.5 : 0));
+  const derbyStress = derbyStressLevel(match);
+  state.stats.stress = clamp(state.stats.stress + (won ? -Math.round(derbyStress * 0.45) : Math.round(derbyStress * 0.38)));
+  const matchSkillGain = (match.rating >= 7.5 ? 1 : 0) + (won ? 0.5 : 0);
+  state.stats.skill = clamp(state.stats.skill + scaledSkillGain(matchSkillGain));
   state.stats.mental = clamp(state.stats.mental + (match.rating >= 7.5 ? 1 : match.rating < 5.5 ? -1 : 0));
   state.stats.form = clamp(state.stats.form + (match.rating >= 8 ? 2 : match.rating >= 7 ? 1 : match.rating < 5.5 ? -2 : 0));
   if (state.returnFear) state.returnFear = false;
+  applyLeagueFame(match, won);
   state.fanLove = clamp(state.fanLove + (match.rating >= 8 ? 4 : match.rating < 6 ? -5 : 1));
   state.presidentOpinion = clamp(state.presidentOpinion + (match.rating >= 8 ? 3 : match.rating < 6 ? -3 : won ? 1 : 0));
   if (["regional", "u19", "international"].includes(state.careerStage)) {
@@ -2620,12 +2944,12 @@ function finishMatch() {
   state.streetMatchRisk = false;
   state.storyTraits.injuryRisk = false;
   if (Math.random() < injuryChance && !state.injury) applyInjury();
-  const cardChance = Math.max(0.003, 0.018 - state.storyTraits.refereeRespect * 0.002);
+  const cardChance = Math.max(0.003, (0.018 - state.storyTraits.refereeRespect * 0.002) * (match.derby ? 1.45 : 1) * (1 + Math.max(0, state.stats.stress - 70) / 400));
   if (Math.random() < cardChance) {
     state.yellowCards++;
     match.log.unshift({ text: `${match.minute}′ Sarı kart`, value: "Disiplin uyarısı" });
   }
-  if (Math.random() < 0.0015) {
+  if (Math.random() < (match.derby ? 0.0022 : 0.0015)) {
     state.suspensionMatches = 1;
     state.coachTrust = clamp(state.coachTrust - 4);
     match.log.unshift({ text: `${match.minute}′ Kırmızı kart`, value: "Bir maç ceza" });
@@ -2641,15 +2965,10 @@ function finishMatch() {
   }
   if (["amateur", "regional"].includes(state.careerStage)) {
     state.stats.streetRating = clamp(state.stats.streetRating + (match.rating >= 7.5 ? 2 : match.rating >= 6.5 ? 1 : -1) + (won ? 1 : 0));
-    state.stats.fame = clamp(state.stats.fame + (won ? 2 : 0.5) + match.goals + match.assists);
   }
   if (state.professionalAcademy) {
-    state.stats.fame = clamp(state.stats.fame + (won ? 2 : 0.5) + match.goals + match.assists);
-    state.mediaFollowers += randomInt(8, 35) + (match.goals + match.assists) * 25;
   }
   if (state.pro || state.professionalAcademy) {
-    state.stats.fame = clamp(state.stats.fame + (won ? 2 : 0.5) + match.goals + match.assists);
-    state.mediaFollowers += randomInt(20, 85) + (match.goals + match.assists) * 55;
     generateNews(match, won);
   }
   if ((match.derby || state.leagueKind === "europe") && Math.random() < 0.012) {
@@ -2764,16 +3083,18 @@ function makeContractDemand(type) {
 }
 function addNewsIfPromoted() { maybePromote(); }
 function maybePromoteTier() {
-  if (!state.pro || state.leagueKind || state.proTier >= 4 || state.proMatches < 8) return;
+  if (!state.pro || !state.leagueKind || state.proMatches < 8) return;
   const average = state.ratingTotal / Math.max(1, state.matches);
-  if (average < 6.8) return;
+  if (average < 7.2) return;
+  if (state.proTier >= 4) return;
+  const oldTier = state.proTier;
   state.proTier++;
   state.proMatches = 0;
-  state.club = `${state.city} ${["Bölgesel", "3. Lig", "2. Lig", "1. Lig", "Süper Lig"][state.proTier]} FK`;
   state.rival = getTeams()[0];
   state.stats.fame = clamp(state.stats.fame + 8);
+  setupLeague(state.club, "professional", state.academyDivision);
   addNews("Bir üst ligde yeni sayfa", `${state.player.name}, performansıyla ${currentLeague()} seviyesine yükseldi. Yeni tesisler ve ürünler açıldı.`);
-  toast(`Tebrikler! ${currentLeague()} seviyesine yükseldin.`);
+  toast(`Tebrikler! ${oldTier + 1}. ligin bir üst basamağına çıktın.`);
 }
 function checkScoutOffer() {
   if (state.careerStage !== "u19" || state.transferOffer || (!state.professionalAcademy && !state.pro) || state.player.age < 19 || state.stageMatches < 6) return;
@@ -2783,10 +3104,10 @@ function checkScoutOffer() {
   if (state.stats.fame < 22 || average < 7 || (!seasonShowcase && (state.stats.fame < 45 || average < 7.8))) return;
   const index = Math.min(EUROPEAN_CLUBS.length - 1, Math.floor(state.stats.fame / 30));
   const club = EUROPEAN_CLUBS[index];
-  const teams = ["Ajax U21", "Sporting CP U21", "Sevilla Atlético", "Atalanta U23"];
+  const teams = ["Ajax", "Sporting CP", "Sevilla", "Atalanta"];
   state.transferOffer = {
     club, team: teams[index],
-    note: `${club} scout ekibi ${state.player.name} için olumlu rapor verdi. Teklifi kabul edersen Avrupa U21 Ligi'nde yeni bir kariyere başlayacaksın.`
+    note: `${club} scout ekibi ${state.player.name} için olumlu rapor verdi. Teklifi kabul edersen Avrupa A takımına geçip kariyerine üst seviyede devam edeceksin.`
   };
   addNews("Avrupa scoutları tribünde", `${club} gözlemcileri ${state.player.name} için resmi bir gelişim kadrosu daveti gönderdi.`);
   toast(`${club} scoutlarından teklif geldi! Lig & Scout ekranını kontrol et.`);
@@ -2804,14 +3125,15 @@ function decideTransfer(accept) {
   state.transferOffer = null;
   state.careerStage = "international";
   state.club = offer.team;
-  state.academyDivision = "U21";
-  state.professionalAcademy = true;
-  state.firstTeam = false;
+  state.academyDivision = "A Takım";
+  state.professionalAcademy = false;
+  state.firstTeam = true;
   state.pro = true;
   state.proTier = 4;
   state.contract.salary = Math.max(state.contract.salary, 1500);
   state.coachTrust = 55;
   state.contract.lastNegotiationWeek = 0;
+  state.stats.fame = clamp(state.stats.fame + 8, 0, leaguePrestigeProfile().fameCap);
   state.season++;
   state.week = 1;
   state.matchPlayed = false;
@@ -2820,7 +3142,7 @@ function decideTransfer(accept) {
   state.ratingTotal = 0;
   state.stageMatches = 0;
   state.stageRatingTotal = 0;
-  setupLeague(state.club, "europe", "U21");
+  setupLeague(state.club, "professional", "A Takım");
   state.match = null;
   state.matchPlayed = false;
   state.pendingPressConference = null;
@@ -2837,6 +3159,16 @@ function setMentality(mentality) {
   if (state.match && state.match.phase === "live") {
     const match = state.match;
     match.mentality = mentality;
+    match.tacticalReaction = mentality === "attack"
+      ? "Aşırı hücum emri: gol şansı ve yorgunluk artar."
+      : mentality === "defend"
+        ? "Defansif kapan: savunma güveni artar, faul riski yükselir."
+        : mentality === "controlled"
+          ? "Kontrollü oyun: topa sahip olma ve pas güveni artar."
+          : "Dengeli mentalite: risk ve tempo dengede.";
+    match.log.unshift({ text: `${match.minute}′ Taktik değişti`, value: match.tacticalReaction });
+    if (mentality === "attack") state.stats.fatigue = clamp(state.stats.fatigue + 2);
+    if (mentality === "defend") state.stats.stress = clamp(state.stats.stress + 1);
     if (Array.isArray(match.moments) && match.highlight) {
       const currentIndex = match.momentIndex;
       const slotsLeft = Math.max(0, 5 - currentIndex - 1);
@@ -2867,6 +3199,15 @@ function advanceWeek() {
   }
 const seasonEnded = state.week - (state.leagueOffset || 0) >= totalLeagueRounds();
   if (seasonEnded) {
+    calculateStandings();
+    const ownRank = state.standings.findIndex(team => team.name === currentClub()) + 1;
+    const champion = state.standings[0]?.name === currentClub();
+    const relegationZone = state.standings.length >= 10 && ownRank > state.standings.length - 3;
+    const promotionZone = state.pro && ownRank > 0 && ownRank <= 3;
+    const leagueResult = champion ? "Şampiyon"
+      : promotionZone ? "Üst lige çıkış"
+      : relegationZone ? "Küme düşme bölgesi"
+      : "Lig sonucunu tamamladı";
     state.seasonHistory = Array.isArray(state.seasonHistory) ? state.seasonHistory : [];
     state.seasonHistory.unshift({
       season: state.season,
@@ -2875,15 +3216,29 @@ const seasonEnded = state.week - (state.leagueOffset || 0) >= totalLeagueRounds(
       goals: state.goals,
       assists: state.assists,
       average: state.matches ? Number((state.ratingTotal / state.matches).toFixed(1)) : 0,
-      club: teamLabel(currentClub())
+      club: teamLabel(currentClub()),
+      rank: ownRank,
+      champion,
+      leagueResult
     });
     state.seasonHistory = state.seasonHistory.slice(0, 40);
+    state.seasonResult = { rank: ownRank, champion, promotionZone, relegationZone };
     state.season++;
     state.player.age = Math.min(40, state.player.age + 1);
   }
   state.week++;
   state.matchPlayed = false;
   if (seasonEnded) {
+    const leagueResult = state.seasonResult || {};
+    if (state.pro && state.leagueKind === "professional") {
+      if (leagueResult.promotionZone && state.proTier < 4) {
+        state.proTier++;
+        addNews("Ligde yükseldin", `${teamLabel(currentClub())}, sezon ${state.season - 1}'i ilk 3 içinde bitirerek üst basamağa çıktı.`);
+      } else if (leagueResult.relegationZone && state.proTier > 0) {
+        state.proTier = Math.max(0, state.proTier - 1);
+        addNews("Küme düşme sonucu", `${teamLabel(currentClub())} sezon sonu sıralamasında küme düşme bölgesinde kaldı.`);
+      }
+    }
     const promoted = maybePromote();
     if (!promoted && state.leagueKind) setupLeague(currentClub(), state.leagueKind, state.academyDivision);
     if (!promoted) addNews("Yeni sezon başladı", `${state.season}. sezonda ${teamLabel(currentClub())} ile şampiyonluk yarışı yeniden başlıyor.`);
@@ -3198,6 +3553,43 @@ function confirmReset() {
 }
 function bindEvents() {
   document.addEventListener("click", event => {
+    if (event.target.closest("#toggle-sidebar")) {
+      if (window.innerWidth < 1024) {
+        document.querySelector(".mobile-career-actions")?.classList.toggle("expanded");
+        return;
+      }
+      document.querySelector(".app-shell")?.classList.toggle("sidebar-collapsed");
+      return;
+    }
+    if (event.target.closest("#mobile-save-game")) {
+      if (!state.player) { toast("Önce bir kariyer başlat."); return; }
+      if (save()) toast("Kariyerin kaydedildi.");
+      return;
+    }
+    if (event.target.closest("#mobile-manage-careers")) {
+      openCareerManager();
+      return;
+    }
+    if (event.target.closest("#mobile-reset-game")) {
+      confirmReset();
+      return;
+    }
+    if (event.target.closest("[data-profile='open']")) {
+      event.preventDefault();
+      openProfileDialog();
+      return;
+    }
+    if (event.target.closest("#close-profile")) {
+      document.getElementById("profile-dialog").close();
+      return;
+    }
+    if (event.target.closest("#enter-game")) {
+      const welcome = document.getElementById("welcome-dialog");
+      if (welcome.open) welcome.close();
+      if (!state.player) document.getElementById("start-dialog").showModal();
+      else document.getElementById("start-dialog").close();
+      return;
+    }
     if (event.target.closest("#capture-screenshot")) {
       captureGameScreenshot();
       return;
@@ -3271,7 +3663,14 @@ function bindEvents() {
     }
     if (event.target.closest("#kickoff")) { beginMatch(); return; }
     if (event.target.closest("#advance-week")) { advanceWeek(); return; }
-    if (event.target.closest("#skip-match")) { state.match = { phase: "final", opponent: nextOpponent(), scoreFor: null, scoreAgainst: null, minute: 0, goals: 0, assists: 0, log: [{ text: "Sakatlık nedeniyle kadroda yer almadın.", value: "Maç dışı" }], rating: 0, outcome: "Dinlenme haftası" }; state.matchPlayed = true; advanceWeek(); return; }
+    if (event.target.closest("#skip-match")) {
+      const opponent = nextOpponent();
+      state.match = { phase: "final", opponent, scoreFor: 0, scoreAgainst: 0, minute: 90, goals: 0, assists: 0, log: [{ text: "Sakatlık nedeniyle kadroda yer almadın.", value: "0-0 · Maç dışı" }], rating: 0, outcome: "Dinlenme haftası" };
+      recordLeagueRound(state.match);
+      state.matchPlayed = true;
+      advanceWeek();
+      return;
+    }
     if (event.target.closest("#take-loan")) { takeLoan(); render(); return; }
     if (event.target.closest("#repay-debt")) { repayDebt(Math.min(state.debt, 5000)); return; }
     if (event.target.closest("#pay-all-debt")) { repayDebt(state.debt); return; }
@@ -3300,6 +3699,15 @@ function bindEvents() {
   document.addEventListener("change", event => {
     if (event.target.id === "shop-filter") { shopFilter = event.target.value; render(); }
     if (event.target.id === "shop-tier") { shopTierFilter = event.target.value; render(); }
+    if (event.target.dataset.appearance) {
+      const field = event.target.dataset.appearance;
+      if (["match", "street", "grooming"].includes(field)) {
+        state.appearance[field] = event.target.value;
+        save();
+        render();
+        toast("Görünüm tercihlerin kaydedildi.");
+      }
+    }
   });
   document.addEventListener("input", event => {
     if (event.target.id === "shop-search") {
