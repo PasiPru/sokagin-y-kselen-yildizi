@@ -1361,6 +1361,10 @@ const MATCH_SCENARIOS = {
     { id: "forward-free-kick", title: "Frikik mesafesi uygun", description: "Ceza sahası önü, baraj kuruluyor. Topun başına geçmek için iyi bir an.", choices: [{ title: "Direkt kaleye vur", description: "Frikik Üstadı bonusu aktif olabilir", effect: "power" }, { title: "Barajın üstünden aşırt", description: "Teknik vuruş · kaleci hazır bekliyor", effect: "finish" }] }
   ],
   "Defans": [
+    { id: "defender-handball-outside", title: "Ceza sahası dışı elle temas", description: "Top hızla geldi, elin doğal pozisyondan çıktı. Hakem serbest vuruş hakkını değerlendiriyor.", choices: [{ title: "Elin doğal konumdaydı, devama devam et", description: "Hakem toleransı · serbest vuruş riski düşük", effect: "handball_natural" }, { title: "Topu kasıtlı durdurmaya çalış", description: "Elle müdahale net · sarı kart riski", effect: "handball_outside" }] },
+    { id: "defender-handball-inside", title: "Ceza sahasında elle müdahale", description: "Top serçe gibi kaleye giden rota değiştirdi. Hatanın ağırlığını ve kararı değerlendir.", choices: [{ title: "Kazara el ile temas", description: "Hakem toleransı · sarı kart veya penaltı olabilir", effect: "handball_inside" }, { title: "Bilerek topu elinle kapat", description: "Kasıtlı elle oynama · penaltı ve kırmızı kart riski", effect: "dogso_inside_red" }] },
+    { id: "defender-dogso-outside", title: "Açık gol fırsatı — ceza sahası dışında", description: "Hücum oyuncusu kaleye yöneldi, sende son savunmacı rolü var. Hamleni seç.", choices: [{ title: "Topa odaklı kontrollü müdahale", description: "Serbest vuruş · kart riski düşük", effect: "handball_outside" }, { title: "Cesur son adam fauli", description: "DOGSO kırmızı kart · serbest vuruş", effect: "dogso_outside" }] },
+    { id: "defender-dogso-inside", title: "Açık gol fırsatı — ceza sahası içinde", description: "Forvet kaleye açıyla girerken ceza sahasında müdahale gerekiyor.", choices: [{ title: "Topa odaklı müdahale", description: "Makul hareket · penaltı + sarı kart olasılığı", effect: "dogso_inside_yellow" }, { title: "Sert çekme veya itme", description: "Penaltı · kırmızı kart riski", effect: "dogso_inside_red" }] },
     { id: "defender-counter", title: "Son adam sensin", description: "Rakibin en hızlı forveti kontraya kalktı. Arkanda kimse yok; hamleni iyi seç.", choices: [{ title: "Zamanında kayarak müdahale et", description: "Topu alabilirsin · faul/kart riski", effect: "tackle" }, { title: "Geri koşup şut açısını kapat", description: "Daha kontrollü · forvet ceza sahasına girer", effect: "block" }] },
     { id: "defender-corner", title: "Son dakika korneri", description: "Skor üstünlüğü sende, ceza sahası kalabalık. Top havada sana doğru geliyor.", choices: [{ title: "Kafayla taca uzaklaştır", description: "Tehlikeyi kes · korner yenileyebilirler", effect: "block" }, { title: "Göğsünle kaleciye indir", description: "Oyunu kur · hata yaparsan tehlike büyür", effect: "save" }] },
     { id: "defender-offside", title: "Ofsayt çizgisi kumarı", description: "Rakip forvet hızla üstüne geliyor, orta saha geriye yetişemedi.", choices: [{ title: "Arkadaşlara çık diye bağırıp öne bas", description: "Ofsayta düşürebilirsin · biri geride kalabilir", effect: "block" }, { title: "Geri kaçıp forveti kovala", description: "Güvenli savunma · fiziksel efor ister", effect: "tackle" }] },
@@ -1389,6 +1393,7 @@ const MATCH_SCENARIOS = {
     { id: "midfield-counter", title: "Topu kaptın, alan var", description: "Rakibin hücumu kesildi. Önünde boş alan, kanatlarda iki arkadaşın koşuyor.", choices: [{ title: "Hücumcunun önüne ara pas bırak", description: "Kontra fırsatı · top kaybı riski", effect: "pass" }, { title: "Topu saklayıp takımı çıkar", description: "Daha kontrollü oyun", effect: "hold" }] }
   ],
   "Kaleci": [
+    { id: "keeper-outside-handball", title: "Ceza sahası dışında elle oyuna müdahale", description: "Top geldi, ceza sahası çizgisini aşmış ve kendini kurtarmak için elini kullandın.", choices: [{ title: "El çarpması doğal değildi", description: "Serbest vuruş, sarı kart riski", effect: "handball_outside" }, { title: "Yerden topa oyunla müdahale", description: "Hakem toleransı · doğal temas", effect: "handball_natural" }] },
     { id: "keeper-one-on-one", title: "Forvetle göz göze", description: "Rakip ceza sahasına girdi, kalbi kulağında atıyor. Açıyı kapatman gerek.", choices: [{ title: "Üzerine çıkıp açıyı daralt", description: "Forveti acele ettir · çalım yiyebilirsin", effect: "sweep" }, { title: "Çizgide kalıp refleksine güven", description: "Şutu bekle · köşeye bırakabilir", effect: "save" }] },
     { id: "keeper-longshot", title: "Uzaktan sert şut", description: "Top falso alarak üzerine geliyor. Eldivenlerin terli, nasıl kontrol edeceksin?", choices: [{ title: "Tokatlayıp kornere çel", description: "Güvenli uzaklaştırma · korner", effect: "save" }, { title: "Göğsüne alıp oyunu başlat", description: "Hızlı kontrol · top elinden kaçabilir", effect: "hold" }] },
     { id: "keeper-penalty", title: "Penaltı noktasında golcü", description: "Rakibin en golcü oyuncusu beyaz noktada. Son ana kadar bekleyecek misin?", choices: [{ title: "Köşeyi seçip erkenden atla", description: "Tahminin tutarsa kurtarış · ters köşe riski", effect: "sweep" }, { title: "Vuruş anını bekle", description: "Refleks kurtarışı · geç kalabilirsin", effect: "save" }] },
@@ -1449,6 +1454,15 @@ const POSITION_ROLES = {
   "Sağ Kanat Bek": "Defans", "Sol Kanat Bek": "Defans", "Ön Libero": "Orta saha",
   "Merkez Orta Saha": "Orta saha", "Ofansif Orta Saha": "Orta saha",
   "Sağ Kanat": "Hücum", "Sol Kanat": "Hücum", "Santrafor": "Hücum", "İkinci Forvet": "Hücum"
+};
+const DEFENSIVE_POSITIONS = new Set(["Kaleci", "Sağ Bek", "Sol Bek", "Stoper", "Sağ Kanat Bek", "Sol Kanat Bek"]);
+const MIDFIELD_POSITIONS = new Set(["Ön Libero", "Merkez Orta Saha", "Ofansif Orta Saha"]);
+const ATTACKING_POSITIONS = new Set(["Sağ Kanat", "Sol Kanat", "Santrafor", "İkinci Forvet"]);
+const MATCH_DISCIPLINE = {
+  handballOutside: "Ceza sahası dışında elle müdahale; rakip serbest vuruş kazandı.",
+  handballInside: "Ceza sahası içinde elle müdahale; rakip penaltı kullandı.",
+  dogsoOutside: "Gol şansı açıkken faul; DOGSO kırmızı kart.",
+  dogsoInside: "Ceza sahası içindeki açık gol fırsatı fauli; penaltı verildi."
 };
 const COOLDOWN_ACTIVITIES = new Set(["cafe", "work", "social", "study", "friends"]);
 const INJURY_SAFE_ACTIVITIES = new Set(["balanced", "recovery", "cafe", "work", "social", "study", "skills", "friends"]);
@@ -3180,7 +3194,7 @@ function completeMatchTimeline() {
   finishMatch();
 }
 function buildHighlight(minute, energy, mentality) {
-  const role = mentality === "defend" ? "Defans" : state.position === "Kaleci" ? "Kaleci" : POSITION_ROLES[state.position];
+  const role = state.position === "Kaleci" ? "Kaleci" : POSITION_ROLES[state.position];
   const roleScenarios = MATCH_SCENARIOS[role] || MATCH_SCENARIOS["Hücum"];
   const match = state.match;
   if (energy <= 40) {
@@ -3221,6 +3235,46 @@ function drawMatchScenario(scenarios, fallbackScenarios = []) {
   state.recentHighlightIds = [...recent, scenario.id].slice(-MAX_RECENT_HIGHLIGHTS);
   return scenario;
 }
+function applyMatchDiscipline(effect, match) {
+  if (effect === "handball_natural") {
+    match.log.unshift({ text: `${match.highlight.minute}′ Elle temas doğal kabul edildi`, value: "Hakem toleransı" });
+  } else if (effect === "handball_outside") {
+    match.freeKicksAgainst = (match.freeKicksAgainst || 0) + 1;
+    if (state.stats.mental < 45 && Math.random() < 0.35) {
+      state.yellowCards++;
+      match.log.unshift({ text: `${match.highlight.minute}′ Elle müdahale: sarı kart`, value: "Serbest vuruş" });
+    } else {
+      match.log.unshift({ text: `${match.highlight.minute}′ Elle müdahale`, value: "Serbest vuruş" });
+    }
+  } else if (effect === "handball_inside") {
+    match.penaltiesAgainst = (match.penaltiesAgainst || 0) + 1;
+    const converted = Math.random() < 0.76;
+    if (converted) {
+      match.scoreAgainst++;
+      match.log.unshift({ text: `${match.highlight.minute}′ Penaltı golü`, value: "Ceza sahası ele müdahale" });
+    } else {
+      match.log.unshift({ text: `${match.highlight.minute}′ Penaltı kurtarıldı`, value: "Ceza sahası ele müdahale" });
+    }
+  } else if (effect === "dogso_outside") {
+    state.suspensionMatches = Math.max(state.suspensionMatches, 1);
+    state.coachTrust = clamp(state.coachTrust - 5);
+    match.log.unshift({ text: `${match.highlight.minute}′ DOGSO: kırmızı kart`, value: "Serbest vuruş · maç cezası" });
+  } else if (effect === "dogso_inside_yellow") {
+    match.penaltiesAgainst = (match.penaltiesAgainst || 0) + 1;
+    state.yellowCards++;
+    const converted = Math.random() < 0.76;
+    if (converted) match.scoreAgainst++;
+    match.log.unshift({ text: `${match.highlight.minute}′ Penalti${converted ? " golü" : " kurtarıldı"} · sarı kart`, value: "Topa odaklı müdahale" });
+  } else if (effect === "dogso_inside_red") {
+    match.penaltiesAgainst = (match.penaltiesAgainst || 0) + 1;
+    state.suspensionMatches = Math.max(state.suspensionMatches, 1);
+    const converted = Math.random() < 0.76;
+    if (converted) match.scoreAgainst++;
+    match.log.unshift({ text: `${match.highlight.minute}′ Penaltı${converted ? " golü" : " kurtarıldı"} · kırmızı kart`, value: "Kasıtlı faul" });
+  }
+  state.stats.stress = clamp(state.stats.stress + (effect.includes("red") ? 5 : 2));
+  match.discipline = { effect, minute: match.highlight.minute };
+}
 function resolveHighlight(index) {
   const match = state.match;
   if (!match || !match.highlight) return;
@@ -3229,6 +3283,17 @@ function resolveHighlight(index) {
   const boot = state.equipped.boot ? getItem(state.equipped.boot) : null;
   const skillBonus = state.stats.skill / 100;
   let successChance = 0.48 + skillBonus * 0.28 + state.stats.morale / 550 - state.stats.fatigue / 300;
+  const positionRole = POSITION_ROLES[state.position] || "Orta saha";
+  if (DEFENSIVE_POSITIONS.has(state.position)) {
+    if (["finish", "dribble", "power", "panenka"].includes(choice.effect)) successChance -= 0.22;
+    if (["block", "tackle", "save", "sweep", "hold", "pass"].includes(choice.effect)) successChance += 0.04;
+  } else if (MIDFIELD_POSITIONS.has(state.position)) {
+    if (["tackle", "block", "save", "sweep"].includes(choice.effect)) successChance -= 0.16;
+    if (["pass", "hold", "finish", "power"].includes(choice.effect)) successChance += 0.02;
+  } else if (ATTACKING_POSITIONS.has(state.position)) {
+    if (["tackle", "block", "save", "sweep"].includes(choice.effect)) successChance -= 0.28;
+    if (["finish", "dribble", "power", "panenka", "pass"].includes(choice.effect)) successChance += 0.03;
+  }
   if (["finish", "dribble"].includes(choice.effect)) successChance += (state.stats.speed - 50) / 1000;
   successChance += (state.stats.mental - 50) / 400;
   successChance += (state.stats.streetRating - 50) / 600;
@@ -3260,6 +3325,22 @@ function resolveHighlight(index) {
   if (match.weather && match.weather !== "Açık") successChance -= match.weather === "Kar ve buz" ? 0.04 : 0.025;
   const success = Math.random() < clamp(successChance, 0.12, 0.88);
   const effect = choice.effect;
+  if (["handball_natural", "handball_outside", "handball_inside", "dogso_outside", "dogso_inside_yellow", "dogso_inside_red"].includes(effect)) {
+    applyMatchDiscipline(effect, match);
+    state.stats.morale = clamp(state.stats.morale - 1);
+    const resolvedMinute = match.highlight.minute;
+    match.highlight = null;
+    match.lastEventMinute = resolvedMinute;
+    match.momentIndex++;
+    match.log = match.log.slice(0, 5);
+    if (match.momentIndex < match.moments.length) {
+      showNextMatchMoment();
+      render();
+      return;
+    }
+    completeMatchTimeline();
+    return;
+  }
   if (success) {
     const shotEffect = ["power", "panenka", "finish"].includes(effect);
     const shotOutcome = shotEffect ? Math.random() : 1;
