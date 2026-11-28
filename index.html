@@ -80,6 +80,88 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .footer { padding: 22px 0 0; color: #535c52; font: 600 8px "Space Grotesk", sans-serif; letter-spacing: 1.1px; }
 .footer span { color: var(--accent); padding: 0 5px; }
 
+.reference-dashboard { display: grid; gap: 12px; }
+.reference-header-actions { display: flex; align-items: center; gap: 8px; }
+.header-menu-button { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 9px; background: #252525; color: var(--accent); cursor: pointer; }
+.header-title { flex: 1; min-width: 0; font: 700 clamp(13px,2vw,18px) "Space Grotesk",sans-serif; letter-spacing: .8px; text-align: center; }
+.header-market-button { min-width: 38px; height: 38px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 1px solid #4a5664; border-radius: 9px; background: var(--accent-surface); color: var(--text); cursor: pointer; }
+.header-market-button small { display: none; }
+.header-screenshot-button {
+  min-width: 38px;
+  height: 38px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #252525;
+  color: var(--text);
+  cursor: pointer;
+}
+.identity-resource { display: grid; grid-template-columns: minmax(0,1fr) minmax(170px,.35fr); gap: 12px; }
+.identity-card, .resource-card { min-width: 0; display: flex; align-items: center; border: 1px solid var(--line); border-radius: 12px; background: linear-gradient(135deg,#252525,#1c1c1c); }
+.identity-card { gap: 12px; padding: 13px 16px; }
+.identity-avatar { width: 58px; height: 58px; flex: 0 0 58px; display: grid; place-items: center; border: 1px solid #4a5664; border-radius: 14px; background: linear-gradient(145deg,#3a506b,#29384a); font: 800 20px "Space Grotesk",sans-serif; }
+.identity-copy { min-width: 0; }
+.identity-copy strong, .identity-copy span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.identity-copy strong { font: 700 16px "Space Grotesk",sans-serif; }
+.identity-copy span { margin-top: 4px; color: var(--muted); font-size: 10px; }
+.resource-card { justify-content: space-between; gap: 10px; padding: 14px 16px; }
+.resource-card small { color: var(--muted); font-size: 9px; letter-spacing: 1px; }
+.resource-card strong { display: block; margin-top: 4px; color: var(--money); font: 800 20px "Space Grotesk",sans-serif; }
+.resource-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: #332d1d; color: var(--money); font-size: 18px; }
+.event-feed { height: 290px; overflow-y: auto; border: 1px solid var(--line); border-radius: 12px; background: #1b1b1b; scrollbar-width: thin; scrollbar-color: #4a5664 #1b1b1b; }
+.event-feed-heading { position: sticky; z-index: 2; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--line); background: #202020f2; backdrop-filter: blur(8px); }
+.event-feed-heading h2 { margin: 0; font: 700 12px "Space Grotesk",sans-serif; }
+.event-feed-heading span { color: var(--accent); font-size: 8px; letter-spacing: 1px; }
+.event-feed-list { display: grid; }
+.event-feed-row { display: grid; grid-template-columns: 38px minmax(0,1fr) auto; gap: 10px; align-items: start; padding: 13px 14px; border-bottom: 1px solid #303030; }
+.event-feed-row:last-child { border-bottom: 0; }
+.event-feed-row .feed-icon { margin-top: 1px; }
+.event-feed-copy strong, .event-feed-copy span { display: block; }
+.event-feed-copy strong { font-size: 11px; }
+.event-feed-copy span { margin-top: 4px; color: var(--muted); font-size: 9px; line-height: 1.5; }
+.event-feed-time { color: #7f897b; font-size: 8px; white-space: nowrap; }
+.action-command-bar { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px; }
+.command-action { min-width: 0; min-height: 72px; display: grid; grid-template-rows: auto auto; place-items: center; align-content: center; gap: 6px; padding: 8px 5px; border: 1px solid #3b3b3b; border-radius: 11px; background: linear-gradient(145deg,#282828,#202020); cursor: pointer; text-align: center; }
+.command-action span { font-size: 18px; line-height: 1; }
+.command-action small { max-width: 100%; color: #c1c9bb; font-size: 9px; line-height: 1.15; overflow-wrap: anywhere; }
+.command-action.primary { min-height: 82px; border-color: #5a6f86; background: linear-gradient(145deg,#4a6078,#2d4056); box-shadow: 0 8px 22px #3a506b2b; }
+.command-action.primary span { font-size: 22px; }
+.command-action.primary small { color: #fff; font-weight: 800; }
+.horizontal-stats { display: grid; gap: 8px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #1c1c1c; }
+.horizontal-stat { display: grid; grid-template-columns: 118px minmax(0,1fr) 42px; align-items: center; gap: 9px; min-width: 0; }
+.horizontal-stat label { display: flex; align-items: center; gap: 7px; min-width: 0; color: #c9d1c3; font-size: 9px; }
+.horizontal-stat label i { width: 22px; height: 22px; display: grid; flex: 0 0 22px; place-items: center; border-radius: 6px; background: #2d2d2d; color: var(--accent); font-style: normal; }
+.horizontal-stat-track { height: 8px; overflow: hidden; border-radius: 20px; background: #303030; }
+.horizontal-stat-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,var(--accent-dark),var(--accent)); transition: width .25s ease; }
+.horizontal-stat strong { color: #e4eadf; font: 700 9px "Space Grotesk",sans-serif; text-align: right; }
+.topbar .reference-header-actions { width: 100%; }
+.app-shell.sidebar-collapsed .sidebar { display: none; }
+.app-shell.sidebar-collapsed .main-content { width: 100%; }
+.app-shell { max-width: 480px; width: 100%; margin: 0 auto; background: var(--bg); }
+.main-content { width: 100%; max-width: 480px; padding-left: 14px; padding-right: 14px; }
+@media (min-width: 761px) {
+  .sidebar { position: fixed; z-index: 20; right: auto; bottom: 0; left: 50%; width: min(480px,100vw); height: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom)); padding: 5px 8px calc(5px + env(safe-area-inset-bottom)); transform: translateX(-50%); border: 0; border-top: 1px solid var(--line); display: block; }
+  .brand, .wardrobe-shortcut, .nav-label, .sidebar-bottom .save-status, .sidebar-version { display: none; }
+  .navigation { display: flex; width: 100%; min-width: 0; gap: 3px; overflow-x: hidden; }
+  .nav-item { flex: 1 1 55px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 3px; min-height: 48px; padding: 4px 2px; text-align: center; font-size: clamp(7px,1.2vw,9px); }
+  .nav-item > span { width: auto; font-size: 17px; }
+  .nav-item i { display: none; }
+  .sidebar-bottom, .career-controls { display: none; }
+  .main-content { width: 100%; padding-bottom: calc(var(--mobile-nav-height) + 18px + env(safe-area-inset-bottom)); }
+  .topbar { position: sticky; top: 0; z-index: 6; height: 58px; background: var(--bg); }
+  .stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .dashboard-grid, .two-column, .wardrobe-grid { grid-template-columns: 1fr; }
+  .action-command-bar { gap: 5px; }
+  .horizontal-stat { grid-template-columns: 92px minmax(0,1fr) 38px; }
+}
+@media (orientation: landscape) {
+  body { overflow-x: hidden; }
+  .app-shell { max-width: 480px; width: 100%; min-height: 100vh; }
+  .main-content { max-width: 480px; }
+}
+body { overflow-x: hidden; }
+
 .page { padding: 29px 0 15px; animation: appear .24s ease; }
 @keyframes appear { from { opacity: .4; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .eyebrow { color: var(--accent); font: 700 9px "Space Grotesk", sans-serif; letter-spacing: 1.7px; text-transform: uppercase; }
@@ -391,6 +473,26 @@ html:has(dialog[open]) { overflow: hidden; }
 .injury-alert .action-row { margin-top: 9px; align-items: center; }
 .injury-alert .action-row span { color: #d3a9a0; font-size: 9px; }
 
+@media (max-width: 760px), (max-aspect-ratio: 1/1) and (max-width: 900px) {
+  .header-title { font-size: 13px; }
+  .header-market-button small { display: none; }
+  .identity-resource { grid-template-columns: 1fr; }
+  .resource-card { min-height: 68px; }
+  .identity-card { padding: 11px 12px; }
+  .identity-avatar { width: 50px; height: 50px; flex-basis: 50px; }
+  .event-feed { height: 250px; }
+  .event-feed-row { grid-template-columns: 32px minmax(0,1fr); }
+  .event-feed-time { display: none; }
+  .action-command-bar { gap: 5px; }
+  .command-action { min-height: 68px; padding: 6px 3px; }
+  .command-action.primary { min-height: 76px; }
+  .command-action span { font-size: 16px; }
+  .command-action.primary span { font-size: 20px; }
+  .command-action small { font-size: clamp(7px,2.1vw,9px); }
+  .horizontal-stat { grid-template-columns: 92px minmax(0,1fr) 38px; }
+  .horizontal-stat label { font-size: 8px; }
+  .horizontal-stat label i { width: 20px; height: 20px; flex-basis: 20px; }
+}
 @media (max-width: 1050px) {
   .sidebar { width: 218px; flex-basis: 218px; }
   .main-content { width: calc(100% - 218px); padding: 0 23px 20px; }
@@ -524,6 +626,81 @@ html:has(dialog[open]) { overflow: hidden; }
   .pitch-ball { top: 38%; left: 49%; width: 5px; height: 5px; border-radius: 50%; background: #fff; box-shadow: 0 0 5px #fff; }
   .mobile-pitch small { position: absolute; right: 0; bottom: 1px; left: 0; color: #e6f0df; font-size: 7px; letter-spacing: 1px; text-align: center; }
 }
+
+/* Unified responsive device tiers */
+html, body { width:100%; max-width:100%; overflow-x:hidden; }
+.app-shell, .main-content, .reference-dashboard, .identity-resource, .event-feed, .action-command-bar, .horizontal-stats { box-sizing:border-box; min-width:0; }
+.topbar, .reference-header-actions { min-width:0; }
+.header-title { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.identity-copy, .resource-card, .command-action { min-width:0; }
+.command-action small { max-width:100%; overflow-wrap:anywhere; }
+.match-advance-actions { position:static; margin-bottom:8px; }
+.week-layout { gap:10px; }
+.week-layout > div { min-width:0; }
+.week-action-row { position:relative !important; z-index:7; top:auto !important; bottom:auto !important; margin:0 0 10px; }
+.week-action-row .button-primary { min-height:48px; }
+/* Responsive device tiers */
+@media (max-width: 767px) {
+  .app-shell { width:100% !important; max-width:480px !important; margin-inline:auto !important; display:block !important; }
+  .main-content { width:100% !important; max-width:480px !important; margin-inline:auto !important; padding-left:12px !important; padding-right:12px !important; }
+  .sidebar { position:fixed !important; display:grid !important; grid-template-columns:minmax(0,1fr) auto !important; width:100% !important; max-width:480px !important; height:calc(var(--mobile-nav-height) + env(safe-area-inset-bottom)) !important; left:50% !important; right:auto !important; bottom:0 !important; top:auto !important; transform:translateX(-50%) !important; border-top:1px solid var(--line) !important; border-right:0 !important; }
+  .sidebar-bottom { display:block !important; }
+  .career-controls { display:flex !important; }
+  .navigation { display:flex !important; overflow-x:hidden !important; }
+  .nav-item { flex:1 1 0 !important; min-width:0 !important; width:auto !important; flex-direction:column !important; text-align:center !important; }
+  .identity-resource { grid-template-columns:1fr minmax(142px,.38fr) !important; }
+  .event-feed { height:clamp(220px,32vh,280px) !important; }
+  .action-command-bar { grid-template-columns:repeat(5,minmax(48px,1fr)) !important; }
+  .horizontal-stat { grid-template-columns:82px minmax(28px,1fr) 38px !important; }
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .app-shell { width:100% !important; max-width:820px !important; margin-inline:auto !important; display:block !important; }
+  .main-content { width:100% !important; max-width:820px !important; margin-inline:auto !important; padding:0 24px calc(var(--mobile-nav-height) + 18px + env(safe-area-inset-bottom)) !important; }
+  .sidebar { position:fixed !important; display:grid !important; grid-template-columns:minmax(0,1fr) auto !important; width:min(820px,100vw) !important; max-width:820px !important; height:calc(var(--mobile-nav-height) + env(safe-area-inset-bottom)) !important; left:50% !important; right:auto !important; bottom:0 !important; top:auto !important; transform:translateX(-50%) !important; border-top:1px solid var(--line) !important; border-right:0 !important; }
+  .sidebar-bottom { display:block !important; }
+  .career-controls { display:flex !important; }
+  .navigation { display:flex !important; width:100% !important; overflow-x:hidden !important; }
+  .nav-item { flex:1 1 0 !important; min-width:0 !important; width:auto !important; flex-direction:column !important; text-align:center !important; }
+  .identity-resource { grid-template-columns:minmax(0,1fr) 220px !important; }
+  .event-feed { height:310px !important; }
+  .action-command-bar { gap:10px !important; }
+  .command-action { min-height:82px !important; }
+  .command-action small { font-size:11px !important; }
+  .horizontal-stats { padding:14px 16px !important; }
+  .horizontal-stat { grid-template-columns:118px minmax(80px,1fr) 44px !important; }
+  .horizontal-stat label { font-size:10px !important; }
+  .horizontal-stat-track { height:9px !important; }
+}
+@media (min-width:1024px) {
+  .app-shell { width:calc(100% - 48px) !important; max-width:1180px !important; min-height:100vh !important; margin-inline:auto !important; display:flex !important; background:var(--bg) !important; }
+  .sidebar { position:sticky !important; top:0 !important; left:auto !important; right:auto !important; bottom:auto !important; width:220px !important; max-width:220px !important; height:100vh !important; transform:none !important; display:flex !important; grid-template-columns:none !important; border-right:1px solid var(--line) !important; border-top:0 !important; }
+  .brand, .wardrobe-shortcut, .nav-label, .sidebar-bottom { display:flex !important; }
+  .nav-label { display:block !important; }
+  .navigation { display:grid !important; width:100% !important; overflow:visible !important; }
+  .nav-item { flex:none !important; width:100% !important; min-height:44px !important; flex-direction:row !important; justify-content:flex-start !important; gap:10px !important; text-align:left !important; font-size:11px !important; }
+  .nav-item i { display:block !important; }
+  .sidebar-bottom { display:flex !important; flex-direction:column; margin-top:auto; }
+  .career-controls { display:grid !important; }
+  .main-content { width:calc(100% - 220px) !important; max-width:960px !important; margin:0 auto !important; padding:0 28px 28px !important; }
+  .topbar { height:70px !important; }
+  .reference-dashboard { max-width:860px; margin-inline:auto; }
+  .identity-resource { grid-template-columns:minmax(0,1fr) 260px !important; }
+  .identity-card { min-height:82px; }
+  .resource-card { min-height:82px; }
+  .event-feed { height:340px !important; }
+  .action-command-bar { gap:12px !important; }
+  .command-action { min-height:90px !important; }
+  .command-action.primary { min-height:100px !important; }
+  .command-action small { font-size:11px !important; }
+  .horizontal-stats { padding:16px 18px !important; }
+  .horizontal-stat { grid-template-columns:130px minmax(100px,1fr) 48px !important; }
+  .horizontal-stat label { font-size:11px !important; }
+  .horizontal-stat-track { height:10px !important; }
+  .dashboard-grid, .two-column, .wardrobe-grid { grid-template-columns:1fr !important; }
+  .footer { max-width:860px; margin-inline:auto; }
+}
+.week-action-row { position:relative !important; bottom:auto !important; top:auto !important; margin:0 0 10px !important; }
+.week-layout .activity-grid { margin-top:0; }
 </style>
 </head>
 <body>
@@ -562,11 +739,11 @@ html:has(dialog[open]) { overflow: hidden; }
 
     <main class="main-content">
       <header class="topbar">
-        <div class="breadcrumb"><span>KARİYER</span><b>/</b><strong id="page-title">GENEL BAKIŞ</strong></div>
-        <div class="topbar-right">
-          <div class="top-cash"><span>₺</span><strong id="header-money">0</strong></div>
-          <div class="week-pill"><span class="live-dot"></span><strong id="header-week">1. HAFTA</strong></div>
-          <button class="avatar-button" id="top-avatar" title="Gardırop" data-page="wardrobe">♟</button>
+        <div class="reference-header-actions">
+          <button class="header-menu-button" type="button" id="toggle-sidebar" aria-label="Menüyü aç">☰</button>
+          <div class="header-title">Sokağın Yükselen Yıldızı</div>
+          <button class="header-screenshot-button" type="button" id="capture-screenshot" aria-label="Ekran görüntüsü al" title="Ekran görüntüsü al">📷</button>
+          <button class="header-market-button" type="button" data-page="shop" aria-label="Market ve özel eşya"><span>⌑</span><small>Market</small></button>
         </div>
       </header>
       <div id="app"></div>
@@ -1294,20 +1471,15 @@ const STORY_EVENTS = [
   { id: "tactical-fit", title: "Hocanın baskı sistemi", description: "Hoca önde Gegenpressing istiyor ama yoğun tempo kondisyonunu zorluyor. Sisteme uyum sağlamak ya da rolünü konuşmak gerek.", requirements: ["academy"], choices: [{ title: "Kondisyonunu artırıp sisteme uy", description: "Yorgunluk karşılığında taktik uyum", changes: { coachTrust: 4, fatigue: 7 }, traits: { tacticalFit: 2, coachTactic: "Gegenpressing" } }, { title: "Daha dengeli rol iste", description: "Moral ve uyum kazan, hocanın güveni hafif düşebilir", changes: { morale: 2, coachTrust: -2 }, traits: { tacticalFit: -1, coachTactic: "Dengeli" } }] },
   { id: "set-piece-style", title: "Duran topun imzası", description: "Frikik antrenmanında kendine özgü bir vuruş geliştirme fırsatın var.", choices: [{ title: "Knuckleball çalış", description: "Riskli ama güçlü vuruş", changes: { skill: 1, fatigue: 2 }, traits: { setPieceSkill: 2, freeKickStyle: "Knuckleball" } }, { title: "Falsolu plase çalış", description: "Teknik ve kontrollü vuruş", changes: { skill: 2 }, traits: { setPieceSkill: 1, freeKickStyle: "Falsolu plase" } }] },
   { id: "first-contract", title: "İlk profesyonel sözleşme", description: "İlk sözleşme masasında temsilcin yanında değil. Teklifteki düşük ücret ve maddeleri dikkatle değerlendir.", requirements: ["pro"], choices: [{ title: "Hemen imzala", description: "Kısa vadede güvence, pazarlık gücü azalır", changes: { morale: 2, money: 150 }, traits: { contractAwareness: -1 } }, { title: "Maddeleri sorup pazarlık et", description: "Beklenti yükselt, yönetimle gerilim riski", changes: { coachTrust: -1, presidentOpinion: -2 }, traits: { contractAwareness: 1 }, set: { releaseClause: 5000000 } }] },
-  { id: "captain-mediator", title: "Soyunma odasında arabulucu", description: "İki takım arkadaşın tartışıyor. Genç kaptan yardımcısı olarak ortamı yatıştırman bekleniyor.", requirements: ["captain"], choices: [{ title: "İkisini de dinleyip barıştır", description: "Uyum ve liderlik kazan", changes: { chem: 5, mental: 2 }, traits: { leadership: 1 } }, { title: "Herkesi görevine çağır", description: "Disiplinli duruş, biraz soğukluk", changes: { coachTrust: 3, chem: -1 }, traits: { leadership: 1 } }] },
   { id: "poor-facilities", title: "Tesisler yetersiz", description: "Ağırlık salonu ve toparlanma imkânı kısıtlı. Kendi imkânlarınla çalışmak mı, kulüpten iyileştirme istemek mi?", requirements: ["pro"], choices: [{ title: "Mahalle salonunda çalış", description: "Küçük masrafla gelişime devam et", changes: { money: -80, skill: 1, fatigue: 2 }, traits: { facilityLevel: 1 } }, { title: "Yönetimden tesis talep et", description: "Yönetim kabul ederse imkânlar artar", changes: { presidentOpinion: -1 }, traits: { facilityLevel: 1 } }] },
   { id: "nepotism", title: "Forma için adalet sınavı", description: "Yönetimden bir yakının kadroda önüne geçirildi. Cevabını sahada mı vereceksin, hocayla mı konuşacaksın?", requirements: ["academy"], choices: [{ title: "Antrenmanda iki kat çalış", description: "Yorgunluk artar, hoca güveni yükselir", changes: { skill: 2, fatigue: 5, coachTrust: 3 }, traits: { resilience: 1 } }, { title: "Hocayla sakin biçimde konuş", description: "Moral ve mental dayanıklılık", changes: { mental: 2, coachTrust: 1 }, traits: { resilience: 1 } }] },
-  { id: "nightlife-photo", title: "Gece hayatı fotoğrafı manşette", description: "Gece çekilen bir fotoğraf sabah spor sayfalarına düştü. Hoca antrenmanda açıklama bekliyor.", requirements: ["pro"], choices: [{ title: "Sorumluluğu al ve özür dile", description: "Disiplin ve güveni toparla", changes: { coachTrust: 3, stress: -2, morale: -1 } }, { title: "Özel hayatını savun", description: "Kendini ifade et, tartışma büyüyebilir", changes: { fame: 2, coachTrust: -3, stress: 3 } }] },
   { id: "national-choice", title: "Milli takım tercihi", description: "Köklerinle bağın olan başka bir ülkenin altyapısından da davet ihtimali doğdu. Milli forma konusunda karar vermelisin.", requirements: ["young"], choices: [{ title: "Doğduğun ülkeyi seç", description: "Mevcut milli takım uygunluğunu koru", changes: { morale: 2, family: 2 }, traits: { nationalChoice: "Doğduğu ülke" } }, { title: "Aile köklerinin ülkesini seç", description: "Alternatif milli takım uygunluğunu seç", changes: { stress: 2, family: -1 }, traits: { nationalChoice: "Aile kökleri" } }] },
   { id: "boot-sponsor", title: "İlk kişisel krampon anlaşması", description: "Yerel spor mağazası sana özel krampon teklif ediyor. Küçük sponsorlukla mı başlayacaksın, özel üretim mi isteyeceksin?", requirements: ["pro"], choices: [{ title: "Yerel anlaşmayı kabul et", description: "Bir miktar gelir ve görünürlük", changes: { money: 250, fame: 2 }, traits: { bootSponsor: "Yerel mağaza" } }, { title: "Kendi tasarımını talep et", description: "Şöhret artar, anlaşma garanti değil", changes: { fame: 3, stress: 1 }, traits: { bootSponsor: "Özel tasarım" } }] },
-  { id: "cancel-culture", title: "Eski paylaşım yeniden gündemde", description: "Yıllar önce yazdığın fevri bir paylaşım dolaşıma girdi. Taraftarlar açıklama bekliyor.", requirements: ["pro"], choices: [{ title: "Açıkça özür dile", description: "İtibarı ve taraftar sevgisini onar", changes: { fanLove: 3, mental: 2, fame: -1 } }, { title: "Bağlamı açıklayıp devam et", description: "Sakin duruş, gündem uzayabilir", changes: { stress: 2, mediaFollowers: 30, coachTrust: 1 } }] },
-  { id: "distant-relatives", title: "İlk büyük maaş ve uzak akrabalar", description: "Maaşın yükselince uzun zamandır görüşmediğin akrabalar borç istemeye başladı. Aile bağlarını incitmeden sınır koy.", requirements: ["pro"], choices: [{ title: "Ailene destek ol, sınırını belirt", description: "Aile bağı güçlenir, para azalır", changes: { money: -300, family: 4, stress: -1 } }, { title: "Bütçeni koru ve nazikçe reddet", description: "Finansal güvence, ilişkilerde gerginlik", changes: { money: 150, family: -3, stress: 2 } }] },
   { id: "injury-fear", title: "Sakatlık sonrası psikolojik blokaj", description: "Ağır bir sakatlıktan sonra ikili mücadeleye girerken yeniden sakatlanma korkusu yaşıyorsun.", requirements: ["injury-history"], choices: [{ title: "Psikolog ve kontrollü rehabilitasyon", description: "Mental toparlanma, gelişim zaman alır", changes: { mental: 5, stress: -3 }, traits: { injuryConfidence: 2 } }, { title: "Korkunu bastırıp hemen yüklen", description: "Yüksek efor ve sakatlık riski", changes: { morale: 2, fatigue: 6 }, traits: { injuryConfidence: -1 }, set: { injuryRisk: true } }] },
   { id: "cold-match", title: "Buz gibi deplasman", description: "Kar ve buz altındaki deplasmanda kasların sertleşti. Maç sonrası sıcak duş ve toparlanma imkânı da kısıtlı.", requirements: ["pro"], choices: [{ title: "Isınmayı uzat ve katmanlı hazırlan", description: "Yorgunluk pahasına sakatlık riskini azalt", changes: { fatigue: 3, energy: 2 }, traits: { coldReadiness: 1 } }, { title: "Ritüelini bozma, maça çık", description: "Mental direnç kazan, fiziksel yük artar", changes: { mental: 2, fatigue: 5 } }] },
   { id: "diet-discipline", title: "Diyetisyenle yeni düzen", description: "Mahalle lezzetlerinden profesyonel beslenme programına geçiyorsun. Disiplin tartıda da takip edilecek.", requirements: ["pro"], choices: [{ title: "Programı uygula", description: "Kondisyon ve mental güç", changes: { speed: 1, energy: 3, morale: -1 }, traits: { nutrition: 2 } }, { title: "Haftada bir kaçamak iste", description: "Moral korunur, disiplin düşebilir", changes: { morale: 2, coachTrust: -1 }, traits: { nutrition: -1 } }] },
   { id: "bonus-debt", title: "Primler borçlara gitti", description: "Maç primlerini esnaf borçlarına ve ani harcamalara verdin; ay sonuna harçlıksız girdin.", choices: [{ title: "Bütçe yapıp borçlarını kapat", description: "Stres azalır, birikimden harca", changes: { money: -200, stress: -3 }, traits: { financialLiteracy: 1 } }, { title: "Bir sonraki prime kadar idare et", description: "Kısa vadede para sende kalır", changes: { money: 100, stress: 3 }, traits: { financialLiteracy: -1 } }] },
   { id: "retirement-plan", title: "Futbol sonrası için ilk adım", description: "Kariyerinin son döneminde futbol okulunu, antrenörlük kursunu veya yorumculuğu düşünüyorsun.", requirements: ["senior"], choices: [{ title: "Teknik direktörlük kursuna başla", description: "Futbol sonrası kariyerine hazırlan", changes: { money: -150, mental: 2 }, traits: { retirementPlan: "Teknik direktörlük" } }, { title: "Mahalle futbol okulunu kur", description: "Köklerine yatırım, masrafı var", changes: { money: -250, family: 3, fame: 2 }, traits: { retirementPlan: "Futbol okulu" } }] },
-  { id: "referee-name", title: "Hakem seni tanıyor", description: "Aynı hakem birkaç haftadır maçlarınızı yönetiyor. Önceki itirazların siciline yansımış olabilir.", requirements: ["pro"], choices: [{ title: "Maç başında saygılı selam ver", description: "Hakem ilişkisini iyileştir", changes: { mental: 1 }, traits: { refereeRespect: 2 } }, { title: "Kurnazca teması büyüt", description: "Dalış becerisi veya kart riski", changes: { fanLove: -1, stress: 2 }, traits: { divingSkill: 1, refereeRespect: -2 } }] },
   { id: "captain-armband", title: "Pazubendin ağır geliyor", description: "Kıdemli oyuncular ayrıldı; genç yaşında kaptan oldun. Takım gerideyken tribünü sakinleştirmen bekleniyor.", requirements: ["captain"], choices: [{ title: "Taraftara sakin ol işareti yap", description: "Liderlik ve mental dayanıklılık", changes: { mental: 3, fanLove: 2 }, traits: { leadership: 1 } }, { title: "Takımı öne çağırıp baskı kur", description: "Oyuncuları ateşle, stres artar", changes: { chem: 3, stress: 2 }, traits: { leadership: 1 } }] },
   { id: "stoper-mind-game", title: "Stoperin psikolojik savaşı", description: "Sert rakip stoper arkadan itiyor ve laf atıyor. Sinirlenip oyundan düşebilir ya da sahada cevap verebilirsin.", requirements: ["pro"], choices: [{ title: "Çalımla sahada cevap ver", description: "Yetenek ve moral kazan", changes: { skill: 1, morale: 2 }, traits: { resilience: 1 } }, { title: "Tartışmaya gir", description: "Hoca güveni ve kart sicili riski", changes: { coachTrust: -2, stress: 3, yellowCards: 1 } }] },
   { id: "super-sub", title: "Süper yedek rolü", description: "Hoca seni yine son 15 dakika için hazırlıyor. İsyan etmek ya da sınırlı sürede formayı kazanmak arasında seçim yap.", requirements: ["pro"], choices: [{ title: "Rolünü kabul edip hazır ol", description: "Hoca güveni ve ilk 11 şansı", changes: { coachTrust: 3, mental: 1 }, traits: { starterStatus: "Super yedek" } }, { title: "İlk 11 talebini açıkça ilet", description: "Özgüven, fakat güven kaybı olabilir", changes: { morale: 2, coachTrust: -3 }, traits: { starterStatus: "İlk 11 talebi" } }] },
@@ -1378,9 +1550,23 @@ const FEATURED_PRODUCTS = [
   { id: "food-protein", kind: "consumable", brand: "Sporcu Beslenmesi", name: "Tiramisu aromalı protein içeceği", tier: 1, cost: 450, bonus: 0, consumeEffects: { energy: 8, fatigue: -1, skill: 1 }, description: "Antrenman sonrası toparlanma için tek kullanımlık destek.", effectText: "Enerji +8 · Yorgunluk −1 · Yetenek +1" },
   { id: "food-creatine", kind: "consumable", brand: "Sporcu Beslenmesi", name: "Kreatin ve BCAA destek paketi", tier: 2, cost: 850, bonus: 0, consumeEffects: { energy: 10, fatigue: -2, speed: 1 }, description: "Oyun içi, tek kullanımlık sporcu takviyesi; kalıcı stat artışı sınırlıdır.", effectText: "Enerji +10 · Yorgunluk −2 · Hız +1" }
 ];
-function clamp(value, min = 0, max = 100) { return Math.max(min, Math.min(max, value)); }
-function randomInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
-function moneyText(value) { return "₺" + new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(value))); }
+function clamp(value, min = 0, max = 100) {
+  if (!Number.isFinite(value)) return min;
+  if (!Number.isFinite(min)) min = 0;
+  if (!Number.isFinite(max)) max = 100;
+  if (min > max) [min, max] = [max, min];
+  return Math.max(min, Math.min(max, value));
+}
+function randomInt(min, max) {
+  const safeMin = Number.isFinite(min) ? Math.ceil(min) : 0;
+  const safeMax = Number.isFinite(max) ? Math.floor(max) : safeMin;
+  if (safeMax < safeMin) return safeMin;
+  return Math.floor(Math.random() * (safeMax - safeMin + 1)) + safeMin;
+}
+function moneyText(value) {
+  const safeValue = Number.isFinite(value) ? value : 0;
+  return "₺" + new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(safeValue)));
+}
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
 }
@@ -1463,8 +1649,9 @@ function freshState() {
     captain: false, captainTalkWeek: 0, yellowCards: 0, suspensionMatches: 0, loanOffer: false, loan: null,
     chronicInjury: null, returnFear: false, familyVisitCooldown: 0, communitySupport: 0, recentHighlightIds: [],
     storyEvent: null, storyHistory: [],
+    seasonHistory: [],
     storyTraits: { weakFoot: 0, refereeRespect: 0, divingSkill: 0, tacticalFit: 0, coachTactic: "Dengeli", setPieceSkill: 0, freeKickStyle: "", facilityLevel: 1, leadership: 0, contractAwareness: 0, injuryConfidence: 0, injuryRisk: false, nutrition: 0, financialLiteracy: 0, friendBond: 60, retirementPlan: "", nationalChoice: "", bootSponsor: "", starterStatus: "Normal", foreignStatus: "Yerli statüsü", shirtNumber: 0, styleFollowing: 0, ownGoalRecovery: 0, communityTies: 0, coldReadiness: 0, returnToRoots: false },
-    careerRetired: false, retirementRole: null, retirementReview: null, coachCareer: null
+    careerRetired: false, careerArchived: false, retirementRole: null, retirementReview: null, coachCareer: null
   };
 }
 let state = freshState();
@@ -1473,17 +1660,41 @@ let shopFilter = "all";
 let shopTierFilter = "all";
 let shopSearch = "";
 let activeSlot = 0;
+let advanceWeekInProgress = false;
 
 function readSaveSlots() {
-  const rawSlots = localStorage.getItem(SAVE_SLOTS_KEY);
+  let rawSlots = null;
+  try { rawSlots = localStorage.getItem(SAVE_SLOTS_KEY); } catch (error) { return Array(SAVE_SLOT_COUNT).fill(null); }
   if (rawSlots) {
-    const parsedSlots = JSON.parse(rawSlots);
-    if (!Array.isArray(parsedSlots)) throw new Error("Kayıt yuvaları beklenen biçimde değil.");
-    return Array.from({ length: SAVE_SLOT_COUNT }, (_, index) => parsedSlots[index] || null);
+    try {
+      const parsedSlots = JSON.parse(rawSlots);
+      if (!Array.isArray(parsedSlots)) throw new Error("Kayıt yuvaları beklenen biçimde değil.");
+      return Array.from({ length: SAVE_SLOT_COUNT }, (_, index) => parsedSlots[index] || null);
+    } catch (error) {
+      console.warn("Bozuk kayıt yuvası verisi; güvenli varsayılanlar kullanılacak:", error);
+      const fallbackSlots = Array(SAVE_SLOT_COUNT).fill(null);
+      try {
+        const legacySave = localStorage.getItem(SAVE_KEY);
+        if (legacySave) {
+          const parsedLegacy = JSON.parse(legacySave);
+          if (parsedLegacy && parsedLegacy.player) fallbackSlots[0] = parsedLegacy;
+        }
+      } catch (legacyError) {
+        console.warn("Eski tek-kayıt yedeği de okunamadı:", legacyError);
+      }
+      return fallbackSlots;
+    }
   }
   const slots = Array(SAVE_SLOT_COUNT).fill(null);
-  const legacySave = localStorage.getItem(SAVE_KEY);
-  if (legacySave) slots[0] = JSON.parse(legacySave);
+  try {
+    const legacySave = localStorage.getItem(SAVE_KEY);
+    if (legacySave) {
+      const parsedLegacy = JSON.parse(legacySave);
+      if (parsedLegacy && parsedLegacy.player) slots[0] = parsedLegacy;
+    }
+  } catch (error) {
+    console.warn("Eski kariyer kaydı okunamadı:", error);
+  }
   return slots;
 }
 function restoreState(parsed) {
@@ -1504,8 +1715,23 @@ function restoreState(parsed) {
     stageMatches: Number.isInteger(parsed.stageMatches) ? parsed.stageMatches : parsed.matches || 0,
     stageRatingTotal: Number.isFinite(parsed.stageRatingTotal) ? parsed.stageRatingTotal : parsed.ratingTotal || 0,
     weekPlans: Array.isArray(parsed.weekPlans) ? parsed.weekPlans.slice(0, 4) : [],
-    recentHighlightIds: Array.isArray(parsed.recentHighlightIds) ? parsed.recentHighlightIds.slice(-MAX_RECENT_HIGHLIGHTS) : []
+    recentHighlightIds: Array.isArray(parsed.recentHighlightIds) ? parsed.recentHighlightIds.slice(-MAX_RECENT_HIGHLIGHTS) : [],
+    seasonHistory: Array.isArray(parsed.seasonHistory) ? parsed.seasonHistory.slice(-40) : []
   };
+  state.week = Math.max(1, Number.isFinite(state.week) ? Math.floor(state.week) : 1);
+  state.season = Math.max(1, Number.isFinite(state.season) ? Math.floor(state.season) : 1);
+  state.player.age = Math.max(15, Math.min(40, Number.isFinite(state.player.age) ? Math.floor(state.player.age) : 15));
+  state.money = Math.max(0, Number.isFinite(state.money) ? state.money : defaults.money);
+  Object.keys(state.stats).forEach(key => {
+    state.stats[key] = clamp(Number.isFinite(state.stats[key]) ? Number(state.stats[key]) : defaults.stats[key] || 0);
+  });
+  [
+    "fixtures", "standings", "pendingEvents", "recentNews", "recentComments",
+    "inventory", "unlockedPerks", "planHistory", "pendingEvents", "seasonHistory", "storyHistory"
+  ].forEach(key => {
+    if (!Array.isArray(state[key])) state[key] = [];
+  });
+  state.match = parsed.match && typeof parsed.match === "object" ? parsed.match : null;
   if (state.match && state.match.phase === "live" && !Array.isArray(state.match.moments)) {
     state.match.moments = state.match.highlight ? [state.match.highlight.minute] : [];
     state.match.momentIndex = 0;
@@ -1513,6 +1739,10 @@ function restoreState(parsed) {
     state.match.startingEnergy = state.stats.energy;
   }
   if (state.match && state.match.phase === "live") {
+    state.match.scoreFor = Math.max(0, Number.isFinite(state.match.scoreFor) ? Math.floor(state.match.scoreFor) : 0);
+    state.match.scoreAgainst = Math.max(0, Number.isFinite(state.match.scoreAgainst) ? Math.floor(state.match.scoreAgainst) : 0);
+    state.match.goals = Math.max(0, Number.isFinite(state.match.goals) ? Math.floor(state.match.goals) : 0);
+    state.match.assists = Math.max(0, Number.isFinite(state.match.assists) ? Math.floor(state.match.assists) : 0);
     state.match.usedHighlightIds = Array.isArray(state.match.usedHighlightIds) ? state.match.usedHighlightIds : [];
     if (state.match.highlight && state.match.highlight.id && !state.match.usedHighlightIds.includes(state.match.highlight.id)) {
       state.match.usedHighlightIds.push(state.match.highlight.id);
@@ -1527,7 +1757,6 @@ function save() {
     slots[activeSlot] = state;
     localStorage.setItem(SAVE_SLOTS_KEY, JSON.stringify(slots));
     localStorage.setItem(ACTIVE_SLOT_KEY, String(activeSlot));
-    localStorage.setItem(SAVE_KEY, JSON.stringify(state));
     return true;
   } catch (error) {
     console.error("Kariyer kaydedilemedi:", error);
@@ -1802,9 +2031,12 @@ function statBar(name, key, icon, tone, caption) {
   return `<div class="stat-card"><div class="stat-top"><span>${name}</span><b class="stat-icon">${icon}</b></div><div class="stat-value">${value}<small style="font-size:10px;color:#7f897b"> / 100</small></div><div class="stat-track ${tone}"><i style="width:${value}%"></i></div><div class="stat-caption">${caption}</div></div>`;
 }
 function updateHeader() {
-  document.getElementById("header-money").textContent = new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(state.money)));
-  document.getElementById("header-week").textContent = `${state.week}. HAFTA`;
-  document.getElementById("page-title").textContent = PAGES[state.page] || PAGES.dashboard;
+  const money = document.getElementById("header-money");
+  const week = document.getElementById("header-week");
+  const title = document.getElementById("page-title");
+  if (money) money.textContent = new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(state.money)));
+  if (week) week.textContent = `${state.week}. HAFTA`;
+  if (title) title.textContent = PAGES[state.page] || PAGES.dashboard;
   document.querySelectorAll(".nav-item").forEach(button => button.classList.toggle("active", button.dataset.page === state.page));
 }
 function heading(page) {
@@ -1921,8 +2153,8 @@ function renderCareerEvents() {
   else if (state.agent) cards.push(`<div class="panel event-panel"><div class="panel-heading"><h2>Menajerin · ${escapeHtml(state.agent.name)}</h2><span>İTİBAR ${state.agent.reputation} · HIRS ${state.agent.ambition}</span></div><p class="subtle">${state.sponsorIncome ? `Sponsor anlaşması haftalık ${moneyText(state.sponsorIncome)} getiriyor.` : "Formun yükseldikçe sponsor görüşmeleri açılabilir."} Sözleşme görüşmelerindeki pazarlık desteği Lig & Scout ekranında.</p></div>`);
   if (state.nationalInvite) cards.push(`<div class="panel event-panel"><div class="panel-heading"><h2>Milli takım daveti</h2><span>${escapeHtml(state.nationalInvite.team)}</span></div><p class="subtle">${escapeHtml(state.nationalInvite.country)} formasıyla üç maçlık turnuva fırsatı seni bekliyor.</p><div class="action-row"><button class="button button-primary" data-national="accept">Turnuvaya katıl</button><button class="button button-secondary" data-national="decline">Davetini reddet</button></div></div>`);
   if (state.loanOffer) cards.push(`<div class="panel event-panel"><div class="panel-heading"><h2>Kiralık teklif</h2><span>DAHA FAZLA SÜRE</span></div><p class="subtle">Kulübün, 12 haftalık gelişim için seni 2. Lig düzeyindeki bir takıma göndermeyi öneriyor.</p><div class="action-row"><button class="button button-primary" data-loan="accept">Kiralık git</button><button class="button button-secondary" data-loan="decline">Kulübümde kal</button></div></div>`);
-  if (!state.careerRetired && state.player.age >= 38) {
-    cards.push(`<div class="panel event-panel retirement-panel"><div class="panel-heading"><h2>${state.player.age >= 41 ? "Futbolculuk kariyerinin sonu" : "Futbol sonrası kararın"}</h2><span>${state.player.age} YAŞ</span></div><p class="subtle">${state.player.age >= 41 ? "En fazla üç sezonluk uzatma hakkın doldu. Kariyerini arşivleyip futbol sonrası rolünü seç." : "İstersen en fazla üç sezon daha futbol oynayabilir veya şimdi emekli olup kariyer arşivini saklayabilirsin."}</p><div class="action-row"><button class="button button-primary" data-retire="coach">Teknik direktör ol</button><button class="button button-secondary" data-retire="commentator">Yorumcu ol</button>${state.player.age < 41 ? `<button class="button button-quiet" data-retire="continue">Futbolcu olarak devam et</button>` : ""}</div></div>`);
+  if (!state.careerRetired && state.player.age >= 35) {
+    cards.push(`<div class="panel event-panel retirement-panel"><div class="panel-heading"><h2>${state.player.age >= 40 ? "Futbolculuk kariyerinin sonu" : "Futbol sonrası kararın"}</h2><span>${state.player.age} YAŞ</span></div><p class="subtle">${state.player.age >= 40 ? "40 yaş sınırı geldi. Kariyerini kaydet veya sil; futbolcu devamı kapatıldı." : "İstersen 35–40 yaş penceresi içinde emekli olabilir veya bir sezon daha futbol oynayabilirsin."}</p><div class="action-row"><button class="button button-primary" data-retire="coach">Teknik direktör ol</button><button class="button button-secondary" data-retire="commentator">Yorumcu ol</button>${state.player.age < 40 ? `<button class="button button-quiet" data-retire="continue">Futbolcu olarak devam et</button>` : ""}</div></div>`);
   }
   return cards.join("");
 }
@@ -1965,6 +2197,52 @@ function renderDashboard() {
         : { icon: "◎", title: "Tribün akışı", text: "Maç performansın ve kariyer haberlerin burada görünür." };
   const phonePage = state.transferOffer ? "league" : "media";
   const debut = state.matches === 0 ? `<p>${escapeHtml(state.player.name)}, ${escapeHtml(state.neighborhood || state.city)} sokaklarından başlayan futbol hikâyene hoş geldin.</p>` : `<p>${escapeHtml(state.player.name)}, bu hafta sahada yeni bir hikâye yazmaya hazır mısın?</p>`;
+  const feedRows = [
+    state.lastResult !== "Kariyerin başladı" ? { icon: "⚽", title: "Son maç sonucu", text: state.lastResult, time: `${state.week}. hafta` } : null,
+    state.transferOffer ? { icon: "✈", title: "Scout teklifi", text: `${teamLabel(state.transferOffer.team)} kadrosuna davet.`, time: "Yeni" } : null,
+    ...events.map(event => ({ icon: "✦", title: event.title || "Bekleyen kariyer olayı", text: eventText(event), time: `${Math.max(0, event.weeks)} hafta` })),
+    ...state.recentNews.slice(0, 3).map(news => ({ icon: "◎", title: news.title, text: news.text, time: "Haber" }))
+  ].filter(Boolean);
+  const eventHtmlNew = feedRows.length
+    ? feedRows.map(item => `<article class="event-feed-row"><span class="feed-icon">${item.icon}</span><div class="event-feed-copy"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.text)}</span></div><time class="event-feed-time">${escapeHtml(item.time)}</time></article>`).join("")
+    : `<article class="event-feed-row"><span class="feed-icon">✳</span><div class="event-feed-copy"><strong>Yeni hikâye başlıyor</strong><span>${escapeHtml(state.player.name)}, bu hafta kariyerinde yeni bir sayfa açmaya hazır.</span></div><time class="event-feed-time">${state.week}. hafta</time></article>`;
+  const avatarText = String(state.player.name).trim().slice(0, 2).toLocaleUpperCase("tr") || "SY";
+  const roleText = state.firstTeam ? `A takım · ${state.position}` : `${currentLeague()} · ${state.position}`;
+  const primaryAction = state.matchPlayed
+    ? `<button class="command-action primary" data-page="match"><span>→</span><small>Yeni Haftaya Geç</small></button>`
+    : `<button class="command-action primary" data-page="${state.lastPlan ? "match" : "week"}"><span>${state.lastPlan ? "⚽" : "▦"}</span><small>${state.lastPlan ? "Maç Merkezi" : "Yeni Haftaya Başla"}</small></button>`;
+  const horizontalStats = [
+    ["Form", "⚽", "form", "var(--accent)"],
+    ["Moral", "♡", "morale", "var(--energy)"],
+    ["Saygınlık", "◎", "fame", "var(--money)"],
+    ["Yetenek", "✦", "skill", "#a0b7d1"],
+    ["Enerji", "ϟ", "energy", "var(--energy)"]
+  ].map(([label, icon, key, color]) => {
+    const value = clamp(Math.round(state.stats[key]));
+    return `<div class="horizontal-stat"><label><i>${icon}</i>${label}</label><div class="horizontal-stat-track"><i style="width:${value}%;background:${color}"></i></div><strong>%${value}</strong></div>`;
+  }).join("");
+  const retirementPanel = !state.careerRetired && state.player.age >= 35
+    ? `<div class="panel retirement-panel"><div class="panel-heading"><h2>${state.player.age >= 40 ? "Futbolculuk kariyerinin sonu" : "Futbol sonrası kararın"}</h2><span>${state.player.age} YAŞ</span></div><p class="subtle">${state.player.age >= 40 ? "40 yaş sınırı geldi. Kariyerini kaydet veya sil." : "35–40 yaş penceresinde istediğin zaman emekli olabilirsin."}</p><div class="action-row"><button class="button button-primary" data-retire="coach">Teknik direktör ol</button><button class="button button-secondary" data-retire="commentator">Yorumcu ol</button>${state.player.age < 40 ? `<button class="button button-quiet" data-retire="continue">Futbolcu olarak devam et</button>` : ""}</div></div>`
+    : "";
+  return `<section class="page">
+    ${injuryAlert}${renderStoryEvent()}
+    <div class="reference-dashboard">
+      <div class="identity-resource">
+        <div class="identity-card"><div class="identity-avatar">${escapeHtml(avatarText)}</div><div class="identity-copy"><strong>${escapeHtml(state.player.name)}</strong><span>${escapeHtml(roleText)} · ${state.player.age} yaş · ${escapeHtml(state.neighborhood || state.city)}</span></div></div>
+        <div class="resource-card"><div><small>BAKİYE</small><strong>${moneyText(state.money)}</strong></div><div class="resource-icon">₺</div></div>
+      </div>
+      <div class="event-feed"><div class="event-feed-heading"><h2>Kariyer Akışı</h2><span>${calendarLabel()}</span></div><div class="event-feed-list">${eventHtmlNew}</div></div>
+      ${retirementPanel}
+      <div class="action-command-bar">
+        <button class="command-action" data-page="league"><span>♜</span><small>Takım & Lig</small></button>
+        <button class="command-action" data-page="week"><span>▦</span><small>Antrenman</small></button>
+        ${primaryAction}
+        <button class="command-action" data-page="life"><span>⌂</span><small>Kişisel & İlişkiler</small></button>
+        <button class="command-action" data-page="shop"><span>⌑</span><small>Aktivite & Market</small></button>
+      </div>
+      <div class="horizontal-stats">${horizontalStats}</div>
+    </div>
+  </section>`;
   return `<section class="page">
     ${injuryAlert}
     ${renderStoryEvent()}
@@ -2045,8 +2323,7 @@ function renderWeek() {
   return `<section class="page">${heading("week")}${renderStoryEvent()}
     ${state.injury ? `<div class="injury-alert"><strong>Revir · ${escapeHtml(state.injury.name)}:</strong> ${state.injury.weeks} hafta kaldı. Kulüp doktoruyla dinlenerek iyileşebilir veya özel fizyoterapistle süreci hızlandırabilirsin.<div class="action-row"><button class="button button-secondary" id="private-physio" ${state.money < 600 ? "disabled" : ""}>Özel fizyoterapist · ₺600</button><button class="button button-quiet" id="early-return">Erken dön · küçük kronikleşme riski</button><span>Mevcut bakiye: ${moneyText(state.money)}</span></div></div>` : ""}
     <div class="panel weekly-balance"><div class="panel-heading"><h2>Bu haftaki odağın: yük, toparlanma veya sosyal hayat</h2><span>FİZİKSEL DURUM</span></div><div class="planning-stats"><span>Stamina <strong>%${Math.round(state.stats.energy)}</strong></span><span>Fiziksel direnç <strong>%${Math.round(state.stats.resilience)}</strong></span><span>Üst üste antrenman <strong>${trainingStreak} hafta</strong></span><span>Antrenmanı seçersen sakatlık ihtimali <strong>${trainingRisk}</strong></span></div><p class="subtle">Yoğun antrenman yeteneği artırır ama stamina/direnci düşürür; seri uzadıkça sakatlık riski katlanır. Dinlenme yükü sıfırlar. Sosyal hayat antrenman yükü kaynaklı riski taşımaz, fakat art arda gece hayatı maç formunu düşürür.</p></div>
-    <div class="two-column">    <div><div class="activity-grid">${plans.map(plan => { const activity = localizedPlan(plan); const injuryTag = plan.injury ? `<span class="effect-tag bad">Sakatlık ihtimali ≈ %${(getTrainingInjuryChance(plan.id) * 100).toFixed(1)}</span>` : "";     const socialTag = ["social", "cafe", "friends"].includes(plan.id) ? `<span class="effect-tag ${state.socialStreak ? "bad" : ""}">${state.socialStreak ? `Maç formu −${Math.min(8, state.socialStreak * 2)} · seri ${state.socialStreak + 1}` : "Sosyal odak · fiziksel yük düşük"} · antrenman yük riski yok</span>` : ""; return `<button class="activity-card ${state.selectedPlan === plan.id ? "selected" : ""}" data-plan="${plan.id}" ${state.matchPlayed || state.planSkipped ? "disabled" : ""}><span class="activity-icon">${activity.icon}</span><h3>${escapeHtml(activity.name)}</h3><p>${escapeHtml(activity.desc)}</p><div class="effect-tags">${activity.effects.map(effect => `<span class="effect-tag ${/risk|sakatlık|−| düşer|yorgunluk \+/i.test(effect) ? "bad" : (/[+₺]/.test(effect) ? "good" : "")}">${escapeHtml(effect)}</span>`).join("")}${injuryTag}${socialTag}</div></button>`; }).join("")}</div>
-      <div class="action-row week-action-row">${state.matchPlayed ? `<span class="subtle">Bu haftanın maçı tamamlandı. Yeni haftaya maç merkezinden geçebilirsin.</span>` : `<button class="button button-primary" id="continue-week">${state.selectedPlan && !state.planSkipped ? "Planı uygula ve maça geç" : "Dinlenerek maça geç"} <span>→</span></button>`}<button class="button button-quiet" data-page="match">Maç merkezini aç</button></div></div>
+    <div class="two-column week-layout">    <div><div class="action-row week-action-row">${state.matchPlayed ? `<span class="subtle">Bu haftanın maçı tamamlandı. Yeni haftaya maç merkezinden geçebilirsin.</span>` : `<button class="button button-primary" id="continue-week">${state.selectedPlan && !state.planSkipped ? "Planı uygula ve maça geç" : "Dinlenerek maça geç"} <span>→</span></button>`}<button class="button button-quiet" data-page="match">Maç merkezini aç</button></div><div class="activity-grid">${plans.map(plan => { const activity = localizedPlan(plan); const injuryTag = plan.injury ? `<span class="effect-tag bad">Sakatlık ihtimali ≈ %${(getTrainingInjuryChance(plan.id) * 100).toFixed(1)}</span>` : "";     const socialTag = ["social", "cafe", "friends"].includes(plan.id) ? `<span class="effect-tag ${state.socialStreak ? "bad" : ""}">${state.socialStreak ? `Maç formu −${Math.min(8, state.socialStreak * 2)} · seri ${state.socialStreak + 1}` : "Sosyal odak · fiziksel yük düşük"} · antrenman yük riski yok</span>` : ""; return `<button class="activity-card ${state.selectedPlan === plan.id ? "selected" : ""}" data-plan="${plan.id}" ${state.matchPlayed || state.planSkipped ? "disabled" : ""}><span class="activity-icon">${activity.icon}</span><h3>${escapeHtml(activity.name)}</h3><p>${escapeHtml(activity.desc)}</p><div class="effect-tags">${activity.effects.map(effect => `<span class="effect-tag ${/risk|sakatlık|−| düşer|yorgunluk \+/i.test(effect) ? "bad" : (/[+₺]/.test(effect) ? "good" : "")}">${escapeHtml(effect)}</span>`).join("")}${injuryTag}${socialTag}</div></button>`; }).join("")}</div></div>
       <aside class="week-aside"><div class="panel"><div class="panel-heading"><h2>Haftanın akışı</h2><span>PROGRAM</span></div><div class="calendar-week">${String(state.leagueKind ? currentRound() : state.week).padStart(2, "0")} <small>/ ${state.leagueKind ? totalLeagueRounds() : 38}</small></div>
         <div class="schedule-list"><strong>Hafta içi</strong><span>Planın ve antrenman</span></div><div class="schedule-list"><strong>Hafta sonu</strong><span>${escapeHtml(teamLabel(currentClub()))} - ${escapeHtml(teamLabel(nextOpponent()))}</span></div><div class="schedule-list"><strong>Toparlanma</strong><span>Maç sonrası otomatik</span></div>
       </div><div class="panel"><div class="panel-heading"><h2>Sıradaki olaylar</h2><span>HİKÂYE ZİNCİRİ</span></div>${events.length ? events.map(event => `<div class="event-card"><span class="feed-icon">✦</span><div><strong>${escapeHtml(event.title)}</strong><p>${escapeHtml(eventText(event))}</p></div></div>`).join("") : `<p class="subtle">Kahve, esnaf ve sosyal hayat seçimlerin ileride yeni olaylar doğurabilir. Aile/mahalle etkinlikleri arasında 3–5 hafta ara verilir.</p>`}</div></aside></div>
@@ -2182,9 +2459,10 @@ function renderRetired() {
   const record = state.retirementReview || {};
   const role = state.retirementRole === "coach" ? "Teknik direktörlük" : "Futbol yorumculuğu";
   const coaching = state.retirementRole === "coach" && state.coachCareer ? `<div class="panel"><div class="panel-heading"><h2>Teknik direktörlük kariyeri</h2><span>${state.coachCareer.seasons} / 3 SEZON</span></div><p class="subtle">${escapeHtml(state.coachCareer.club)} · ${state.coachCareer.wins} toplam galibiyet · ${state.coachCareer.trophies} kupa. ${state.coachCareer.lastSeason ? `Son sezon: ${state.coachCareer.lastSeason.wins} galibiyet${state.coachCareer.lastSeason.champion ? " · ŞAMPİYON" : ""}.` : "İlk teknik direktörlük sezonun seni bekliyor."}</p>${state.coachCareer.seasons < 3 ? `<button class="button button-primary" id="coach-season">Teknik direktörlük sezonuna başla</button>` : `<span class="subtle">Üç sezonluk teknik direktörlük kariyerin tamamlandı.</span>`}</div>` : "";
-  return `<section class="page">${heading("retired")}<div class="hero"><div class="hero-content"><div class="eyebrow">SAHADAN SONRA · ${escapeHtml(role.toLocaleUpperCase("tr"))}</div><h1>Bir dönemin <span>hikâyesi.</span></h1><p>${escapeHtml(state.player.name)}, ${record.age || state.player.age} yaşında futbolculuk kariyerini tamamladı. ${record.returnToRoots ? "Son durağında çocukluğunun mahalle kulübüne dönerek futbolu başladığın yerde noktaladın." : "Emeklilik kararından sonra kariyer özeti saklandı; sezonluk kaydın da korunuyor."}</p><div class="hero-bottom"><span class="hero-team">${escapeHtml(teamLabel(record.club || currentClub()))} · ${escapeHtml(record.league || currentLeague())}</span><button class="button button-secondary" id="save-game">Kariyer arşivini kaydet</button></div></div></div>
+  const seasonHistory = Array.isArray(state.seasonHistory) ? state.seasonHistory.slice(0, 20).map(recordItem => `<div class="log-item"><span>${recordItem.season}. sezon · ${escapeHtml(recordItem.club || "")}</span><strong>${recordItem.age} yaş · ${recordItem.goals} gol · ort. ${Number(recordItem.average || 0).toFixed(1)}</strong></div>`).join("") : "";
+  return `<section class="page">${heading("retired")}<div class="hero"><div class="hero-content"><div class="eyebrow">SAHADAN SONRA · ${escapeHtml(role.toLocaleUpperCase("tr"))}</div><h1>Bir dönemin <span>hikâyesi.</span></h1><p>${escapeHtml(state.player.name)}, ${record.age || state.player.age} yaşında futbolculuk kariyerini tamamladı. ${record.returnToRoots ? "Son durağında çocukluğunun mahalle kulübüne dönerek futbolu başladığın yerde noktaladın." : "Emeklilik kararından sonra kariyer özeti saklandı; sezonluk kaydın da korunuyor."}</p><div class="hero-bottom"><span class="hero-team">${escapeHtml(teamLabel(record.club || currentClub()))} · ${escapeHtml(record.league || currentLeague())}</span><button class="button button-secondary" id="archive-career">${state.careerArchived ? "Kariyer zaten kaydedildi" : "Kariyeri Kaydet"}</button><button class="button button-danger" id="delete-career">Kariyeri Sil</button></div></div></div>
     <div class="career-row"><div class="career-chip"><small>Maç / gol / asist</small><strong>${record.matches || 0} maç · ${record.goals || 0} gol · ${record.assists || 0} asist</strong></div><div class="career-chip"><small>Ortalama reyting</small><strong>${Number(record.average || 0).toFixed(1)}</strong></div><div class="career-chip"><small>Milli maç / piyasa değeri</small><strong>${record.nationalCaps || 0} · ${moneyText(record.marketValue || 0)}</strong></div></div>
-    <div class="panel"><div class="panel-heading"><h2>Futbol sonrası</h2><span>${escapeHtml(role.toLocaleUpperCase("tr"))}</span></div><p class="subtle">${state.retirementRole === "coach" ? "Teknik direktör olarak futbol bilgisini ve liderlik deneyimini yeni nesle aktarmayı seçtin." : "Futbol yorumcusu olarak sahadaki tecrübelerini taraftarlarla paylaşmayı seçtin."} Bu arşiv kariyer silinene kadar incelenebilir.</p></div>${coaching}</section>`;
+    <div class="panel"><div class="panel-heading"><h2>Futbol sonrası</h2><span>${escapeHtml(role.toLocaleUpperCase("tr"))}</span></div><p class="subtle">${state.retirementRole === "coach" ? "Teknik direktör olarak futbol bilgisini ve liderlik deneyimini yeni nesle aktarmayı seçtin." : "Futbol yorumcusu olarak sahadaki tecrübelerini taraftarlarla paylaşmayı seçtin."} Bu arşiv kariyer silinene kadar incelenebilir.</p></div>${coaching}${seasonHistory ? `<div class="panel" style="margin-top:12px"><div class="panel-heading"><h2>Sezon geçmişi</h2><span>SON ${Math.min(20, state.seasonHistory.length)} SEZON</span></div><div class="match-log">${seasonHistory}</div></div>` : ""}</section>`;
 }
 function render() {
   updateHeader();
@@ -2204,7 +2482,7 @@ function render() {
 function activatePage(page) {
   if (!PAGES[page]) return;
   if (state.careerRetired && page !== "retired") return;
-  if (state.player && state.player.age >= 41 && ["week", "match"].includes(page)) {
+  if (state.player && state.player.age >= 40 && ["week", "match"].includes(page)) {
     state.page = "dashboard";
     toast("Futbolculuk kariyerin sona erdi; emeklilik rolünü seç.");
     render();
@@ -2415,7 +2693,7 @@ function storyRequirementMet(requirement) {
   if (requirement === "academy") return ["regional", "u19", "international"].includes(state.careerStage);
   if (requirement === "captain") return state.captain;
   if (requirement === "young") return state.player.age <= 19;
-  if (requirement === "senior") return state.player.age >= 38;
+  if (requirement === "senior") return state.player.age >= 35;
   if (requirement === "injury-history") return Boolean(state.chronicInjury || state.returnFear);
   return false;
 }
@@ -2469,6 +2747,7 @@ function resolveStoryChoice(index) {
 function applyPlan(id) {
   if (state.matchPlayed) { toast("Bu haftanın maçı tamamlandı; yeni haftaya geç."); return; }
   if (state.planSkipped) { toast("Bu hafta dinlenmeyi seçtin; yeni haftaya geçebilirsin."); return; }
+  if (state.lastPlan) { toast("Bu haftanın planı zaten uygulandı."); return; }
   const plan = PLAN_LIBRARY.find(item => item.id === id);
   if (!plan) return;
   state.selectedPlan = id;
@@ -2654,14 +2933,14 @@ function maybePromote() {
   return false;
 }
 function beginMatch() {
-  if (state.matchPlayed || state.injury) return;
+  if (state.matchPlayed || state.injury || (state.match && state.match.phase === "live")) return;
   if (state.storyEvent) { toast("Maça çıkmadan önce bekleyen kariyer olayını yanıtla."); return; }
-  if (state.player.age >= 41) { state.page = "dashboard"; render(); return; }
+  if (state.player.age >= 40) { state.page = "dashboard"; render(); return; }
   if (!state.lastPlan) { toast("Önce haftalık planını seç."); state.page = "week"; render(); return; }
   const opponent = nextOpponent();
   if (state.suspensionMatches > 0) {
     state.suspensionMatches--;
-    state.match = { phase: "final", opponent, scoreFor: randomInt(0, 2), scoreAgainst: randomInt(0, 2), minute: 90, goals: 0, assists: 0, rating: 0, outcome: "Disiplin cezası · tribünden izledin", log: [{ text: "Kırmızı kart cezan nedeniyle maçta forma giymedin.", value: "Takım sonucu" }] };
+    state.match = { phase: "final", opponent, scoreFor: 0, scoreAgainst: 0, minute: 90, goals: 0, assists: 0, rating: 0, outcome: "Disiplin cezası · tribünden izledin", log: [{ text: "Kırmızı kart cezan nedeniyle maçta forma giymedin.", value: "0-0 · Maç dışı" }] };
     recordLeagueRound(state.match);
     state.matchPlayed = true;
     render();
@@ -2679,21 +2958,10 @@ function beginMatch() {
     state.stats.fatigue = clamp(state.stats.fatigue + (commute.matchFatigue || 0));
   }
   state.match = {
-    phase: "live", opponent, scoreFor: 0,
-    scoreAgainst: state.mentality === "attack" ? randomInt(0, 2) : ["controlled", "defend"].includes(state.mentality) ? randomInt(0, 1) : randomInt(0, 2),
+    phase: "live", opponent, scoreFor: 0, scoreAgainst: 0,
     minute: 1, goals: 0, assists: 0, log: [], highlight: null, derby, mentality: state.mentality, weather, surface: getOriginSurface(),
     moments: [], momentIndex: 0, lastEventMinute: 0, startingEnergy: state.stats.energy, usedHighlightIds: []
   };
-  const tacticalBonus = state.mentality === "attack" ? 0.16 : state.mentality === "controlled" ? 0.035 : state.mentality === "defend" ? -0.08 : 0;
-  const stageBonus = state.careerStage === "amateur" ? 0.06 : state.careerStage === "regional" ? 0.02 : state.careerStage === "international" ? -0.04 : 0;
-  const weatherPenalty = weather === "Kar ve buz" ? 0.04 : weather === "Açık" ? 0 : 0.025;
-  const surfacePenalty = state.originRegion === "asia" ? 0.02 : state.originRegion === "europe" ? 0.025 : 0;
-  const streetSurfaceBonus = (STREET_SURFACES[state.streetSurface] || STREET_SURFACES.school).matchBonus;
-  const storyTacticalBonus = state.storyTraits.tacticalFit * 0.008 + state.storyTraits.nutrition * 0.004 - (state.storyTraits.coachTactic === "Gegenpressing" && state.stats.fatigue > 70 ? 0.04 : 0);
-  const substitutePenalty = state.storyTraits.starterStatus === "Super yedek" ? 0.025 : 0;
-  const chance = Math.max(0.1, Math.min(0.9, 0.3 + state.stats.skill / 220 + state.stats.morale / 500 + state.stats.speed / 2500 + (state.stats.form - 72) / 300 + (state.stats.resilience - 75) / 1500 + (state.equipped.boot ? getItem(state.equipped.boot).bonus * 0.01 : 0) - state.stats.fatigue / 360 + tacticalBonus + stageBonus - weatherPenalty - surfacePenalty + streetSurfaceBonus + (state.captain ? 0.03 : 0) + storyTacticalBonus - substitutePenalty));
-  if (Math.random() < chance) state.match.scoreFor = randomInt(0, 2);
-  if (state.match.scoreAgainst === 0 && Math.random() < 0.28) state.match.scoreAgainst++;
   const expectedMoments = expectedCriticalMomentCount(state.mentality);
   const staminaAdjustment = state.stats.energy <= 40 ? 0.15 : state.stats.energy >= 75 ? 0.1 : 0;
   const count = Math.min(5, samplePoisson(expectedMoments + staminaAdjustment));
@@ -2834,13 +3102,14 @@ function captainTeamTalk() {
   render();
 }
 function samplePoisson(lambda) {
-  const threshold = Math.exp(-lambda);
+  const safeLambda = Number.isFinite(lambda) ? clamp(lambda, 0, 20) : 0;
+  const threshold = Math.exp(-safeLambda);
   let product = 1;
   let count = 0;
   do {
     count++;
     product *= Math.random();
-  } while (product > threshold);
+  } while (product > threshold && count < 100);
   return count - 1;
 }
 function expectedCriticalMomentCount(mentality) {
@@ -3011,7 +3280,6 @@ function resolveHighlight(index) {
      
       match.log.unshift({ text: `${match.highlight.minute}′ Oyun soğutuldu`, value: "Topa sahip olma" });
     } else {
-      match.scoreAgainst = Math.max(0, match.scoreAgainst - 1);
       match.log.unshift({ text: `${match.highlight.minute}′ Savunma başarılı`, value: "Kritik müdahale" });
     }
     state.stats.morale = clamp(state.stats.morale + 2);
@@ -3040,7 +3308,9 @@ function resolveHighlight(index) {
 }
 function finishMatch() {
   const match = state.match;
-  if (!match) return;
+  if (!match || match.phase !== "live") return;
+  match.scoreFor = Math.max(0, Number.isFinite(match.scoreFor) ? Math.floor(match.scoreFor) : 0);
+  match.scoreAgainst = Math.max(0, Number.isFinite(match.scoreAgainst) ? Math.floor(match.scoreAgainst) : 0);
   match.minute = Math.max(match.minute, 90);
   const positionModifier = POSITION_ROLES[state.position] === "Hücum" ? match.goals * 0.06 :
     POSITION_ROLES[state.position] === "Defans" ? (match.scoreAgainst === 0 ? 0.12 : 0) :
@@ -3333,6 +3603,8 @@ function setMentality(mentality) {
 function advanceWeek() {
   if (state.careerRetired) return;
   if (!state.matchPlayed) { toast("Önce haftanın maçını tamamla."); return; }
+  if (advanceWeekInProgress) return;
+  advanceWeekInProgress = true;
   const activeSponsorPay = state.activeSponsor ? state.activeSponsor.weeklyIncome : 0;
   state.money += state.contract.salary + state.sponsorIncome + activeSponsorPay;
   if (state.activeSponsor) {
@@ -3344,8 +3616,19 @@ function advanceWeek() {
   }
   const seasonEnded = currentRound() === totalLeagueRounds();
   if (seasonEnded) {
+    state.seasonHistory = Array.isArray(state.seasonHistory) ? state.seasonHistory : [];
+    state.seasonHistory.unshift({
+      season: state.season,
+      age: state.player.age,
+      matches: state.matches,
+      goals: state.goals,
+      assists: state.assists,
+      average: state.matches ? Number((state.ratingTotal / state.matches).toFixed(1)) : 0,
+      club: teamLabel(currentClub())
+    });
+    state.seasonHistory = state.seasonHistory.slice(0, 40);
     state.season++;
-    state.player.age++;
+    state.player.age = Math.min(40, state.player.age + 1);
   }
   state.week++;
   if (seasonEnded) {
@@ -3441,8 +3724,9 @@ function advanceWeek() {
   maybeAgentOffer();
   maybeSponsorOffer();
   queueStoryEvent();
-  state.page = state.player.age >= 38 ? "dashboard" : "week";
+  state.page = state.player.age >= 35 ? "dashboard" : "week";
   render();
+  advanceWeekInProgress = false;
 }
 function buyProduct(id) {
   const item = getItem(id);
@@ -3592,10 +3876,10 @@ function supportCommunity() {
   render();
 }
 function retireFromFootball(role) {
-  if (!["coach", "commentator", "continue"].includes(role) || state.player.age < 38) return;
+  if (!["coach", "commentator", "continue"].includes(role) || state.player.age < 35) return;
   if (state.storyEvent && role !== "continue") { toast("Emeklilik kararından önce kariyer hikâyesindeki olayı yanıtla."); return; }
   if (role === "continue") {
-    if (state.player.age >= 41) { toast("38 yaşından sonra en fazla üç sezon futbol oynayabilirsin."); return; }
+    if (state.player.age >= 40) { toast("Futbolcu kariyerinin en fazla 40 yaşına kadar sürmesine izin verilir."); return; }
     state.page = "week";
     render();
     toast("Bir sezon daha futbolculuk kariyerine devam ediyorsun.");
@@ -3651,7 +3935,9 @@ function confirmReset() {
     localStorage.removeItem(SAVE_KEY);
   }
   catch (error) { console.error("Kariyer silinemedi:", error); toast("Kariyer silinemedi. Tarayıcı depolama alanını kontrol et."); return; }
+  clearTimeout(activeToast);
   state = freshState();
+  advanceWeekInProgress = false;
   shopFilter = "all"; shopTierFilter = "all"; shopSearch = "";
   render();
   toast("Kariyer silindi. Yeni bir başlangıç yapabilirsin.");
@@ -3659,6 +3945,14 @@ function confirmReset() {
 }
 function bindEvents() {
   document.addEventListener("click", event => {
+    if (event.target.closest("#capture-screenshot")) {
+      captureGameScreenshot();
+      return;
+    }
+    if (event.target.closest("#toggle-sidebar")) {
+      document.querySelector(".app-shell").classList.toggle("sidebar-collapsed");
+      return;
+    }
     const pageButton = event.target.closest("[data-page]");
     if (pageButton) { event.preventDefault(); activatePage(pageButton.dataset.page); return; }
     if (event.target.closest("#manage-careers") || event.target.closest("#manage-careers-start")) {
@@ -3728,7 +4022,7 @@ function bindEvents() {
     }
     if (event.target.closest("#kickoff")) { beginMatch(); return; }
     if (event.target.closest("#advance-week")) { advanceWeek(); return; }
-    if (event.target.closest("#skip-match")) { state.match = { phase: "final", opponent: nextOpponent(), scoreFor: 0, scoreAgainst: 0, minute: 0, goals: 0, assists: 0, log: [{ text: "Sakatlık nedeniyle kadroda yer almadın.", value: "Dinlenme" }], rating: 0, outcome: "Dinlenme haftası" }; recordLeagueRound(state.match); state.matchPlayed = true; advanceWeek(); return; }
+    if (event.target.closest("#skip-match")) { state.match = { phase: "final", opponent: nextOpponent(), scoreFor: null, scoreAgainst: null, minute: 0, goals: 0, assists: 0, log: [{ text: "Sakatlık nedeniyle kadroda yer almadın.", value: "Maç dışı" }], rating: 0, outcome: "Dinlenme haftası" }; state.matchPlayed = true; advanceWeek(); return; }
     if (event.target.closest("#take-loan")) { takeLoan(); render(); return; }
     if (event.target.closest("#repay-debt")) { repayDebt(Math.min(state.debt, 5000)); return; }
     if (event.target.closest("#pay-all-debt")) { repayDebt(state.debt); return; }
@@ -3745,6 +4039,13 @@ function bindEvents() {
     if (event.target.closest("#team-talk")) { captainTeamTalk(); return; }
     if (event.target.closest("#coach-season")) { playCoachSeason(); return; }
     if (event.target.closest("#make-post")) { makePost(); return; }
+    if (event.target.closest("#archive-career")) {
+      state.careerArchived = true;
+      if (save()) toast("Tamamlanan kariyer kaydedildi.");
+      render();
+      return;
+    }
+    if (event.target.closest("#delete-career")) { confirmReset(); return; }
     if (event.target.closest("#reset-game")) { confirmReset(); return; }
   });
   document.addEventListener("change", event => {
@@ -3763,9 +4064,124 @@ function bindEvents() {
     }
   });
 }
+async function captureGameScreenshot() {
+  const target = document.querySelector(".main-content") || document.getElementById("app");
+  if (!target) {
+    toast("Ekran görüntüsü alınamadı.");
+    return;
+  }
+  try {
+    const rect = target.getBoundingClientRect();
+    const width = Math.max(320, Math.ceil(rect.width));
+    const height = Math.max(480, Math.ceil(target.scrollHeight));
+    const clone = target.cloneNode(true);
+    clone.style.width = `${width}px`;
+    clone.style.height = "auto";
+    clone.style.maxWidth = `${width}px`;
+    clone.style.margin = "0";
+    clone.style.overflow = "visible";
+    clone.style.position = "relative";
+
+    const copyStyles = (source, copy) => {
+      const computed = window.getComputedStyle(source);
+      copy.style.cssText = Array.from(computed).map(name => `${name}:${computed.getPropertyValue(name)};`).join("");
+      const sourceNodes = source.children;
+      const copyNodes = copy.children;
+      for (let index = 0; index < sourceNodes.length; index++) {
+        copyStyles(sourceNodes[index], copyNodes[index]);
+      }
+    };
+    copyStyles(target, clone);
+
+    const serialized = new XMLSerializer().serializeToString(clone);
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject width="100%" height="100%">${serialized}</foreignObject></svg>`;
+    const svgBlob = new Blob([svg], { type: "image/svg+xml;charset=utf-8" });
+    const url = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    const image = new Image();
+
+    await new Promise((resolve, reject) => {
+      image.onload = resolve;
+      image.onerror = reject;
+      image.src = url;
+    });
+
+    let outputBlob;
+    let extension = "png";
+    const download = document.createElement("a");
+    const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
+    try {
+      const scale = Math.min(2, 8192 / Math.max(width, height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.ceil(width * scale);
+      canvas.height = Math.ceil(height * scale);
+      const context = canvas.getContext("2d");
+      context.scale(scale, scale);
+      context.drawImage(image, 0, 0, width, height);
+      outputBlob = await new Promise((resolve, reject) => canvas.toBlob(result => result ? resolve(result) : reject(new Error("PNG oluşturulamadı.")), "image/png", 1));
+    } catch (pngError) {
+      console.warn("PNG dışa aktarılamadı; güvenli SVG görüntüsü oluşturuluyor:", pngError);
+      outputBlob = svgBlob;
+      extension = "svg";
+    }
+    const outputUrl = URL.createObjectURL(outputBlob);
+    const fileName = `sokagin-yukselen-yildizi-${stamp}.${extension}`;
+
+    if (extension === "png" && navigator.canShare && navigator.share) {
+      try {
+        const screenshotFile = new File([outputBlob], fileName, { type: "image/png" });
+        if (navigator.canShare({ files: [screenshotFile] })) {
+          await navigator.share({
+            files: [screenshotFile],
+            title: "Sokağın Yükselen Yıldızı",
+            text: "Ekran görüntüsü"
+          });
+          toast("Fotoğraf paylaşım paneline gönderildi. Galeriye yalnızca bu fotoğrafı kaydedebilirsiniz.");
+          URL.revokeObjectURL(outputUrl);
+          return;
+        }
+      } catch (shareError) {
+        if (shareError.name !== "AbortError") {
+          console.warn("Mobil paylaşım paneli açılamadı:", shareError);
+        } else {
+          toast("Paylaşım iptal edildi. Görsel galeriye kaydedilmedi.");
+          URL.revokeObjectURL(outputUrl);
+          return;
+        }
+      }
+    }
+
+    download.href = outputUrl;
+    download.download = fileName;
+    document.body.appendChild(download);
+    download.click();
+    download.remove();
+    setTimeout(() => URL.revokeObjectURL(outputUrl), 1000);
+    toast(extension === "png"
+      ? "Ekran görüntüsü hazırlandı. Cihazınızın kaydetme seçeneğini kullanın."
+      : "Tarayıcı SVG görüntüsü indirdi. Fotoğraf galeri için PNG desteği gereken cihaz kullanın.");
+  } catch (error) {
+    console.error("Ekran görüntüsü alınamadı:", error);
+    toast("Ekran görüntüsü alınamadı. Tekrar deneyebilirsin.");
+  }
+}
 function boot() {
   load();
   bindEvents();
+  document.addEventListener("click", () => {
+    if (state.player) save();
+  });
+  document.addEventListener("change", () => {
+    if (state.player) save();
+  });
+  document.addEventListener("input", () => {
+    if (state.player) save();
+  });
+  window.addEventListener("pagehide", () => {
+    if (state.player) save();
+  });
+  window.addEventListener("beforeunload", () => {
+    if (state.player) save();
+  });
   initStartDialog();
   render();
 }

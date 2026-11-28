@@ -671,20 +671,15 @@ const STORY_EVENTS = [
   { id: "tactical-fit", title: "Hocanın baskı sistemi", description: "Hoca önde Gegenpressing istiyor ama yoğun tempo kondisyonunu zorluyor. Sisteme uyum sağlamak ya da rolünü konuşmak gerek.", requirements: ["academy"], choices: [{ title: "Kondisyonunu artırıp sisteme uy", description: "Yorgunluk karşılığında taktik uyum", changes: { coachTrust: 4, fatigue: 7 }, traits: { tacticalFit: 2, coachTactic: "Gegenpressing" } }, { title: "Daha dengeli rol iste", description: "Moral ve uyum kazan, hocanın güveni hafif düşebilir", changes: { morale: 2, coachTrust: -2 }, traits: { tacticalFit: -1, coachTactic: "Dengeli" } }] },
   { id: "set-piece-style", title: "Duran topun imzası", description: "Frikik antrenmanında kendine özgü bir vuruş geliştirme fırsatın var.", choices: [{ title: "Knuckleball çalış", description: "Riskli ama güçlü vuruş", changes: { skill: 1, fatigue: 2 }, traits: { setPieceSkill: 2, freeKickStyle: "Knuckleball" } }, { title: "Falsolu plase çalış", description: "Teknik ve kontrollü vuruş", changes: { skill: 2 }, traits: { setPieceSkill: 1, freeKickStyle: "Falsolu plase" } }] },
   { id: "first-contract", title: "İlk profesyonel sözleşme", description: "İlk sözleşme masasında temsilcin yanında değil. Teklifteki düşük ücret ve maddeleri dikkatle değerlendir.", requirements: ["pro"], choices: [{ title: "Hemen imzala", description: "Kısa vadede güvence, pazarlık gücü azalır", changes: { morale: 2, money: 150 }, traits: { contractAwareness: -1 } }, { title: "Maddeleri sorup pazarlık et", description: "Beklenti yükselt, yönetimle gerilim riski", changes: { coachTrust: -1, presidentOpinion: -2 }, traits: { contractAwareness: 1 }, set: { releaseClause: 5000000 } }] },
-  { id: "captain-mediator", title: "Soyunma odasında arabulucu", description: "İki takım arkadaşın tartışıyor. Genç kaptan yardımcısı olarak ortamı yatıştırman bekleniyor.", requirements: ["captain"], choices: [{ title: "İkisini de dinleyip barıştır", description: "Uyum ve liderlik kazan", changes: { chem: 5, mental: 2 }, traits: { leadership: 1 } }, { title: "Herkesi görevine çağır", description: "Disiplinli duruş, biraz soğukluk", changes: { coachTrust: 3, chem: -1 }, traits: { leadership: 1 } }] },
   { id: "poor-facilities", title: "Tesisler yetersiz", description: "Ağırlık salonu ve toparlanma imkânı kısıtlı. Kendi imkânlarınla çalışmak mı, kulüpten iyileştirme istemek mi?", requirements: ["pro"], choices: [{ title: "Mahalle salonunda çalış", description: "Küçük masrafla gelişime devam et", changes: { money: -80, skill: 1, fatigue: 2 }, traits: { facilityLevel: 1 } }, { title: "Yönetimden tesis talep et", description: "Yönetim kabul ederse imkânlar artar", changes: { presidentOpinion: -1 }, traits: { facilityLevel: 1 } }] },
   { id: "nepotism", title: "Forma için adalet sınavı", description: "Yönetimden bir yakının kadroda önüne geçirildi. Cevabını sahada mı vereceksin, hocayla mı konuşacaksın?", requirements: ["academy"], choices: [{ title: "Antrenmanda iki kat çalış", description: "Yorgunluk artar, hoca güveni yükselir", changes: { skill: 2, fatigue: 5, coachTrust: 3 }, traits: { resilience: 1 } }, { title: "Hocayla sakin biçimde konuş", description: "Moral ve mental dayanıklılık", changes: { mental: 2, coachTrust: 1 }, traits: { resilience: 1 } }] },
-  { id: "nightlife-photo", title: "Gece hayatı fotoğrafı manşette", description: "Gece çekilen bir fotoğraf sabah spor sayfalarına düştü. Hoca antrenmanda açıklama bekliyor.", requirements: ["pro"], choices: [{ title: "Sorumluluğu al ve özür dile", description: "Disiplin ve güveni toparla", changes: { coachTrust: 3, stress: -2, morale: -1 } }, { title: "Özel hayatını savun", description: "Kendini ifade et, tartışma büyüyebilir", changes: { fame: 2, coachTrust: -3, stress: 3 } }] },
   { id: "national-choice", title: "Milli takım tercihi", description: "Köklerinle bağın olan başka bir ülkenin altyapısından da davet ihtimali doğdu. Milli forma konusunda karar vermelisin.", requirements: ["young"], choices: [{ title: "Doğduğun ülkeyi seç", description: "Mevcut milli takım uygunluğunu koru", changes: { morale: 2, family: 2 }, traits: { nationalChoice: "Doğduğu ülke" } }, { title: "Aile köklerinin ülkesini seç", description: "Alternatif milli takım uygunluğunu seç", changes: { stress: 2, family: -1 }, traits: { nationalChoice: "Aile kökleri" } }] },
   { id: "boot-sponsor", title: "İlk kişisel krampon anlaşması", description: "Yerel spor mağazası sana özel krampon teklif ediyor. Küçük sponsorlukla mı başlayacaksın, özel üretim mi isteyeceksin?", requirements: ["pro"], choices: [{ title: "Yerel anlaşmayı kabul et", description: "Bir miktar gelir ve görünürlük", changes: { money: 250, fame: 2 }, traits: { bootSponsor: "Yerel mağaza" } }, { title: "Kendi tasarımını talep et", description: "Şöhret artar, anlaşma garanti değil", changes: { fame: 3, stress: 1 }, traits: { bootSponsor: "Özel tasarım" } }] },
-  { id: "cancel-culture", title: "Eski paylaşım yeniden gündemde", description: "Yıllar önce yazdığın fevri bir paylaşım dolaşıma girdi. Taraftarlar açıklama bekliyor.", requirements: ["pro"], choices: [{ title: "Açıkça özür dile", description: "İtibarı ve taraftar sevgisini onar", changes: { fanLove: 3, mental: 2, fame: -1 } }, { title: "Bağlamı açıklayıp devam et", description: "Sakin duruş, gündem uzayabilir", changes: { stress: 2, mediaFollowers: 30, coachTrust: 1 } }] },
-  { id: "distant-relatives", title: "İlk büyük maaş ve uzak akrabalar", description: "Maaşın yükselince uzun zamandır görüşmediğin akrabalar borç istemeye başladı. Aile bağlarını incitmeden sınır koy.", requirements: ["pro"], choices: [{ title: "Ailene destek ol, sınırını belirt", description: "Aile bağı güçlenir, para azalır", changes: { money: -300, family: 4, stress: -1 } }, { title: "Bütçeni koru ve nazikçe reddet", description: "Finansal güvence, ilişkilerde gerginlik", changes: { money: 150, family: -3, stress: 2 } }] },
   { id: "injury-fear", title: "Sakatlık sonrası psikolojik blokaj", description: "Ağır bir sakatlıktan sonra ikili mücadeleye girerken yeniden sakatlanma korkusu yaşıyorsun.", requirements: ["injury-history"], choices: [{ title: "Psikolog ve kontrollü rehabilitasyon", description: "Mental toparlanma, gelişim zaman alır", changes: { mental: 5, stress: -3 }, traits: { injuryConfidence: 2 } }, { title: "Korkunu bastırıp hemen yüklen", description: "Yüksek efor ve sakatlık riski", changes: { morale: 2, fatigue: 6 }, traits: { injuryConfidence: -1 }, set: { injuryRisk: true } }] },
   { id: "cold-match", title: "Buz gibi deplasman", description: "Kar ve buz altındaki deplasmanda kasların sertleşti. Maç sonrası sıcak duş ve toparlanma imkânı da kısıtlı.", requirements: ["pro"], choices: [{ title: "Isınmayı uzat ve katmanlı hazırlan", description: "Yorgunluk pahasına sakatlık riskini azalt", changes: { fatigue: 3, energy: 2 }, traits: { coldReadiness: 1 } }, { title: "Ritüelini bozma, maça çık", description: "Mental direnç kazan, fiziksel yük artar", changes: { mental: 2, fatigue: 5 } }] },
   { id: "diet-discipline", title: "Diyetisyenle yeni düzen", description: "Mahalle lezzetlerinden profesyonel beslenme programına geçiyorsun. Disiplin tartıda da takip edilecek.", requirements: ["pro"], choices: [{ title: "Programı uygula", description: "Kondisyon ve mental güç", changes: { speed: 1, energy: 3, morale: -1 }, traits: { nutrition: 2 } }, { title: "Haftada bir kaçamak iste", description: "Moral korunur, disiplin düşebilir", changes: { morale: 2, coachTrust: -1 }, traits: { nutrition: -1 } }] },
   { id: "bonus-debt", title: "Primler borçlara gitti", description: "Maç primlerini esnaf borçlarına ve ani harcamalara verdin; ay sonuna harçlıksız girdin.", choices: [{ title: "Bütçe yapıp borçlarını kapat", description: "Stres azalır, birikimden harca", changes: { money: -200, stress: -3 }, traits: { financialLiteracy: 1 } }, { title: "Bir sonraki prime kadar idare et", description: "Kısa vadede para sende kalır", changes: { money: 100, stress: 3 }, traits: { financialLiteracy: -1 } }] },
   { id: "retirement-plan", title: "Futbol sonrası için ilk adım", description: "Kariyerinin son döneminde futbol okulunu, antrenörlük kursunu veya yorumculuğu düşünüyorsun.", requirements: ["senior"], choices: [{ title: "Teknik direktörlük kursuna başla", description: "Futbol sonrası kariyerine hazırlan", changes: { money: -150, mental: 2 }, traits: { retirementPlan: "Teknik direktörlük" } }, { title: "Mahalle futbol okulunu kur", description: "Köklerine yatırım, masrafı var", changes: { money: -250, family: 3, fame: 2 }, traits: { retirementPlan: "Futbol okulu" } }] },
-  { id: "referee-name", title: "Hakem seni tanıyor", description: "Aynı hakem birkaç haftadır maçlarınızı yönetiyor. Önceki itirazların siciline yansımış olabilir.", requirements: ["pro"], choices: [{ title: "Maç başında saygılı selam ver", description: "Hakem ilişkisini iyileştir", changes: { mental: 1 }, traits: { refereeRespect: 2 } }, { title: "Kurnazca teması büyüt", description: "Dalış becerisi veya kart riski", changes: { fanLove: -1, stress: 2 }, traits: { divingSkill: 1, refereeRespect: -2 } }] },
   { id: "captain-armband", title: "Pazubendin ağır geliyor", description: "Kıdemli oyuncular ayrıldı; genç yaşında kaptan oldun. Takım gerideyken tribünü sakinleştirmen bekleniyor.", requirements: ["captain"], choices: [{ title: "Taraftara sakin ol işareti yap", description: "Liderlik ve mental dayanıklılık", changes: { mental: 3, fanLove: 2 }, traits: { leadership: 1 } }, { title: "Takımı öne çağırıp baskı kur", description: "Oyuncuları ateşle, stres artar", changes: { chem: 3, stress: 2 }, traits: { leadership: 1 } }] },
   { id: "stoper-mind-game", title: "Stoperin psikolojik savaşı", description: "Sert rakip stoper arkadan itiyor ve laf atıyor. Sinirlenip oyundan düşebilir ya da sahada cevap verebilirsin.", requirements: ["pro"], choices: [{ title: "Çalımla sahada cevap ver", description: "Yetenek ve moral kazan", changes: { skill: 1, morale: 2 }, traits: { resilience: 1 } }, { title: "Tartışmaya gir", description: "Hoca güveni ve kart sicili riski", changes: { coachTrust: -2, stress: 3, yellowCards: 1 } }] },
   { id: "super-sub", title: "Süper yedek rolü", description: "Hoca seni yine son 15 dakika için hazırlıyor. İsyan etmek ya da sınırlı sürede formayı kazanmak arasında seçim yap.", requirements: ["pro"], choices: [{ title: "Rolünü kabul edip hazır ol", description: "Hoca güveni ve ilk 11 şansı", changes: { coachTrust: 3, mental: 1 }, traits: { starterStatus: "Super yedek" } }, { title: "İlk 11 talebini açıkça ilet", description: "Özgüven, fakat güven kaybı olabilir", changes: { morale: 2, coachTrust: -3 }, traits: { starterStatus: "İlk 11 talebi" } }] },
@@ -755,9 +750,23 @@ const FEATURED_PRODUCTS = [
   { id: "food-protein", kind: "consumable", brand: "Sporcu Beslenmesi", name: "Tiramisu aromalı protein içeceği", tier: 1, cost: 450, bonus: 0, consumeEffects: { energy: 8, fatigue: -1, skill: 1 }, description: "Antrenman sonrası toparlanma için tek kullanımlık destek.", effectText: "Enerji +8 · Yorgunluk −1 · Yetenek +1" },
   { id: "food-creatine", kind: "consumable", brand: "Sporcu Beslenmesi", name: "Kreatin ve BCAA destek paketi", tier: 2, cost: 850, bonus: 0, consumeEffects: { energy: 10, fatigue: -2, speed: 1 }, description: "Oyun içi, tek kullanımlık sporcu takviyesi; kalıcı stat artışı sınırlıdır.", effectText: "Enerji +10 · Yorgunluk −2 · Hız +1" }
 ];
-function clamp(value, min = 0, max = 100) { return Math.max(min, Math.min(max, value)); }
-function randomInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
-function moneyText(value) { return "₺" + new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(value))); }
+function clamp(value, min = 0, max = 100) {
+  if (!Number.isFinite(value)) return min;
+  if (!Number.isFinite(min)) min = 0;
+  if (!Number.isFinite(max)) max = 100;
+  if (min > max) [min, max] = [max, min];
+  return Math.max(min, Math.min(max, value));
+}
+function randomInt(min, max) {
+  const safeMin = Number.isFinite(min) ? Math.ceil(min) : 0;
+  const safeMax = Number.isFinite(max) ? Math.floor(max) : safeMin;
+  if (safeMax < safeMin) return safeMin;
+  return Math.floor(Math.random() * (safeMax - safeMin + 1)) + safeMin;
+}
+function moneyText(value) {
+  const safeValue = Number.isFinite(value) ? value : 0;
+  return "₺" + new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(safeValue)));
+}
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
 }
@@ -840,7 +849,8 @@ function freshState() {
     chronicInjury: null, returnFear: false, familyVisitCooldown: 0, communitySupport: 0, recentHighlightIds: [],
     storyEvent: null, storyHistory: [],
     storyTraits: { weakFoot: 0, refereeRespect: 0, divingSkill: 0, tacticalFit: 0, coachTactic: "Dengeli", setPieceSkill: 0, freeKickStyle: "", facilityLevel: 1, leadership: 0, contractAwareness: 0, injuryConfidence: 0, injuryRisk: false, nutrition: 0, financialLiteracy: 0, friendBond: 60, retirementPlan: "", nationalChoice: "", bootSponsor: "", starterStatus: "Normal", foreignStatus: "Yerli statüsü", shirtNumber: 0, styleFollowing: 0, ownGoalRecovery: 0, communityTies: 0, coldReadiness: 0, returnToRoots: false },
-    careerRetired: false, retirementRole: null, retirementReview: null, coachCareer: null
+    careerRetired: false, careerArchived: false, retirementRole: null, retirementReview: null, coachCareer: null,
+    seasonHistory: []
   };
 }
 let state = freshState();
@@ -849,17 +859,41 @@ let shopFilter = "all";
 let shopTierFilter = "all";
 let shopSearch = "";
 let activeSlot = 0;
+let advanceWeekInProgress = false;
 
 function readSaveSlots() {
-  const rawSlots = localStorage.getItem(SAVE_SLOTS_KEY);
+  let rawSlots = null;
+  try { rawSlots = localStorage.getItem(SAVE_SLOTS_KEY); } catch (error) { return Array(SAVE_SLOT_COUNT).fill(null); }
   if (rawSlots) {
-    const parsedSlots = JSON.parse(rawSlots);
-    if (!Array.isArray(parsedSlots)) throw new Error("Kayıt yuvaları beklenen biçimde değil.");
-    return Array.from({ length: SAVE_SLOT_COUNT }, (_, index) => parsedSlots[index] || null);
+    try {
+      const parsedSlots = JSON.parse(rawSlots);
+      if (!Array.isArray(parsedSlots)) throw new Error("Kayıt yuvaları beklenen biçimde değil.");
+      return Array.from({ length: SAVE_SLOT_COUNT }, (_, index) => parsedSlots[index] || null);
+    } catch (error) {
+      console.warn("Bozuk kayıt yuvası verisi; güvenli varsayılanlar kullanılacak:", error);
+      const fallbackSlots = Array(SAVE_SLOT_COUNT).fill(null);
+      try {
+        const legacySave = localStorage.getItem(SAVE_KEY);
+        if (legacySave) {
+          const parsedLegacy = JSON.parse(legacySave);
+          if (parsedLegacy && parsedLegacy.player) fallbackSlots[0] = parsedLegacy;
+        }
+      } catch (legacyError) {
+        console.warn("Eski tek-kayıt yedeği de okunamadı:", legacyError);
+      }
+      return fallbackSlots;
+    }
   }
   const slots = Array(SAVE_SLOT_COUNT).fill(null);
-  const legacySave = localStorage.getItem(SAVE_KEY);
-  if (legacySave) slots[0] = JSON.parse(legacySave);
+  try {
+    const legacySave = localStorage.getItem(SAVE_KEY);
+    if (legacySave) {
+      const parsedLegacy = JSON.parse(legacySave);
+      if (parsedLegacy && parsedLegacy.player) slots[0] = parsedLegacy;
+    }
+  } catch (error) {
+    console.warn("Eski kariyer kaydı okunamadı:", error);
+  }
   return slots;
 }
 function restoreState(parsed) {
@@ -880,8 +914,23 @@ function restoreState(parsed) {
     stageMatches: Number.isInteger(parsed.stageMatches) ? parsed.stageMatches : parsed.matches || 0,
     stageRatingTotal: Number.isFinite(parsed.stageRatingTotal) ? parsed.stageRatingTotal : parsed.ratingTotal || 0,
     weekPlans: Array.isArray(parsed.weekPlans) ? parsed.weekPlans.slice(0, 4) : [],
-    recentHighlightIds: Array.isArray(parsed.recentHighlightIds) ? parsed.recentHighlightIds.slice(-MAX_RECENT_HIGHLIGHTS) : []
+    recentHighlightIds: Array.isArray(parsed.recentHighlightIds) ? parsed.recentHighlightIds.slice(-MAX_RECENT_HIGHLIGHTS) : [],
+    seasonHistory: Array.isArray(parsed.seasonHistory) ? parsed.seasonHistory.slice(-40) : []
   };
+  state.week = Math.max(1, Number.isFinite(state.week) ? Math.floor(state.week) : 1);
+  state.season = Math.max(1, Number.isFinite(state.season) ? Math.floor(state.season) : 1);
+  state.player.age = Math.max(15, Math.min(40, Number.isFinite(state.player.age) ? Math.floor(state.player.age) : 15));
+  state.money = Math.max(0, Number.isFinite(state.money) ? state.money : defaults.money);
+  Object.keys(state.stats).forEach(key => {
+    state.stats[key] = clamp(Number.isFinite(state.stats[key]) ? Number(state.stats[key]) : defaults.stats[key] || 0);
+  });
+  [
+    "fixtures", "standings", "pendingEvents", "recentNews", "recentComments",
+    "inventory", "unlockedPerks", "planHistory", "seasonHistory", "storyHistory"
+  ].forEach(key => {
+    if (!Array.isArray(state[key])) state[key] = [];
+  });
+  state.match = parsed.match && typeof parsed.match === "object" ? parsed.match : null;
   if (state.match && state.match.phase === "live" && !Array.isArray(state.match.moments)) {
     state.match.moments = state.match.highlight ? [state.match.highlight.minute] : [];
     state.match.momentIndex = 0;
@@ -889,6 +938,10 @@ function restoreState(parsed) {
     state.match.startingEnergy = state.stats.energy;
   }
   if (state.match && state.match.phase === "live") {
+    state.match.scoreFor = Math.max(0, Number.isFinite(state.match.scoreFor) ? Math.floor(state.match.scoreFor) : 0);
+    state.match.scoreAgainst = Math.max(0, Number.isFinite(state.match.scoreAgainst) ? Math.floor(state.match.scoreAgainst) : 0);
+    state.match.goals = Math.max(0, Number.isFinite(state.match.goals) ? Math.floor(state.match.goals) : 0);
+    state.match.assists = Math.max(0, Number.isFinite(state.match.assists) ? Math.floor(state.match.assists) : 0);
     state.match.usedHighlightIds = Array.isArray(state.match.usedHighlightIds) ? state.match.usedHighlightIds : [];
     if (state.match.highlight && state.match.highlight.id && !state.match.usedHighlightIds.includes(state.match.highlight.id)) {
       state.match.usedHighlightIds.push(state.match.highlight.id);
@@ -903,7 +956,6 @@ function save() {
     slots[activeSlot] = state;
     localStorage.setItem(SAVE_SLOTS_KEY, JSON.stringify(slots));
     localStorage.setItem(ACTIVE_SLOT_KEY, String(activeSlot));
-    localStorage.setItem(SAVE_KEY, JSON.stringify(state));
     return true;
   } catch (error) {
     console.error("Kariyer kaydedilemedi:", error);
@@ -1180,9 +1232,12 @@ function statBar(name, key, icon, tone, caption) {
   return `<div class="stat-card"><div class="stat-top"><span>${name}</span><b class="stat-icon">${icon}</b></div><div class="stat-value">${value}<small style="font-size:10px;color:#7f897b"> / 100</small></div><div class="stat-track ${tone}"><i style="width:${value}%"></i></div><div class="stat-caption">${caption}</div></div>`;
 }
 function updateHeader() {
-  document.getElementById("header-money").textContent = new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(state.money)));
-  document.getElementById("header-week").textContent = `${state.week}. HAFTA`;
-  document.getElementById("page-title").textContent = PAGES[state.page] || PAGES.dashboard;
+  const money = document.getElementById("header-money");
+  const week = document.getElementById("header-week");
+  const title = document.getElementById("page-title");
+  if (money) money.textContent = new Intl.NumberFormat("tr-TR").format(Math.max(0, Math.round(state.money)));
+  if (week) week.textContent = `${state.week}. HAFTA`;
+  if (title) title.textContent = PAGES[state.page] || PAGES.dashboard;
   document.querySelectorAll(".nav-item").forEach(button => button.classList.toggle("active", button.dataset.page === state.page));
 }
 function heading(page) {
@@ -1299,8 +1354,8 @@ function renderCareerEvents() {
   else if (state.agent) cards.push(`<div class="panel event-panel"><div class="panel-heading"><h2>Menajerin · ${escapeHtml(state.agent.name)}</h2><span>İTİBAR ${state.agent.reputation} · HIRS ${state.agent.ambition}</span></div><p class="subtle">${state.sponsorIncome ? `Sponsor anlaşması haftalık ${moneyText(state.sponsorIncome)} getiriyor.` : "Formun yükseldikçe sponsor görüşmeleri açılabilir."} Sözleşme görüşmelerindeki pazarlık desteği Lig & Scout ekranında.</p></div>`);
   if (state.nationalInvite) cards.push(`<div class="panel event-panel"><div class="panel-heading"><h2>Milli takım daveti</h2><span>${escapeHtml(state.nationalInvite.team)}</span></div><p class="subtle">${escapeHtml(state.nationalInvite.country)} formasıyla üç maçlık turnuva fırsatı seni bekliyor.</p><div class="action-row"><button class="button button-primary" data-national="accept">Turnuvaya katıl</button><button class="button button-secondary" data-national="decline">Davetini reddet</button></div></div>`);
   if (state.loanOffer) cards.push(`<div class="panel event-panel"><div class="panel-heading"><h2>Kiralık teklif</h2><span>DAHA FAZLA SÜRE</span></div><p class="subtle">Kulübün, 12 haftalık gelişim için seni 2. Lig düzeyindeki bir takıma göndermeyi öneriyor.</p><div class="action-row"><button class="button button-primary" data-loan="accept">Kiralık git</button><button class="button button-secondary" data-loan="decline">Kulübümde kal</button></div></div>`);
-  if (!state.careerRetired && state.player.age >= 38) {
-    cards.push(`<div class="panel event-panel retirement-panel"><div class="panel-heading"><h2>${state.player.age >= 41 ? "Futbolculuk kariyerinin sonu" : "Futbol sonrası kararın"}</h2><span>${state.player.age} YAŞ</span></div><p class="subtle">${state.player.age >= 41 ? "En fazla üç sezonluk uzatma hakkın doldu. Kariyerini arşivleyip futbol sonrası rolünü seç." : "İstersen en fazla üç sezon daha futbol oynayabilir veya şimdi emekli olup kariyer arşivini saklayabilirsin."}</p><div class="action-row"><button class="button button-primary" data-retire="coach">Teknik direktör ol</button><button class="button button-secondary" data-retire="commentator">Yorumcu ol</button>${state.player.age < 41 ? `<button class="button button-quiet" data-retire="continue">Futbolcu olarak devam et</button>` : ""}</div></div>`);
+  if (!state.careerRetired && state.player.age >= 35) {
+    cards.push(`<div class="panel event-panel retirement-panel"><div class="panel-heading"><h2>${state.player.age >= 40 ? "Futbolculuk kariyerinin sonu" : "Futbol sonrası kararın"}</h2><span>${state.player.age} YAŞ</span></div><p class="subtle">${state.player.age >= 40 ? "40 yaş sınırı geldi. Kariyerini kaydet veya sil; futbolcu devamı kapatıldı." : "İstersen 35–40 yaş penceresi içinde emekli olabilir veya bir sezon daha futbol oynayabilirsin."}</p><div class="action-row"><button class="button button-primary" data-retire="coach">Teknik direktör ol</button><button class="button button-secondary" data-retire="commentator">Yorumcu ol</button>${state.player.age < 40 ? `<button class="button button-quiet" data-retire="continue">Futbolcu olarak devam et</button>` : ""}</div></div>`);
   }
   return cards.join("");
 }
@@ -1423,8 +1478,7 @@ function renderWeek() {
   return `<section class="page">${heading("week")}${renderStoryEvent()}
     ${state.injury ? `<div class="injury-alert"><strong>Revir · ${escapeHtml(state.injury.name)}:</strong> ${state.injury.weeks} hafta kaldı. Kulüp doktoruyla dinlenerek iyileşebilir veya özel fizyoterapistle süreci hızlandırabilirsin.<div class="action-row"><button class="button button-secondary" id="private-physio" ${state.money < 600 ? "disabled" : ""}>Özel fizyoterapist · ₺600</button><button class="button button-quiet" id="early-return">Erken dön · küçük kronikleşme riski</button><span>Mevcut bakiye: ${moneyText(state.money)}</span></div></div>` : ""}
     <div class="panel weekly-balance"><div class="panel-heading"><h2>Bu haftaki odağın: yük, toparlanma veya sosyal hayat</h2><span>FİZİKSEL DURUM</span></div><div class="planning-stats"><span>Stamina <strong>%${Math.round(state.stats.energy)}</strong></span><span>Fiziksel direnç <strong>%${Math.round(state.stats.resilience)}</strong></span><span>Üst üste antrenman <strong>${trainingStreak} hafta</strong></span><span>Antrenmanı seçersen sakatlık ihtimali <strong>${trainingRisk}</strong></span></div><p class="subtle">Yoğun antrenman yeteneği artırır ama stamina/direnci düşürür; seri uzadıkça sakatlık riski katlanır. Dinlenme yükü sıfırlar. Sosyal hayat antrenman yükü kaynaklı riski taşımaz, fakat art arda gece hayatı maç formunu düşürür.</p></div>
-    <div class="two-column">    <div><div class="activity-grid">${plans.map(plan => { const activity = localizedPlan(plan); const injuryTag = plan.injury ? `<span class="effect-tag bad">Sakatlık ihtimali ≈ %${(getTrainingInjuryChance(plan.id) * 100).toFixed(1)}</span>` : "";     const socialTag = ["social", "cafe", "friends"].includes(plan.id) ? `<span class="effect-tag ${state.socialStreak ? "bad" : ""}">${state.socialStreak ? `Maç formu −${Math.min(8, state.socialStreak * 2)} · seri ${state.socialStreak + 1}` : "Sosyal odak · fiziksel yük düşük"} · antrenman yük riski yok</span>` : ""; return `<button class="activity-card ${state.selectedPlan === plan.id ? "selected" : ""}" data-plan="${plan.id}" ${state.matchPlayed || state.planSkipped ? "disabled" : ""}><span class="activity-icon">${activity.icon}</span><h3>${escapeHtml(activity.name)}</h3><p>${escapeHtml(activity.desc)}</p><div class="effect-tags">${activity.effects.map(effect => `<span class="effect-tag ${/risk|sakatlık|−| düşer|yorgunluk \+/i.test(effect) ? "bad" : (/[+₺]/.test(effect) ? "good" : "")}">${escapeHtml(effect)}</span>`).join("")}${injuryTag}${socialTag}</div></button>`; }).join("")}</div>
-      <div class="action-row week-action-row">${state.matchPlayed ? `<span class="subtle">Bu haftanın maçı tamamlandı. Yeni haftaya maç merkezinden geçebilirsin.</span>` : `<button class="button button-primary" id="continue-week">${state.selectedPlan && !state.planSkipped ? "Planı uygula ve maça geç" : "Dinlenerek maça geç"} <span>→</span></button>`}<button class="button button-quiet" data-page="match">Maç merkezini aç</button></div></div>
+    <div class="two-column week-layout">    <div><div class="action-row week-action-row">${state.matchPlayed ? `<span class="subtle">Bu haftanın maçı tamamlandı. Yeni haftaya maç merkezinden geçebilirsin.</span>` : `<button class="button button-primary" id="continue-week">${state.selectedPlan && !state.planSkipped ? "Planı uygula ve maça geç" : "Dinlenerek maça geç"} <span>→</span></button>`}<button class="button button-quiet" data-page="match">Maç merkezini aç</button></div><div class="activity-grid">${plans.map(plan => { const activity = localizedPlan(plan); const injuryTag = plan.injury ? `<span class="effect-tag bad">Sakatlık ihtimali ≈ %${(getTrainingInjuryChance(plan.id) * 100).toFixed(1)}</span>` : "";     const socialTag = ["social", "cafe", "friends"].includes(plan.id) ? `<span class="effect-tag ${state.socialStreak ? "bad" : ""}">${state.socialStreak ? `Maç formu −${Math.min(8, state.socialStreak * 2)} · seri ${state.socialStreak + 1}` : "Sosyal odak · fiziksel yük düşük"} · antrenman yük riski yok</span>` : ""; return `<button class="activity-card ${state.selectedPlan === plan.id ? "selected" : ""}" data-plan="${plan.id}" ${state.matchPlayed || state.planSkipped ? "disabled" : ""}><span class="activity-icon">${activity.icon}</span><h3>${escapeHtml(activity.name)}</h3><p>${escapeHtml(activity.desc)}</p><div class="effect-tags">${activity.effects.map(effect => `<span class="effect-tag ${/risk|sakatlık|−| düşer|yorgunluk \+/i.test(effect) ? "bad" : (/[+₺]/.test(effect) ? "good" : "")}">${escapeHtml(effect)}</span>`).join("")}${injuryTag}${socialTag}</div></button>`; }).join("")}</div></div>
       <aside class="week-aside"><div class="panel"><div class="panel-heading"><h2>Haftanın akışı</h2><span>PROGRAM</span></div><div class="calendar-week">${String(state.leagueKind ? currentRound() : state.week).padStart(2, "0")} <small>/ ${state.leagueKind ? totalLeagueRounds() : 38}</small></div>
         <div class="schedule-list"><strong>Hafta içi</strong><span>Planın ve antrenman</span></div><div class="schedule-list"><strong>Hafta sonu</strong><span>${escapeHtml(teamLabel(currentClub()))} - ${escapeHtml(teamLabel(nextOpponent()))}</span></div><div class="schedule-list"><strong>Toparlanma</strong><span>Maç sonrası otomatik</span></div>
       </div><div class="panel"><div class="panel-heading"><h2>Sıradaki olaylar</h2><span>HİKÂYE ZİNCİRİ</span></div>${events.length ? events.map(event => `<div class="event-card"><span class="feed-icon">✦</span><div><strong>${escapeHtml(event.title)}</strong><p>${escapeHtml(eventText(event))}</p></div></div>`).join("") : `<p class="subtle">Kahve, esnaf ve sosyal hayat seçimlerin ileride yeni olaylar doğurabilir. Aile/mahalle etkinlikleri arasında 3–5 hafta ara verilir.</p>`}</div></aside></div>
@@ -1560,9 +1614,10 @@ function renderRetired() {
   const record = state.retirementReview || {};
   const role = state.retirementRole === "coach" ? "Teknik direktörlük" : "Futbol yorumculuğu";
   const coaching = state.retirementRole === "coach" && state.coachCareer ? `<div class="panel"><div class="panel-heading"><h2>Teknik direktörlük kariyeri</h2><span>${state.coachCareer.seasons} / 3 SEZON</span></div><p class="subtle">${escapeHtml(state.coachCareer.club)} · ${state.coachCareer.wins} toplam galibiyet · ${state.coachCareer.trophies} kupa. ${state.coachCareer.lastSeason ? `Son sezon: ${state.coachCareer.lastSeason.wins} galibiyet${state.coachCareer.lastSeason.champion ? " · ŞAMPİYON" : ""}.` : "İlk teknik direktörlük sezonun seni bekliyor."}</p>${state.coachCareer.seasons < 3 ? `<button class="button button-primary" id="coach-season">Teknik direktörlük sezonuna başla</button>` : `<span class="subtle">Üç sezonluk teknik direktörlük kariyerin tamamlandı.</span>`}</div>` : "";
-  return `<section class="page">${heading("retired")}<div class="hero"><div class="hero-content"><div class="eyebrow">SAHADAN SONRA · ${escapeHtml(role.toLocaleUpperCase("tr"))}</div><h1>Bir dönemin <span>hikâyesi.</span></h1><p>${escapeHtml(state.player.name)}, ${record.age || state.player.age} yaşında futbolculuk kariyerini tamamladı. ${record.returnToRoots ? "Son durağında çocukluğunun mahalle kulübüne dönerek futbolu başladığın yerde noktaladın." : "Emeklilik kararından sonra kariyer özeti saklandı; sezonluk kaydın da korunuyor."}</p><div class="hero-bottom"><span class="hero-team">${escapeHtml(teamLabel(record.club || currentClub()))} · ${escapeHtml(record.league || currentLeague())}</span><button class="button button-secondary" id="save-game">Kariyer arşivini kaydet</button></div></div></div>
+  const seasonHistory = Array.isArray(state.seasonHistory) ? state.seasonHistory.slice(0, 20).map(recordItem => `<div class="log-item"><span>${recordItem.season}. sezon · ${escapeHtml(recordItem.club || "")}</span><strong>${recordItem.age} yaş · ${recordItem.goals} gol · ort. ${Number(recordItem.average || 0).toFixed(1)}</strong></div>`).join("") : "";
+  return `<section class="page">${heading("retired")}<div class="hero"><div class="hero-content"><div class="eyebrow">SAHADAN SONRA · ${escapeHtml(role.toLocaleUpperCase("tr"))}</div><h1>Bir dönemin <span>hikâyesi.</span></h1><p>${escapeHtml(state.player.name)}, ${record.age || state.player.age} yaşında futbolculuk kariyerini tamamladı. ${record.returnToRoots ? "Son durağında çocukluğunun mahalle kulübüne dönerek futbolu başladığın yerde noktaladın." : "Emeklilik kararından sonra kariyer özeti saklandı; sezonluk kaydın da korunuyor."}</p><div class="hero-bottom"><span class="hero-team">${escapeHtml(teamLabel(record.club || currentClub()))} · ${escapeHtml(record.league || currentLeague())}</span><button class="button button-secondary" id="archive-career">${state.careerArchived ? "Kariyer zaten kaydedildi" : "Kariyeri Kaydet"}</button><button class="button button-danger" id="delete-career">Kariyeri Sil</button></div></div></div>
     <div class="career-row"><div class="career-chip"><small>Maç / gol / asist</small><strong>${record.matches || 0} maç · ${record.goals || 0} gol · ${record.assists || 0} asist</strong></div><div class="career-chip"><small>Ortalama reyting</small><strong>${Number(record.average || 0).toFixed(1)}</strong></div><div class="career-chip"><small>Milli maç / piyasa değeri</small><strong>${record.nationalCaps || 0} · ${moneyText(record.marketValue || 0)}</strong></div></div>
-    <div class="panel"><div class="panel-heading"><h2>Futbol sonrası</h2><span>${escapeHtml(role.toLocaleUpperCase("tr"))}</span></div><p class="subtle">${state.retirementRole === "coach" ? "Teknik direktör olarak futbol bilgisini ve liderlik deneyimini yeni nesle aktarmayı seçtin." : "Futbol yorumcusu olarak sahadaki tecrübelerini taraftarlarla paylaşmayı seçtin."} Bu arşiv kariyer silinene kadar incelenebilir.</p></div>${coaching}</section>`;
+    <div class="panel"><div class="panel-heading"><h2>Futbol sonrası</h2><span>${escapeHtml(role.toLocaleUpperCase("tr"))}</span></div><p class="subtle">${state.retirementRole === "coach" ? "Teknik direktör olarak futbol bilgisini ve liderlik deneyimini yeni nesle aktarmayı seçtin." : "Futbol yorumcusu olarak sahadaki tecrübelerini taraftarlarla paylaşmayı seçtin."} Bu arşiv kariyer silinene kadar incelenebilir.</p></div>${coaching}${seasonHistory ? `<div class="panel" style="margin-top:12px"><div class="panel-heading"><h2>Sezon geçmişi</h2><span>SON ${Math.min(20, state.seasonHistory.length)} SEZON</span></div><div class="match-log">${seasonHistory}</div></div>` : ""}</section>`;
 }
 function render() {
   updateHeader();
@@ -1582,7 +1637,7 @@ function render() {
 function activatePage(page) {
   if (!PAGES[page]) return;
   if (state.careerRetired && page !== "retired") return;
-  if (state.player && state.player.age >= 41 && ["week", "match"].includes(page)) {
+  if (state.player && state.player.age >= 40 && ["week", "match"].includes(page)) {
     state.page = "dashboard";
     toast("Futbolculuk kariyerin sona erdi; emeklilik rolünü seç.");
     render();
@@ -1795,7 +1850,7 @@ function storyRequirementMet(requirement) {
   if (requirement === "academy") return ["regional", "u19", "international"].includes(state.careerStage);
   if (requirement === "captain") return state.captain;
   if (requirement === "young") return state.player.age <= 19;
-  if (requirement === "senior") return state.player.age >= 38;
+  if (requirement === "senior") return state.player.age >= 35;
   if (requirement === "injury-history") return Boolean(state.chronicInjury || state.returnFear);
   return false;
 }
@@ -1849,6 +1904,7 @@ function resolveStoryChoice(index) {
 function applyPlan(id) {
   if (state.matchPlayed) { toast("Bu haftanın maçı tamamlandı; yeni haftaya geç."); return; }
   if (state.planSkipped) { toast("Bu hafta dinlenmeyi seçtin; yeni haftaya geçebilirsin."); return; }
+  if (state.lastPlan) { toast("Bu haftanın planı zaten uygulandı."); return; }
   const plan = PLAN_LIBRARY.find(item => item.id === id);
   if (!plan) return;
   state.selectedPlan = id;
@@ -2034,14 +2090,14 @@ function maybePromote() {
   return false;
 }
 function beginMatch() {
-  if (state.matchPlayed || state.injury) return;
+  if (state.matchPlayed || state.injury || (state.match && state.match.phase === "live")) return;
   if (state.storyEvent) { toast("Maça çıkmadan önce bekleyen kariyer olayını yanıtla."); return; }
-  if (state.player.age >= 41) { state.page = "dashboard"; render(); return; }
+  if (state.player.age >= 40) { state.page = "dashboard"; render(); return; }
   if (!state.lastPlan) { toast("Önce haftalık planını seç."); state.page = "week"; render(); return; }
   const opponent = nextOpponent();
   if (state.suspensionMatches > 0) {
     state.suspensionMatches--;
-    state.match = { phase: "final", opponent, scoreFor: randomInt(0, 2), scoreAgainst: randomInt(0, 2), minute: 90, goals: 0, assists: 0, rating: 0, outcome: "Disiplin cezası · tribünden izledin", log: [{ text: "Kırmızı kart cezan nedeniyle maçta forma giymedin.", value: "Takım sonucu" }] };
+    state.match = { phase: "final", opponent, scoreFor: 0, scoreAgainst: 0, minute: 90, goals: 0, assists: 0, rating: 0, outcome: "Disiplin cezası · tribünden izledin", log: [{ text: "Kırmızı kart cezan nedeniyle maçta forma giymedin.", value: "0-0 · Maç dışı" }] };
     recordLeagueRound(state.match);
     state.matchPlayed = true;
     render();
@@ -2210,13 +2266,14 @@ function captainTeamTalk() {
   render();
 }
 function samplePoisson(lambda) {
-  const threshold = Math.exp(-lambda);
+  const safeLambda = Number.isFinite(lambda) ? clamp(lambda, 0, 20) : 0;
+  const threshold = Math.exp(-safeLambda);
   let product = 1;
   let count = 0;
   do {
     count++;
     product *= Math.random();
-  } while (product > threshold);
+  } while (product > threshold && count < 100);
   return count - 1;
 }
 function expectedCriticalMomentCount(mentality) {
@@ -2424,7 +2481,9 @@ function resolveHighlight(index) {
 }
 function finishMatch() {
   const match = state.match;
-  if (!match) return;
+  if (!match || match.phase !== "live") return;
+  match.scoreFor = Math.max(0, Number.isFinite(match.scoreFor) ? Math.floor(match.scoreFor) : 0);
+  match.scoreAgainst = Math.max(0, Number.isFinite(match.scoreAgainst) ? Math.floor(match.scoreAgainst) : 0);
   match.minute = Math.max(match.minute, 90);
   const positionModifier = POSITION_ROLES[state.position] === "Hücum" ? match.goals * 0.06 :
     POSITION_ROLES[state.position] === "Defans" ? (match.scoreAgainst === 0 ? 0.12 : 0) :
@@ -2714,6 +2773,8 @@ function setMentality(mentality) {
 function advanceWeek() {
   if (state.careerRetired) return;
   if (!state.matchPlayed) { toast("Önce haftanın maçını tamamla."); return; }
+  if (advanceWeekInProgress) return;
+  advanceWeekInProgress = true;
   const activeSponsorPay = state.activeSponsor ? state.activeSponsor.weeklyIncome : 0;
   state.money += state.contract.salary + state.sponsorIncome + activeSponsorPay;
   if (state.activeSponsor) {
@@ -2725,8 +2786,19 @@ function advanceWeek() {
   }
 const seasonEnded = state.week - (state.leagueOffset || 0) >= totalLeagueRounds();
   if (seasonEnded) {
+    state.seasonHistory = Array.isArray(state.seasonHistory) ? state.seasonHistory : [];
+    state.seasonHistory.unshift({
+      season: state.season,
+      age: state.player.age,
+      matches: state.matches,
+      goals: state.goals,
+      assists: state.assists,
+      average: state.matches ? Number((state.ratingTotal / state.matches).toFixed(1)) : 0,
+      club: teamLabel(currentClub())
+    });
+    state.seasonHistory = state.seasonHistory.slice(0, 40);
     state.season++;
-    state.player.age++;
+    state.player.age = Math.min(40, state.player.age + 1);
   }
   state.week++;
   state.matchPlayed = false;
@@ -2823,8 +2895,9 @@ const seasonEnded = state.week - (state.leagueOffset || 0) >= totalLeagueRounds(
   maybeAgentOffer();
   maybeSponsorOffer();
   queueStoryEvent();
-  state.page = state.player.age >= 38 ? "dashboard" : "week";
+  state.page = state.player.age >= 35 ? "dashboard" : "week";
   render();
+  advanceWeekInProgress = false;
 }
 function buyProduct(id) {
   const item = getItem(id);
@@ -2974,10 +3047,10 @@ function supportCommunity() {
   render();
 }
 function retireFromFootball(role) {
-  if (!["coach", "commentator", "continue"].includes(role) || state.player.age < 38) return;
+  if (!["coach", "commentator", "continue"].includes(role) || state.player.age < 35) return;
   if (state.storyEvent && role !== "continue") { toast("Emeklilik kararından önce kariyer hikâyesindeki olayı yanıtla."); return; }
   if (role === "continue") {
-    if (state.player.age >= 41) { toast("38 yaşından sonra en fazla üç sezon futbol oynayabilirsin."); return; }
+    if (state.player.age >= 40) { toast("Futbolcu kariyerinin en fazla 40 yaşına kadar sürmesine izin verilir."); return; }
     state.page = "week";
     render();
     toast("Bir sezon daha futbolculuk kariyerine devam ediyorsun.");
@@ -3033,7 +3106,10 @@ function confirmReset() {
     localStorage.removeItem(SAVE_KEY);
   }
   catch (error) { console.error("Kariyer silinemedi:", error); toast("Kariyer silinemedi. Tarayıcı depolama alanını kontrol et."); return; }
+  clearTimeout(activeToast);
   state = freshState();
+  advanceWeekInProgress = false;
+  shopFilter = "all"; shopTierFilter = "all"; shopSearch = "";
   shopFilter = "all"; shopTierFilter = "all"; shopSearch = "";
   render();
   toast("Kariyer silindi. Yeni bir başlangıç yapabilirsin.");
@@ -3041,6 +3117,10 @@ function confirmReset() {
 }
 function bindEvents() {
   document.addEventListener("click", event => {
+    if (event.target.closest("#capture-screenshot")) {
+      captureGameScreenshot();
+      return;
+    }
     const pageButton = event.target.closest("[data-page]");
     if (pageButton) { event.preventDefault(); activatePage(pageButton.dataset.page); return; }
     if (event.target.closest("#manage-careers") || event.target.closest("#manage-careers-start")) {
@@ -3110,7 +3190,7 @@ function bindEvents() {
     }
     if (event.target.closest("#kickoff")) { beginMatch(); return; }
     if (event.target.closest("#advance-week")) { advanceWeek(); return; }
-    if (event.target.closest("#skip-match")) { state.match = { phase: "final", opponent: nextOpponent(), scoreFor: 0, scoreAgainst: 0, minute: 0, goals: 0, assists: 0, log: [{ text: "Sakatlık nedeniyle kadroda yer almadın.", value: "Dinlenme" }], rating: 0, outcome: "Dinlenme haftası" }; recordLeagueRound(state.match); state.matchPlayed = true; advanceWeek(); return; }
+    if (event.target.closest("#skip-match")) { state.match = { phase: "final", opponent: nextOpponent(), scoreFor: null, scoreAgainst: null, minute: 0, goals: 0, assists: 0, log: [{ text: "Sakatlık nedeniyle kadroda yer almadın.", value: "Maç dışı" }], rating: 0, outcome: "Dinlenme haftası" }; state.matchPlayed = true; advanceWeek(); return; }
     if (event.target.closest("#take-loan")) { takeLoan(); render(); return; }
     if (event.target.closest("#repay-debt")) { repayDebt(Math.min(state.debt, 5000)); return; }
     if (event.target.closest("#pay-all-debt")) { repayDebt(state.debt); return; }
@@ -3127,6 +3207,13 @@ function bindEvents() {
     if (event.target.closest("#team-talk")) { captainTeamTalk(); return; }
     if (event.target.closest("#coach-season")) { playCoachSeason(); return; }
     if (event.target.closest("#make-post")) { makePost(); return; }
+    if (event.target.closest("#archive-career")) {
+      state.careerArchived = true;
+      if (save()) toast("Tamamlanan kariyer kaydedildi.");
+      render();
+      return;
+    }
+    if (event.target.closest("#delete-career")) { confirmReset(); return; }
     if (event.target.closest("#reset-game")) { confirmReset(); return; }
   });
   document.addEventListener("change", event => {
@@ -3145,9 +3232,121 @@ function bindEvents() {
     }
   });
 }
+async function captureGameScreenshot() {
+  const target = document.querySelector(".main-content") || document.getElementById("app");
+  if (!target) {
+    toast("Ekran görüntüsü alınamadı.");
+    return;
+  }
+  try {
+    const rect = target.getBoundingClientRect();
+    const width = Math.max(320, Math.ceil(rect.width));
+    const height = Math.max(480, Math.ceil(target.scrollHeight));
+    const clone = target.cloneNode(true);
+    clone.style.width = `${width}px`;
+    clone.style.height = "auto";
+    clone.style.maxWidth = `${width}px`;
+    clone.style.margin = "0";
+    clone.style.overflow = "visible";
+    clone.style.position = "relative";
+
+    const copyStyles = (source, copy) => {
+      const computed = window.getComputedStyle(source);
+      copy.style.cssText = Array.from(computed).map(name => `${name}:${computed.getPropertyValue(name)};`).join("");
+      for (let index = 0; index < source.children.length; index++) {
+        copyStyles(source.children[index], copy.children[index]);
+      }
+    };
+    copyStyles(target, clone);
+
+    const serialized = new XMLSerializer().serializeToString(clone);
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject width="100%" height="100%">${serialized}</foreignObject></svg>`;
+    const svgBlob = new Blob([svg], { type: "image/svg+xml;charset=utf-8" });
+    const url = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    const image = new Image();
+    await new Promise((resolve, reject) => {
+      image.onload = resolve;
+      image.onerror = reject;
+      image.src = url;
+    });
+
+    let outputBlob;
+    let extension = "png";
+    const download = document.createElement("a");
+    const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
+    try {
+      const scale = Math.min(2, 8192 / Math.max(width, height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.ceil(width * scale);
+      canvas.height = Math.ceil(height * scale);
+      const context = canvas.getContext("2d");
+      context.scale(scale, scale);
+      context.drawImage(image, 0, 0, width, height);
+      outputBlob = await new Promise((resolve, reject) => canvas.toBlob(result => result ? resolve(result) : reject(new Error("PNG oluşturulamadı.")), "image/png", 1));
+    } catch (pngError) {
+      console.warn("PNG dışa aktarılamadı; güvenli SVG görüntüsü oluşturuluyor:", pngError);
+      outputBlob = svgBlob;
+      extension = "svg";
+    }
+    const outputUrl = URL.createObjectURL(outputBlob);
+    const fileName = `sokagin-yukselen-yildizi-${stamp}.${extension}`;
+
+    if (extension === "png" && navigator.canShare && navigator.share) {
+      try {
+        const screenshotFile = new File([outputBlob], fileName, { type: "image/png" });
+        if (navigator.canShare({ files: [screenshotFile] })) {
+          await navigator.share({
+            files: [screenshotFile],
+            title: "Sokağın Yükselen Yıldızı",
+            text: "Ekran görüntüsü"
+          });
+          toast("Fotoğraf paylaşım paneline gönderildi. Galeriye yalnızca bu fotoğrafı kaydedebilirsiniz.");
+          URL.revokeObjectURL(outputUrl);
+          return;
+        }
+      } catch (shareError) {
+        if (shareError.name !== "AbortError") {
+          console.warn("Mobil paylaşım paneli açılamadı:", shareError);
+        } else {
+          toast("Paylaşım iptal edildi. Görsel galeriye kaydedilmedi.");
+          URL.revokeObjectURL(outputUrl);
+          return;
+        }
+      }
+    }
+
+    download.href = outputUrl;
+    download.download = fileName;
+    document.body.appendChild(download);
+    download.click();
+    download.remove();
+    setTimeout(() => URL.revokeObjectURL(outputUrl), 1000);
+    toast(extension === "png"
+      ? "Ekran görüntüsü hazırlandı. Cihazınızın kaydetme seçeneğini kullanın."
+      : "Tarayıcı SVG görüntüsü indirdi. Fotoğraf galeri için PNG desteği gereken cihaz kullanın.");
+  } catch (error) {
+    console.error("Ekran görüntüsü alınamadı:", error);
+    toast("Ekran görüntüsü alınamadı. Tekrar deneyebilirsin.");
+  }
+}
 function boot() {
   load();
   bindEvents();
+  document.addEventListener("click", () => {
+    if (state.player) save();
+  });
+  document.addEventListener("change", () => {
+    if (state.player) save();
+  });
+  document.addEventListener("input", () => {
+    if (state.player) save();
+  });
+  window.addEventListener("pagehide", () => {
+    if (state.player) save();
+  });
+  window.addEventListener("beforeunload", () => {
+    if (state.player) save();
+  });
   initStartDialog();
   render();
 }

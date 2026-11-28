@@ -3,7 +3,7 @@
 ## Başlatma
 
 `index.html` dosyasını güncel bir tarayıcıda aç. Kurulum veya ek paket gerekmez.
-Sayfanın HTML, CSS ve JavaScript içeriği tek dosyada gömülüdür; harici stil dosyası, CDN veya internet bağlantısı gerekmez.
+Bu sürümün aktif uygulaması `index.html` dosyasındadır; `style.css` ve `app.js` geliştirme/yedek dosyaları olarak tutulur ve tarayıcı doğrudan `index.html` içindeki gömülü sürümü çalıştırır.
 
 ## Duyarlı arayüz
 
@@ -17,7 +17,8 @@ Maç ekranında telefon portre modunda dikey mini saha görünür. Maç sırası
 2. Haftalık planını uygula; sonra maç merkezinde maça çıkıp kritik anlarda karar ver.
 3. Performans, moral, yorgunluk, enerji, takım uyumu ve kariyer ilerlemeni takip et.
 4. Marketten krampon ve aksesuar al; gardırop ve yaşam ekranlarından ekipmanını/varlıklarını yönet.
-5. Kariyer otomatik olarak tarayıcıda kaydedilir. Kariyerler menüsünden 10 ayrı kayıt yuvasında yeni kariyer oluşturabilir ve kayıtlar arasında geçiş yapabilirsin.
+5. Kariyer otomatik olarak tarayıcıda kaydedilir. Maç sonucu, hafta geçişi, plan seçimi, satın alma, karar kartı, hikâye seçimi, taktik değişimi ve sayfa kapatma gibi işlemlerden sonra aktif kayıt yuvası güncellenir. Kariyerler menüsünden 10 ayrı kayıt yuvasında yeni kariyer oluşturabilir ve kayıtlar arasında geçiş yapabilirsin. Bozuk veya eksik kayıtlar varsayılan değerlerle güvenli biçimde açılmaya çalışılır.
+6. Üst başlıktaki kamera düğmesi yalnızca ekran görüntüsü dosyasını paylaşır veya indirir. Desteklenen mobil tarayıcılarda cihazın paylaşım/izin panelini açar; kullanıcı “Galeriye Kaydet” seçeneğini seçerse yalnızca bu fotoğraf kaydedilir, uygulama başka dosya veya izin işlemi yapmaz. Masaüstünde veya paylaşım desteklenmeyen tarayıcılarda güvenli indirme akışı kullanılır.
 
 Kariyer 15 yaşında semt sahaları ve amatör ligde başlayabilir; yaş, performans ve scout ilgisiyle U16/U17 bölgesel akademisine, elit U19'a ve A takım eşiğine ilerler. Başlangıç coğrafyası Türkiye'de asfalt/toprak mahalle sahaları, Asya'da beton/okul sahaları veya Avrupa'da banliyö/kafes sahaları ve bunlara özel amatör-akademi kulüp havuzları sunar. Oyuncu şehir ve mahalleyle birlikte **Asfalt & Beton Kafesler**, **Tozlu Toprak Tarlalar**, **Çamurlu Banliyö Sahaları** veya **Okul Bahçesi / Beton Arası** saha tipini seçer. İstanbul'un Bağcılar/Esenyurt/Gültepe'si, İzmir'in Tınaztepe/Tepecik'i ve Aydın'ın Çeştepe/Nazilli'si gibi mahalleler seçilebilir. Saha türü seçim ekranında etkileriyle gösterilir ve başlangıç yetenek/enerji değerleri, maç avantajı ve sakatlık riskine yansır; şehir de yerel futbol kültürünü ve çevre bilgisini belirler. Profesyonel liglerdeki oyun içi kulüpler 3. Lig seviyesine kadar ülke/il/ilçe bilgisiyle puan tablosu ve fikstürde gösterilir; desteklenen yabancı kulüp havuzlarında da aynı konum bilgisi yer alır. Takım adları kulübün bulunduğu ülkenin diline uygun gösterilir, arayüz Türkçe kalır. Yaş her 38 haftalık sezon sonunda artar. U19/A takım evresinde 19 yaşına ulaşıp Avrupa scout teklifi alırsan Avrupa U21 ligine geçerek uluslararası evreye çıkabilirsin. İstersen 16–17 yaşında bölgesel akademiden, 17–19 yaşında U19 veya 19–21 yaşında U21 altyapısından ya da 18 yaşından itibaren profesyonel A takımdan doğrudan başlayabilirsin.
 
@@ -37,7 +38,7 @@ Haftalık akışa, kariyer koşullarına göre açılan yeni interaktif hikâye 
 
 Sakatlıklar adale zorlanmasından nadir görülen ciddi sakatlıklara kadar çeşitlidir. Kulüp doktorunu bekleyebilir, ücretli fizyoterapiyle iyileşmeyi hızlandırabilir veya düşük kronikleşme riskiyle erken dönebilirsin. Spor psikoloğu, aile ziyareti ve mahalle desteği mental dayanıklılığı, morali ve sosyal bağları etkiler. Menajer; itibar ve hırsına göre sponsor ve sözleşme görüşmeleri yürütür. Maaş, gol primi, serbest kalma maddesi ve ilk 11 garantisi için pazarlık yapabilirsin.
 
-Yüksek reytingle U17/U19 milli takım daveti alıp üç maçlık turnuvaya katılabilirsin. Kaptanlık takım konuşması avantajı verir; hava ve zemin, nadir kartlar, VAR açıklamaları ve düşük olasılıklı kiralık teklifler de maç/transfer akışına dahildir. Futbolculuğu 38 yaşından sonra bırakabilir veya en fazla 41 yaşına kadar sürdürebilirsin. Emeklilikte teknik direktörlük ya da yorumculuk rolü seçilir; teknik direktör olarak üç sezona kadar devam edip kariyer arşivini kaydedebilirsin.
+Yüksek reytingle U17/U19 milli takım daveti alıp üç maçlık turnuvaya katılabilirsin. Kaptanlık takım konuşması avantajı verir; hava ve zemin, nadir kartlar, VAR açıklamaları ve düşük olasılıklı kiralık teklifler de maç/transfer akışına dahildir. Futbolcu kariyeri 35 yaşından itibaren emeklilik penceresine girer; oyuncu istediği sezon emekli olabilir, ancak en geç 40 yaşında futbolcu devamı kapanır. Kariyer arşivinde kaydet ve aktif yuva sil seçenekleri ayrı çalışır. Emeklilikte teknik direktörlük ya da yorumculuk rolü seçilir; teknik direktör olarak üç sezona kadar devam edip kariyer arşivini kaydedebilirsin.
 
 Maç tecrübesiyle uzmanlıkları aç, piyasa değerini izle ve yüksek form/şöhretle Avrupa scout tekliflerini Lig & Scout ekranında yönet. Tribün Sesi'nde maç performansına göre yorum ve gündem haberlerini gör; ev/araç yatırımları moral ve stresini etkiler.
 
